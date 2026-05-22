@@ -1,0 +1,616 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Podcast hozzáadása"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Vissza"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Podcast keresése…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Podcast hozzáadása RSS-cím alapján"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Helyi mappa hozzáadása"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Keresés az Apple Podcastsban"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Keresés a fyyden"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Keresés a Podcast Indexen"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Postcastlista (OPML) importálása"
+    },
+    {
+      "name": "pause_label",
+      "value": "Szüneteltetés"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Visszatekerés"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Lejátszási sebesség"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Előretekerés"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Epizód átugrása"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Ne mutassa újra"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "húzza az ujját felfelé az adásnapló olvasáshoz"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Adásnapló"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Előző fejezet"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Fejezetek"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Következő fejezet"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Koppintson a részletek megjelenítéséhez."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "A podcast kiszolgálója nem tudja hogy találja meg a fájlt. Lehet, hogy törölték."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Letöltési napló"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Fenti címkék megjelenítése (csak oldalsó navigáció)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Csak a kiválasztott feliratkozások közös címkéi jelennek meg. A többi címke változatlan marad."
+    },
+    {
+      "name": "add_tag",
+      "value": "Címke hozzáadása"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Ugrás a beérkezettekhez"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Szűrt"
+    },
+    {
+      "name": "include_terms",
+      "value": "Csak a lenti kifejezések egyikét tartalmazó epizódok belevétele"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "A lenti kifejezések bármelyikét tartalmazó epizódok kizárása"
+    },
+    {
+      "name": "add_term",
+      "value": "Kifejezés hozzáadása"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Ennél rövidebb epizódok kizárása"
+    },
+    {
+      "name": "time_minutes",
+      "value": "perc"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statisztika"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Összes podcast »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Támogatás"
+    },
+    {
+      "name": "description_label",
+      "value": "Leírás"
+    },
+    {
+      "name": "url_label",
+      "value": "Webcím"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Feliratkozás"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Helyreállítás"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Információ megjelenítése"
+    },
+    {
+      "name": "filter",
+      "value": "Szűrő"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Podcastbeállítások megjelenítése"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "A legutóbbi frissítés sikertelen. Koppintson a részletek megtekintéséhez."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Még nem iratkozott fel erre a podcastra. Iratkozzon fel ingyen, hogy könnyebben megtalálja, és megtartsa az előzményeket."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Epizódok előnézete"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Bejövők között"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Videó"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Kedvencként megjelölve"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Lejátszási sorban"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Podcastok megnyitása"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Az elem nem tartalmaz médiafájlt"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcastbeállítások"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Első másodpercek átugrása"
+    },
+    {
+      "name": "time_seconds",
+      "value": "másodperc"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Utolsó másodpercek átugrása"
+    },
+    {
+      "name": "reset",
+      "value": "Visszaállítás"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Megerősítés"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Feliratkozások"
+    },
+    {
+      "name": "home_label",
+      "value": "Kezdőlap"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Üdvözli az AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Még nem iratkozott fel egy podcastre sem. Nyissa meg a menüt és adjon hozzá egy podcastet."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Javaslatok keverése"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Az év áttekintése"
+    },
+    {
+      "name": "close_label",
+      "value": "Bezárás"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Az elmúlt év legjobb podcastjei és statisztikái. Kizárólag a telefonján."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Következő oldal betöltése"
+    },
+    {
+      "name": "settings_label",
+      "value": "Beállítások"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Mégse"
+    },
+    {
+      "name": "global_default",
+      "value": "Globális alapértelmezés"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Csend kihagyása a hangokban"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Sebesség csökkentése"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Sebesség növelése"
+    },
+    {
+      "name": "no",
+      "value": "Nem"
+    },
+    {
+      "name": "yes",
+      "value": "Igen"
+    },
+    {
+      "name": "queue_label",
+      "value": "Lejátszási sor"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "Az AntennaPodot önkéntesek fejlesztik a szabadidejükben. Ossza meg a munkájuk iránti elismerését azzal, hogy jó értékelést hagy."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Az AntennaPod értékelése"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Csatlakozna? Akár a fordításba, a támogatásba, a dizájnba vagy a kódolásba szállna be, örömmel látjuk!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Fedezze fel, hogyan működhet közre"
+    },
+    {
+      "name": "rating_later",
+      "value": "Később"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Törlés / archiválás"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "A törlés eltávolítja az ÖSSZES epizódot, köztük a letöltéseket, a lejátszási előzményeket és a statisztikákat is."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Az archiválás elrejti a feliratkozások közül, és nem fog frissítéseket kapni. A letöltések, a statisztikák és a lejátszási állapotok megmaradnak."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Törlés"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Archívum"
+    },
+    {
+      "name": "sort",
+      "value": "Rendezés"
+    },
+    {
+      "name": "search_label",
+      "value": "Keresés"
+    },
+    {
+      "name": "share_label",
+      "value": "Megosztás"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Közösségi üzenet"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Lejátszási pozíció belevétele"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Médiacím"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Médiafájl"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Rendezés megtartása"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Előbeállítások"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Indító hozzáadása"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Húzási műveletek engedélyezése ezen a képernyőn"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Sorba állítás"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Húzás balra"
+    },
+    {
+      "name": "change_setting",
+      "value": "Módosítás"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Alvási időzítő beállítása"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Alvási időzítő letiltása"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Rázás a visszaállításához"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Rövid rezgés a befejezés előtt"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Az elalvási időzítő automatikus aktiválása a lejátszás megnyomásakor"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Időtartomány módosítása"
+    },
+    {
+      "name": "transcript",
+      "value": "Leirat"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Hang követése"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Lejátszottak törlése"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Frissítés"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Előzmények törlése"
+    },
+    {
+      "name": "delete_label",
+      "value": "Törlés"
+    },
+    {
+      "name": "download_label",
+      "value": "Letöltés"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Megjelölés nem lejátszottként"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Megjelölés lejátszottként"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Eltávolítás a lejátszási sorból"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Eltávolítás a beérkezők közül"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Hozzáadás a kedvencekhez"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Eltávolítás a kedvencek közül"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Lejátszási pozíció visszaállítása"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Mozgatás az elejére"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Mozgatás a végére"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Webhely felkeresése"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Helyi mappa újracsatlakoztatása"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Csatorna webcímének szerkesztése"
+    },
+    {
+      "name": "multi_select",
+      "value": "Több kiválasztása"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Teljes podcast frissítése"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Összes eltávolítása a beérkezők közül"
+    },
+    {
+      "name": "configure_home",
+      "value": "Kezdőképernyő beállítása"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Alvási időzítő"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Hangvezérlők"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Váltás csak hangra"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Leirat megjelenítése"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Hozzászólások megjelenítése"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Összes kiválasztása"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Az összes felette lévő kiválasztása"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Az összes alatta lévő kiválasztása"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Címkék szerkesztése"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Frissítve tartás"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Epizódértesítések"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Hozzáadás az automatikus letöltésekhez"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Törlés lejátszás után"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Címke átnevezése"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Címke törlése"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Összes kiválasztásának megszüntetése"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Lejátszási sor zárolása"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Lejátszási sor kiürítése"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Feliratkozás számláló beállítása"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Oszlopok száma"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Lista"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Címek megjelenítése"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Archívum"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Másolás vágólapra"
+    }
+  ]
+}

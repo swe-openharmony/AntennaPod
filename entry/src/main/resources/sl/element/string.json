@@ -1,0 +1,556 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Dodaj poddajo"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Nazaj"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Iščite poddajo…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Dodaj poddajo z uporabo RSS naslova"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Dodaj lokalno mapo"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Iskanje na Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Iskanje na fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Iskanje na Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Uvozite seznam poddaj (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pavza"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Previjanje nazaj"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Hitrost predvajanja"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Preskoči epizodo"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Ne prikaži več"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Podrsaj navzgor za prikaz predstavitev"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Predstavitve"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Prejšnje poglavje"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Poglavja"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Naslednje poglavje"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Tapnite za prikaz podrobnosti."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Strežnik gostitelja poddaje ne ve, kje najti datoteko. Morda je bila izbrisana."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Dnevnik prenosov"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Prikaži to poddajo na glavnem seznamu"
+    },
+    {
+      "name": "add_tag",
+      "value": "Dodaj oznako"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtrirano"
+    },
+    {
+      "name": "include_terms",
+      "value": "Vključite samo epizode, ki vsebujejo enega od spodnjih izrazov"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Izključite samo epizode, ki vsebujejo enega od spodnjih izrazov"
+    },
+    {
+      "name": "add_term",
+      "value": "Dodaj izraz"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Izključi epizode, ki so krajše od"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minute"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistika"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Vse poddaje »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Podpora"
+    },
+    {
+      "name": "description_label",
+      "value": "Opis"
+    },
+    {
+      "name": "url_label",
+      "value": "URL naslov"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Naročite se"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Obnovi"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Prikaži informacije"
+    },
+    {
+      "name": "filter",
+      "value": "Filter"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Prikaži nastavitve poddaje"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Osvežitev neuspešna. Tapnite za podrobnosti."
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "V nabiralniku"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Označeno kot priljubljeno"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "V čakalni vrsti"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Odpri poddajo"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Element ne vsebuje predstavnostne datoteke"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Nastavitve poddaje"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Preskoči na prvo"
+    },
+    {
+      "name": "time_seconds",
+      "value": "sekund"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Preskoči na zadnjo"
+    },
+    {
+      "name": "reset",
+      "value": "Ponastavi"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Potrdi"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Naročnine"
+    },
+    {
+      "name": "home_label",
+      "value": "Domov"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Dobrodošli v AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Niste naročeni na nobeno poddajo. Odprite meni, da dodate poddaje."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Premešaj predloge"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Preglej leto"
+    },
+    {
+      "name": "close_label",
+      "value": "Zapri"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Statistika in seznam vaših priljubljenih poddaj preteklega leta. Specifično na mobilnem telefonu."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Naloži naslednjo stran"
+    },
+    {
+      "name": "settings_label",
+      "value": "Nastavitve"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Prekliči"
+    },
+    {
+      "name": "global_default",
+      "value": "Globalna privzeta nastavitev"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Preskoči tišino v zvoku"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Zmanjšaj hitrost"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Povečaj hitrost"
+    },
+    {
+      "name": "no",
+      "value": "Ne"
+    },
+    {
+      "name": "yes",
+      "value": "Da"
+    },
+    {
+      "name": "queue_label",
+      "value": "Čakalna vrsta"
+    },
+    {
+      "name": "rating_later",
+      "value": "Kasneje"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Izbriši / arhiviraj"
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Odstrani poddajo"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arhiviraj"
+    },
+    {
+      "name": "sort",
+      "value": "Razvrsti"
+    },
+    {
+      "name": "search_label",
+      "value": "Išči"
+    },
+    {
+      "name": "share_label",
+      "value": "Deli"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Družbeno sporočilo"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Predstavnostna datoteka"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Obdrži razvrščeno"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Prednastavitve"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Dodaj bližnjico"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Omogočite dejanje potega na tem zaslonu"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Dodaj v čakalno vrsto"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Poteg levo"
+    },
+    {
+      "name": "change_setting",
+      "value": "Spremeni"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Nastavite časovnik za spanje"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Onemogočite časovnik spanja"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Stresite za ponastavitev"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibriraj malo pred koncem"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Samodejno aktiviraj časovnik spanja ob začetku predvajanja"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Spremeni časovno obdobje"
+    },
+    {
+      "name": "transcript",
+      "value": "Prepis"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Sledi zvoku"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Izbriši predvajane"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Osveži"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Počisti zgodovino"
+    },
+    {
+      "name": "delete_label",
+      "value": "Briši"
+    },
+    {
+      "name": "download_label",
+      "value": "Prenos"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Označi kot nepredvajano"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Označi kot predvajano"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Odstrani iz čakalne vrste"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Odstrani iz nabiralnika"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Dodaj med priljubljene"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Odstrani iz priljubljenih"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Premakni na vrh"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Premakni na konec"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Ogled spletne strani"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Ponovno povežite lokalno mapo"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Uredi URL vira"
+    },
+    {
+      "name": "multi_select",
+      "value": "Izberi več"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Osveži poddajo v celoti"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Odstrani vse iz nabiralnika"
+    },
+    {
+      "name": "configure_home",
+      "value": "Nastavitve domačega zaslona"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Časovnik spanja"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Kontrole zvoka"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Preklopi na samo zvok"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Prikaži prepis"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Prikaži komentarje"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Izberi vse"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Izberi vse nad"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Izberi vse pod"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Uredi oznake"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Samodejno posodabljaj"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Obvestila epizod"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Vključi v samodejne prenose"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Izbriši po predvajanju"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Preimenuj oznako"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Izbriši oznako"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Počisti vse"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Zakleni čakalno vrsto"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Počisti čakalno vrsto"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Nastavite števec naročnin"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Število stolpcev"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Seznam"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arhiv"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopiraj v odložišče"
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "AntennaPod"
+    },
+    {
+      "name": "module_desc",
+      "value": "AntennaPod main module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "AntennaPod main entry ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AntennaPod"
+    },
+    {
+      "name": "add_feed_label",
+      "value": "添加播客"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "返回"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "搜索播客…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "通过 RSS 地址添加播客"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "添加本地文件夹"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "搜索 Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "搜索 fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "搜索播客索引"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "导入播客列表（OPML）"
+    },
+    {
+      "name": "pause_label",
+      "value": "暂停"
+    },
+    {
+      "name": "rewind_label",
+      "value": "快退"
+    },
+    {
+      "name": "playback_speed",
+      "value": "播放速度"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "快进"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "跳过单集"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "不再显示"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "向上滑动以查看单集说明"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "单集说明"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "上一章"
+    },
+    {
+      "name": "chapters_label",
+      "value": "章节"
+    },
+    {
+      "name": "next_chapter",
+      "value": "下一章"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "轻按查看详情。"
+    },
+    {
+      "name": "feed",
+      "value": "播客"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "打开"
+    },
+    {
+      "name": "episode",
+      "value": "单集"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "状态"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "播客主机的服务器无法定位文件位置。文件可能已被删除。"
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "技术详情"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "文件 URL"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "下载日志"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "显示上方标签（仅限侧边导航）"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "仅显示所有选定订阅中的共有标签。其他标签不受影响。"
+    },
+    {
+      "name": "add_tag",
+      "value": "添加标签"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "转到收件箱"
+    },
+    {
+      "name": "filtered_label",
+      "value": "已筛选的"
+    },
+    {
+      "name": "include_terms",
+      "value": "仅包括包含以下任何术语的单集"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "排除包含以下任何术语的单集"
+    },
+    {
+      "name": "add_term",
+      "value": "添加术语"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "排除时长短于以下时间的单集"
+    },
+    {
+      "name": "time_minutes",
+      "value": "分"
+    },
+    {
+      "name": "statistics_label",
+      "value": "统计"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "所有播客 »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "支持"
+    },
+    {
+      "name": "description_label",
+      "value": "描述"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "订阅"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "恢复"
+    },
+    {
+      "name": "show_info_label",
+      "value": "显示信息"
+    },
+    {
+      "name": "filter",
+      "value": "筛选器"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "显示播客设置"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "上次刷新失败了。轻按查看详情。"
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "您尚未订阅此播客。免费订阅以便更轻松地访问并保留播放记录。"
+    },
+    {
+      "name": "preview_episodes",
+      "value": "单集预览"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "在收件箱中"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "视频"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "标记为收藏"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "在队列中"
+    },
+    {
+      "name": "open_podcast",
+      "value": "打开播客"
+    },
+    {
+      "name": "no_media_label",
+      "value": "条目不包含一个媒体文件"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "播客设置"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "跳过开头"
+    },
+    {
+      "name": "time_seconds",
+      "value": "秒"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "跳过结尾"
+    },
+    {
+      "name": "reset",
+      "value": "重置"
+    },
+    {
+      "name": "confirm_label",
+      "value": "确认"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "订阅"
+    },
+    {
+      "name": "home_label",
+      "value": "首页"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "欢迎使用 AntennaPod！"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "您尚未订阅任何播客。请打开菜单添加播客。"
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "随机播放建议"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "年度回顾"
+    },
+    {
+      "name": "close_label",
+      "value": "关闭"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "过去一年您最常收听的播客和统计数据。这些数据仅在您的手机上。"
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "载入下一页"
+    },
+    {
+      "name": "settings_label",
+      "value": "设置"
+    },
+    {
+      "name": "cancel_label",
+      "value": "取消"
+    },
+    {
+      "name": "global_default",
+      "value": "全局默认"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "跳过音频中的无声片段"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "减慢速度"
+    },
+    {
+      "name": "increase_speed",
+      "value": "加快速度"
+    },
+    {
+      "name": "no",
+      "value": "否"
+    },
+    {
+      "name": "yes",
+      "value": "是"
+    },
+    {
+      "name": "queue_label",
+      "value": "队列"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod 由志愿者在闲暇时间开发。留下好评分享您的感激之情。"
+    },
+    {
+      "name": "rating_rate",
+      "value": "评价 AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "想加入吗？无论你是要翻译、支持、设计还是写代码，我们都欢迎！"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "如何作出贡献"
+    },
+    {
+      "name": "rating_later",
+      "value": "稍后"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "删除/归档"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "删除操作会移除订阅，包括所有单集、下载内容、播放记录和统计数据。"
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "归档操作会将订阅从列表中隐藏并停止查找新单集。下载内容、统计数据和播放状态将保留。"
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "删除"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "归档"
+    },
+    {
+      "name": "sort",
+      "value": "排序"
+    },
+    {
+      "name": "search_label",
+      "value": "搜索"
+    },
+    {
+      "name": "share_label",
+      "value": "分享"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "社交信息"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "包括播放位置"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "媒体地址"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "媒体文件"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "保持排序"
+    },
+    {
+      "name": "speed_presets",
+      "value": "预设"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "添加快捷方式"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "启用此屏幕的滑动操作"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "添加到队列"
+    },
+    {
+      "name": "swipe_left",
+      "value": "向左滑动"
+    },
+    {
+      "name": "change_setting",
+      "value": "更改"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "设置中已禁用连续播放功能。始终在单集结束后自动停止播放。"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "设置睡眠定时器"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "禁用睡眠定时器"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "摇动以重置"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "即将结束时短暂振动"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "按下播放时自动激活睡眠定时器"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "更改时间范围"
+    },
+    {
+      "name": "transcript",
+      "value": "声音文字"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "跟随音频"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "删除已播放的"
+    },
+    {
+      "name": "refresh_label",
+      "value": "刷新"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "清除历史"
+    },
+    {
+      "name": "delete_label",
+      "value": "删除"
+    },
+    {
+      "name": "download_label",
+      "value": "下载"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "标记为未播放"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "标记为已播放"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "从队列中移除"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "从收件箱中移除"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "添加到收藏"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "从收藏中移除"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "重置播放位置"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "移至顶部"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "移至底部"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "访问网站"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "重新连接本地文件夹"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "编辑订阅源 URL"
+    },
+    {
+      "name": "multi_select",
+      "value": "多选"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "刷新所有播客"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "从收件箱中移除所有内容"
+    },
+    {
+      "name": "configure_home",
+      "value": "配置主屏幕"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "睡眠定时器"
+    },
+    {
+      "name": "audio_controls",
+      "value": "音频控制"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "切换到仅音频"
+    },
+    {
+      "name": "show_transcript",
+      "value": "显示声音文字"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "显示评论"
+    },
+    {
+      "name": "select_all_label",
+      "value": "全选"
+    },
+    {
+      "name": "select_all_above",
+      "value": "上方全选"
+    },
+    {
+      "name": "select_all_below",
+      "value": "下方全选"
+    },
+    {
+      "name": "edit_tags",
+      "value": "编辑标签"
+    },
+    {
+      "name": "keep_updated",
+      "value": "保持更新"
+    },
+    {
+      "name": "episode_notification",
+      "value": "单集通知"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "包含在自动下载中"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "播放后删除"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "重命名标签"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "删除标签"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "取消全选"
+    },
+    {
+      "name": "lock_queue",
+      "value": "锁定队列"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "清除队列"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "计数"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "列数"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "列表"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "显示标题"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "归档"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "复制到剪贴板"
+    }
+  ]
+}

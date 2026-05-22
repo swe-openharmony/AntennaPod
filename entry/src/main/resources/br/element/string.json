@@ -1,0 +1,496 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Ouzhpennañ ur podskignad"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Distreiñ"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Klask ur podskignad…"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Ouzhpennañ un teuliad lec'hel"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Klask war Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Klask war fydd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Klask war Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Enporzhiañ ul listenn podskignadoù (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Ehan"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Lamm war-gil"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Tizh al lenn"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Tremen a rann"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Na ziskouez ken"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Riklit d'an nec'h evit lenn notennoù ar rann"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Notennoù ar rann"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Chabistr kent"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Chabistroù"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Chabistr da heul"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Stokit evit diskouez ar munudoù."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Ne oar ket servijer ostiz ar podskignad pelec'h kavout ar restr. Marteze eo bet dilamet."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Pellgargañ ar c'herzhlevr"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Diskouez ar podkast-mañ er roll pennañ"
+    },
+    {
+      "name": "add_tag",
+      "value": "Ouzhpennañ un dikedenn"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Silet"
+    },
+    {
+      "name": "include_terms",
+      "value": "Enklozañ ar rannoù gant unan eus an termenoù amañ dindan hepken"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Skarzhañ kuit ar rannoù gant unan eus an termenoù amañ didan"
+    },
+    {
+      "name": "add_term",
+      "value": "Ouzhpennañ un termen"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Skarzhañ kuit ar rannoù berroc'h eget"
+    },
+    {
+      "name": "time_minutes",
+      "value": "munutennoù"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Stadegoù"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Skoazellañ"
+    },
+    {
+      "name": "description_label",
+      "value": "Deskrivadur"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Koumanantiñ"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Diskouez ar munudoù"
+    },
+    {
+      "name": "filter",
+      "value": "Sil"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Arventennoù ar podksignad..."
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Er voest degemer"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Vdeo"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Er sinedoù"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "El lost"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Digeriñ ar podskignad"
+    },
+    {
+      "name": "no_media_label",
+      "value": "N'eus restr media ebet gant an elfenn"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Arventennoù ar podskignad"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Tremen ar penn-kentañ"
+    },
+    {
+      "name": "time_seconds",
+      "value": "eilennoù"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Tremen an dibenn"
+    },
+    {
+      "name": "reset",
+      "value": "Adderaouekaat"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Kadarnaat"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Koumanantoù"
+    },
+    {
+      "name": "home_label",
+      "value": "Degemer"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Donemat war AntennaPod !"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "N'oc'h ket koumanantet c'hoazh d'ur podskignad. Digorit al lañser evit ouzhpennañ unan."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Meskañ an alioù"
+    },
+    {
+      "name": "close_label",
+      "value": "Serriñ"
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Kargañ ar bajenn da-heul"
+    },
+    {
+      "name": "settings_label",
+      "value": "Gwellvezioù"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Nullañ"
+    },
+    {
+      "name": "global_default",
+      "value": "Dre ziouer"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Tremen ar mareoù didrouz en aodio"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Gorrekaat"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Fonnusaat"
+    },
+    {
+      "name": "no",
+      "value": "Ket"
+    },
+    {
+      "name": "yes",
+      "value": "Ya"
+    },
+    {
+      "name": "queue_label",
+      "value": "Lost"
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Dilemel ar podskignad"
+    },
+    {
+      "name": "sort",
+      "value": "Rummañ"
+    },
+    {
+      "name": "search_label",
+      "value": "Klask"
+    },
+    {
+      "name": "share_label",
+      "value": "Rannañ"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Kemennadenn sokial"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Endelc'her al lec'hiadur lenn"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Chomlec'h ar media"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Restr media"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Mirout an urzh"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Rakreolamantoù"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Ouzhpennañ ur verradenn"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Gweredekaat ar rikladurioù evit ar skramm-mañ"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Ouzhpennañ el lost"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Riklañ a-gleiz"
+    },
+    {
+      "name": "change_setting",
+      "value": "Cheñch"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Lakaat ar munuter"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Tennañ ar munuter"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Hejañ evit adloc'hañ"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Froumal a-raok paouez"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Gweredekaat ent emgefreek ar munuter pa vez kroget gant al lenn"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Kemmañ an tachad eurioù"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Dilemel a re lennet"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Azgrenaat"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Skarzhañ ar roll istor"
+    },
+    {
+      "name": "delete_label",
+      "value": "Dilemel"
+    },
+    {
+      "name": "download_label",
+      "value": "Pellgargañ"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Dilemel eus al lost"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Tennañ eus ar voest degemer"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Ouzhpennañ er sinedoù"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Dilemel eus ar sinedoù"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Lakaat e penn ar roll"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Lakaat e dibenn ar roll"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Gweladenniñ al lec'hienn"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Adkennaskañ un teuliad lec'hel"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Kemm URL ar wazh"
+    },
+    {
+      "name": "multi_select",
+      "value": "Diuzañ meur a elfenn"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Hizivaat ar podskignad a-bezh"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Naetaat ar voest degemer"
+    },
+    {
+      "name": "configure_home",
+      "value": "Kefluniañ ar skramm degemer"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Munuter"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Reoliadurioù aodio"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Tremen d'ar son hepken"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Diuzañ an holl"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Diuzañ gant ar re a-us"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Diuzañ gant ar re dindan"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Kemmañ an tikedennoù"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Leuskel hizivaet"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Rebuzadurioù ar rann"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Pellgargañ emgefreek"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Dilemel goude lenn"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Adanviñ an dikedenn"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Dilemel an dikedenn"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Na zibab netra"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Prennañ al lost"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Skarzhañ al lost"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Despizañ ar c'honter koumanant"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Niver a vannoù"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Eilañ er golver"
+    }
+  ]
+}

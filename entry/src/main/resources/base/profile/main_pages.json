@@ -1,0 +1,24 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/MainAddPodcastPage",
+    "pages/MainDownloadsPage",
+    "pages/MainEpisodesPage",
+    "pages/MainFavoritesPage",
+    "pages/MainHistoryPage",
+    "pages/MainHomePage",
+    "pages/MainInboxPage",
+    "pages/MainQueuePage",
+    "pages/MainStatisticsPage",
+    "pages/MainSubscriptionsPage",
+    "pages/PrefAutoDeletionPage",
+    "pages/PrefDownloadsPage",
+    "pages/PrefImportExportPage",
+    "pages/PrefMainPage",
+    "pages/PrefPlaybackPage",
+    "pages/PrefSwipePage",
+    "pages/PrefUserInterfacePage",
+    "pages/PreferenceRootPage",
+    "pages/OnlineFeedViewPage"
+  ]
+}

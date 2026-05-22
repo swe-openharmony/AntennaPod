@@ -1,0 +1,8 @@
+{
+  "episodes": [
+    { "episodeTitle": "Today: Election Update",        "feedTitle": "The Daily",        "dateShort": "Apr 30, 2025", "dateLong": "April 30, 2025", "duration": "32 min" },
+    { "episodeTitle": "Apple WWDC Recap",              "feedTitle": "Tech Weekly",      "dateShort": "Apr 30, 2025", "dateLong": "April 30, 2025", "duration": "48 min" },
+    { "episodeTitle": "How prions break the rules",    "feedTitle": "Radiolab",         "dateShort": "Apr 29, 2025", "dateLong": "April 29, 2025", "duration": "57 min" },
+    { "episodeTitle": "Quantum computing in 10 years?","feedTitle": "Science Friday",   "dateShort": "Apr 28, 2025", "dateLong": "April 28, 2025", "duration": "21 min" }
+  ]
+}

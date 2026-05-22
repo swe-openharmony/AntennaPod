@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "AntennaPod podcast manager (HarmonyOS spec-to-impl build)",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}

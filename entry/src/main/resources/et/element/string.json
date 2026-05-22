@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Lisa taskuhääling"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Tagasi"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Otsi taskuhäälingut…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Lisa taskuhääling RSS aadressiga"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Lisa kohalik kaust"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Otsi Apple Podcastsist"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Search fyyd-ist"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Otsi Podcast Indexist"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Impordi taskuhäälingute nimekiri (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Peata"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Keri tagasi"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Esitamise kiirus"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Edasikerimine"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Jäta saade vahele"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Ära enam näita"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "saate märkmete lugemiseks pühi üles"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Saate märkmed"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Eelmine peatükk"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Peatükid"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Järgmine peatükk"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Vajuta üksikasjade nägemiseks."
+    },
+    {
+      "name": "feed",
+      "value": "Taskuhääling"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Ava"
+    },
+    {
+      "name": "episode",
+      "value": "Saade"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Olek"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Taskuhäälingut hostiv server ei leia faili. See võib olla kustutatud."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Tehnilised üksikasjad"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "Faili URL"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Allalaadimise logi"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Näita silte ülalpool (ainult külgnavigeerimine)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Näidatakse ainult korduvad sildid kõikidest valitud tellimustest. Muud sildid jäävad muutmata."
+    },
+    {
+      "name": "add_tag",
+      "value": "Lisa silt"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Mine postkasti"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtreeritud"
+    },
+    {
+      "name": "include_terms",
+      "value": "Näita saated, mis on tähistatud vähemalt ühega järgmistest mõistetest"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Välista saated, mis on tähistatud vähemalt ühega järgmistest mõistetest"
+    },
+    {
+      "name": "add_term",
+      "value": "Lisa mõiste"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Välista saated lühemad kui"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minutit"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistika"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Kõik taskuhäälingud »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Toeta"
+    },
+    {
+      "name": "description_label",
+      "value": "Kirjeldus"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Telli"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Taasta"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Näita infot"
+    },
+    {
+      "name": "filter",
+      "value": "Filter"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Näita taskuhäälingu seadeid"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Viimane värskendamine ebaõnnestus. Puuduta üksikasjade jaoks."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Sa pole veel seda taskuhäälingut tellinud. Telli tasuta, et sellele hõlpsamini juurde pääseda ja selle esitusajalugu säilitada."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Saadete eelvaade"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Postkastis"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Märgitud lemmikuks"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Järjekorras"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Ava taskuhääling"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Element ei sisalda meediafaili"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Taskuhäälingu seaded"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Jäta vahele algusest"
+    },
+    {
+      "name": "time_seconds",
+      "value": "sekundit"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Jäta vahele lõpust"
+    },
+    {
+      "name": "reset",
+      "value": "Nulli"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Kinnita"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Tellimused"
+    },
+    {
+      "name": "home_label",
+      "value": "Avakuva"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Tere tulemast AntennaPodi!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Sul ei ole veel ühtegi taskuhäälingu tellimust. Ava menüü, et lisada taskuhääling."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Sega soovitused"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Vaata aasta üle"
+    },
+    {
+      "name": "close_label",
+      "value": "Sulge"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Sinu viimase aasta populaarseimad taskuhäälingud ja statistika. Ainult sinu telefonis."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Laadi järgmine lehekülg"
+    },
+    {
+      "name": "settings_label",
+      "value": "Seaded"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Loobu"
+    },
+    {
+      "name": "global_default",
+      "value": "Üldine vaikeväärtus"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Helis vaikuse vahele jätmine"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Vähenda kiirust"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Suurenda kiirust"
+    },
+    {
+      "name": "no",
+      "value": "Ei"
+    },
+    {
+      "name": "yes",
+      "value": "Jah"
+    },
+    {
+      "name": "queue_label",
+      "value": "Järjekord"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPodi arendavad vabatahtlikud oma vabast ajast. Näita, et hindad nende tööd ja anna hea hinne."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Hinda AntennaPodi"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Soovid kaasa lüüa? Ükskõik kas tahad tõlkida, pakkuda tuge, disainida, kodeerida, meil on sinu üle hea meel!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Avasta, millega saad kaasa aidata"
+    },
+    {
+      "name": "rating_later",
+      "value": "Hiljem"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Kustuta / arhiveeri"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Kustutamine eemaldab tellimuse koos kõigi selle saadete, allalaadimiste, taasesituste ajaloo ja statistikaga."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arhiveerimine peidab tellimuse loendist ja peatab uute saadete otsimise. Allalaadimised, statistika ja taasesituse olek säilivad."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Kustuta"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arhiveeri"
+    },
+    {
+      "name": "sort",
+      "value": "Sorteeri"
+    },
+    {
+      "name": "search_label",
+      "value": "Otsi"
+    },
+    {
+      "name": "share_label",
+      "value": "Jaga"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Jaga sotsiaalmeedias"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Jaga esitamise asukoht"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Meedia aadress"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Meediafail"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Hoia sordituna"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Eelseaded"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Lisa otsetee"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Luba sellel ekraanil pühkimise tegevused"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Lisa järjekorda"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Pühi vasakule"
+    },
+    {
+      "name": "change_setting",
+      "value": "Muuda"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Pidev taasesitus on seadetes keelatud. Peatub alati saate lõpus."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Määra unetaimer"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Keela unetaimer"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Raputa uuesti alustamiseks"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Enne lõppu lühike värin"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Automaatne unetaimeri aktiveerimine \"Esita\" valimisel"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Muuda ajavahemikku"
+    },
+    {
+      "name": "transcript",
+      "value": "Ärakiri"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Jälgi heli"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Kustuta kuulatud"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Värskenda"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Puhasta ajalugu"
+    },
+    {
+      "name": "delete_label",
+      "value": "Kustuta"
+    },
+    {
+      "name": "download_label",
+      "value": "Laadi alla"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Märgi kui kuulamata"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Märgi kuulatuks"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Eemalda järjekorrast"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Eemalda postkastist"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Lisa lemmikutesse"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Eemalda lemmikutest"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Lähtesta taasesituse asukoht"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Liiguta üles"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Liiguta alla"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Külasta veebilehte"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Ühenda kohalik kaust uuesti"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Muuda voo URLi"
+    },
+    {
+      "name": "multi_select",
+      "value": "Mitme valimine"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Värskenda kogu taskuhääling"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Eemalda kõik postkastist"
+    },
+    {
+      "name": "configure_home",
+      "value": "Seadista avakuva"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Unetaimer"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Audioesitaja nupud"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Lülita ümber ainult helile"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Näita ärakirja"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Kuva kommentaarid"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Vali kõik"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Vali kõik ülemised"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Vali kõik alumised"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Muuda silte"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Hoia uuendatuna"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Saadete teavitused"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Lisa automaatsetesse allalaadimistesse"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Kustuta pärast esitamist"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Nimeta silt ümber"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Kustuta silt"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Ära vali midagi"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Lukusta järjekord"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Tühjenda järjekord"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Loendur"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Tulpade arv"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Nimekiri"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Kuva pealkirjad"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arhiiv"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopeeri lõikelauale"
+    }
+  ]
+}

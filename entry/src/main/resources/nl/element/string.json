@@ -1,0 +1,616 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Podcast toevoegen"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Terug"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Podcast zoeken…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Podcast via RSS adres toevoegen"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Lokale map toevoegen"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Zoek in Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Fyyd doorzoeken"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Zoek in Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Podcastlijst (opml) importeren"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pauzeren"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Terugspoelen"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Afspeelsnelheid"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Vooruit springen"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Aflevering overslaan"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Niet opnieuw tonen"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "veeg omhoog om het wijzigingslog te bekijken"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Notities"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Vorig hoofdstuk"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Hoofdstukken"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Volgend hoofdstuk"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Tik voor meer informatie."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "De server van de podcast host kan het bestand kan vinden. Mogelijk is het verwijderd."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Log downloaden"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Boven labels tonen (alleen zijnavigatie)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Alleen labels die alle geselecteerde abonnementen delen worden getoond. Andere labels worden niet aangepast."
+    },
+    {
+      "name": "add_tag",
+      "value": "Label toekennen"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Ga naar Postvak IN"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Gefilterd"
+    },
+    {
+      "name": "include_terms",
+      "value": "Afleveringen die onderstaande zoektermen bevatten opnemen"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Afleveringen die onderstaande zoektermen bevatten uitsluiten"
+    },
+    {
+      "name": "add_term",
+      "value": "Zoekterm toevoegen"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Afleveringen uitsluiten die korter zijn dan"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minuten"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistieken"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Alle podcasts »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Draag bij"
+    },
+    {
+      "name": "description_label",
+      "value": "Omschrijving"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Abonneren"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Herstellen"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Informatie tonen"
+    },
+    {
+      "name": "filter",
+      "value": "Filter"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Podcastinstellingen tonen"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Vernieuwen mislukt. Tik voor meer informatie."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Je bent nog niet geabonneerd op deze podcast. Abonneer je gratis om er makkelijker toegang toe te krijgen en afspeelgeschiedenis bij te houden."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Preview van afleveringen"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "In Postvak IN"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Toegevoegd aan favorieten"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "In de wachtrij"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Podcast openen"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Het item bevat geen mediabestand"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcastinstellingen"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Eerste overslaan"
+    },
+    {
+      "name": "time_seconds",
+      "value": "seconden"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Laatste overslaan"
+    },
+    {
+      "name": "reset",
+      "value": "Standaardwaarden"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Bevestigen"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Abonnementen"
+    },
+    {
+      "name": "home_label",
+      "value": "Startpagina"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Welkom bij AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Je bent nog niet geabonneerd op een podcast. Open het menu om er een toe te voegen."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Suggesties voor willekeurig afspelen"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Blik terug op het jaar"
+    },
+    {
+      "name": "close_label",
+      "value": "Sluiten"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Jouw top-podcasts en statistieken uit het afgelopen jaar. Exclusief op jouw telefoon."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Volgende pagina laden"
+    },
+    {
+      "name": "settings_label",
+      "value": "Instellingen"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Annuleren"
+    },
+    {
+      "name": "global_default",
+      "value": "Standaardinstelling"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Stiltes in audio overslaan"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Verlaag snelheid"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Verhoog snelheid"
+    },
+    {
+      "name": "no",
+      "value": "Nee"
+    },
+    {
+      "name": "yes",
+      "value": "Ja"
+    },
+    {
+      "name": "queue_label",
+      "value": "Wachtrij"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod wordt door vrijwilligers ontwikkeld, in hun vrije tijd. Deel je waardering van hun werk door een mooie beoordeling achter te laten."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Review AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Wil je helpen? Of je nu wilt vertalen, ondersteunen, ontwerpen of programmeren, we zijn blij met alle bijdragen!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Ontdek manieren om bij te dragen"
+    },
+    {
+      "name": "rating_later",
+      "value": "Later"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Verwijderen / archivereren"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Verwijderen verwijdert ALLE afleveringen inclusief downloads, afspeelgeschiedenis, en statistieken."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Archiveren verbergt het van de abonnementenlijst en stopt automatische updates. Downloads, statistieken en afspeelstatus worden behouden."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Verwijderen"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Archiveren"
+    },
+    {
+      "name": "sort",
+      "value": "Sorteren"
+    },
+    {
+      "name": "search_label",
+      "value": "Zoeken"
+    },
+    {
+      "name": "share_label",
+      "value": "Delen"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Sociaal bericht"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Afspeelpositie herstellen"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Media-adres"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Mediabestand"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Gesorteerd houden"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Voorinstellingen"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Snelkoppeling toevoegen"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Veegacties inschakelen op dit scherm"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Toevoegen aan wachtrij"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Naar links vegen"
+    },
+    {
+      "name": "change_setting",
+      "value": "Wijzigen"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Slaaptimer instellen"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Slaaptimer uitschakelen"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Schudden om opnieuw in te stellen"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vlak voor afloop trillen"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Automatisch de slaaptimer activeren door op afspelen te klikken"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Verander tijdsduur"
+    },
+    {
+      "name": "transcript",
+      "value": "Transcript"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Volg audio"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Afgespeelde bestanden verwijderen"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Verversen"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Geschiedenis wissen"
+    },
+    {
+      "name": "delete_label",
+      "value": "Verwijderen"
+    },
+    {
+      "name": "download_label",
+      "value": "Downloaden"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Markeer als onafgespeeld"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Markeer als afgespeeld"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Verwijderen uit wachtrij"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Verwijderen uit Postvak IN"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Toevoegen aan favorieten"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Verwijderen uit favorieten"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Herstel afspeelpositie"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Naar boven verplaatsen"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Naar beneden verplaatsen"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Website bezoeken"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Lokale map opnieuw koppelen"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Feed-url bewerken"
+    },
+    {
+      "name": "multi_select",
+      "value": "Meervoudige selectie"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Volledige podcast vernieuwen"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Alles verwijderen uit Postvak IN"
+    },
+    {
+      "name": "configure_home",
+      "value": "Startscherm instellen"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Slaaptimer"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Audio-instellingen"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Overschakelen naar audio"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Toon transcript"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Reacties weergeven"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Alles selecteren"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Alles hierboven selecteren"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Alles hieronder selecteren"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Labels bewerken"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Bijgewerkt houden"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Afleveringsmeldingen"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Meenemen bij automatisch downloaden"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Verwijder na afspelen"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Labelnaam wijzigen"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Label verwijderen"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Alles de-selecteren"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Wachtrij vergrendelen"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Wachtrij leegmaken"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Teller"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Aantal kolommen"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Lijst"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Toon titels"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Archief"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopiëren naar klembord"
+    }
+  ]
+}

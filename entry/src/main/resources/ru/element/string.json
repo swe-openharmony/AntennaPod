@@ -1,0 +1,640 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Добавить подкаст"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Назад"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Найти подкаст…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Добавить подкаст по RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Добавить локальную папку"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Поиск в Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Поиск в fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Поиск на Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Импортировать список подкастов (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Пауза"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Назад"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Скорость воспроизведения"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Перемотка вперёд"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Пропустить выпуск"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Больше не показывать"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Чтобы прочесть примечания смахните вверх"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Примечания"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Предыдущая глава"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Главы"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Следующая глава"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Подробнее..."
+    },
+    {
+      "name": "feed",
+      "value": "Подкаст"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Открыть"
+    },
+    {
+      "name": "episode",
+      "value": "Выпуск"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Статус"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Сервер подкаста не может найти запрошенный файл. Возможно он был удалён."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Технические детали"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL-адрес файла"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Журнал скачивания"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Показывать подкаст в основном списке"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Отображаются только общие метки из всех выбранных подписок. Другие метки остаются неизменными."
+    },
+    {
+      "name": "add_tag",
+      "value": "Добавить метку"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Перейти во входящие"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Отфильтровано"
+    },
+    {
+      "name": "include_terms",
+      "value": "Включить выпуски подпадающие под любое из условий"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Исключить выпуски подпадающие под любое из условий"
+    },
+    {
+      "name": "add_term",
+      "value": "Добавить условие"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Исключить выпуски короче чем"
+    },
+    {
+      "name": "time_minutes",
+      "value": "минут"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Статистика"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Все подкасты"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Поддержать"
+    },
+    {
+      "name": "description_label",
+      "value": "Описание"
+    },
+    {
+      "name": "url_label",
+      "value": "Адрес"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Подписаться"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Восстанавливать"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Показать информацию"
+    },
+    {
+      "name": "filter",
+      "value": "Фильтровать"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Показать настройки подкаста"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Последнее обновление не удалось. Подробнее..."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Вы ещё не подписаны на этот подкаст. Облегчите себе доступ и отслеживайте историю воспроизведения бесплатной подпиской."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Предпросмотр выпусков"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Во входящих"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Видео"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Добавлен в избранное"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "В очереди"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Открыть подкаст"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Элемент не содержит медиафайл"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Настройки подкаста"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Промотать первые"
+    },
+    {
+      "name": "time_seconds",
+      "value": "с"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Промотать последние"
+    },
+    {
+      "name": "reset",
+      "value": "Сброс"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Подтвердить"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Подписки"
+    },
+    {
+      "name": "home_label",
+      "value": "Главная"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Привет, это AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Вы ещё не подписаны ни на один подкаст. Откройте меню чтобы добавить подкаст."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Перетасовать рекомендации"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Резюме за год"
+    },
+    {
+      "name": "close_label",
+      "value": "Закрыть"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Ваши самые популярные подкасты и статистика за прошлый год. Эксклюзивно на вашем телефоне."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Загрузить следующую страницу"
+    },
+    {
+      "name": "settings_label",
+      "value": "Настройки"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Отменить"
+    },
+    {
+      "name": "global_default",
+      "value": "По умолчанию"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Пропускать участки тишины"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Уменьшить скорость"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Увеличить скорость"
+    },
+    {
+      "name": "no",
+      "value": "Нет"
+    },
+    {
+      "name": "yes",
+      "value": "Да"
+    },
+    {
+      "name": "queue_label",
+      "value": "Очередь"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod разрабатывается добровольцами в свободное от работы время. Благодарность за проделанную ими работу принимается в виде хорошей оценки."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Оценить AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Хотите присоединиться? Если вы хотите помочь с переводом, поддержкой, дизайном или кодом, мы будем рады вам!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Как внести вклад"
+    },
+    {
+      "name": "rating_later",
+      "value": "Позже"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Удалить / Архив"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "При удалении подписка будет удалена вместе со всеми выпусками, загрузками, историей прослушивания и статистикой."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Архивация скрывает подписку из списка и прекращает поиск новых серий. Сохраняются загрузки, статистика и состояние воспроизведения."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Удалить"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Архив"
+    },
+    {
+      "name": "sort",
+      "value": "Упорядочить"
+    },
+    {
+      "name": "search_label",
+      "value": "Поиск"
+    },
+    {
+      "name": "share_label",
+      "value": "Поделиться"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "поделиться в соцсетях"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "С позицией воспроизведения"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "ссылкой на медиафайл"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "медиафайлом"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Поддерживать упорядоченным"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Заготовки"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Добавить ярлык"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Включить смахивание на этом экране"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Добавить в очередь"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Смахнуть влево"
+    },
+    {
+      "name": "change_setting",
+      "value": "Изменить"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Поставить таймер сна"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Отключить таймер сна"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Сбросить встряхиванием"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Вибрировать перед окончанием"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Запускать таймер сна вместе с началом воспроизведения"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Сменить интервал"
+    },
+    {
+      "name": "transcript",
+      "value": "Расшифровка"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Следовать за аудио"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Удалить прослушанные"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Обновить"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Очистить историю"
+    },
+    {
+      "name": "delete_label",
+      "value": "Удалить"
+    },
+    {
+      "name": "download_label",
+      "value": "Скачать"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Отметить как непрослушанный"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Отметить как прослушанное"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Убрать из очереди"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Убрать из входящих"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Добавить в избранное"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Убрать из избранного"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Сбросить позицию"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Переместить вверх"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Переместить вниз"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Посетить сайт"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Переподключить локальную папку"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Изменить адрес канала"
+    },
+    {
+      "name": "multi_select",
+      "value": "Множественный выбор"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Обновить весь подкаст"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Убрать все из входящих"
+    },
+    {
+      "name": "configure_home",
+      "value": "Настроить главную"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Таймер сна"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Управление звучанием"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Переключиться на аудио"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Показать расшифровку"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Показать обсуждение"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Выбрать все"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Выбрать все выше"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Выбрать все ниже"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Править метки"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Постоянно обновлять"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Уведомления о новых выпусках"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Добавить в автозагрузки"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Удалять по окончании"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Переименовать тег"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Удалить метку"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Снять выбор"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Заблокировать очередь"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Очистить очередь"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Счётчик"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Количество колонок"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Списком"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Названия подписок"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Архив"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Скопировать в буфер"
+    }
+  ]
+}

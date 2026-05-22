@@ -1,0 +1,564 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "ポッドキャストを追加"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "戻る"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "ポッドキャストの検索…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "RSS アドレスでポッドキャストを追加"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "ローカルフォルダーを追加"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Apple Podcast を検索"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "fyyd を検索"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Podcast Index を検索"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "ポッドキャストリストのインポート (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "一時停止"
+    },
+    {
+      "name": "rewind_label",
+      "value": "巻き戻し"
+    },
+    {
+      "name": "playback_speed",
+      "value": "再生速度"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "早送り"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "エピソードをスキップ"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "今後表示しない"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "上にスワイプしてショーノートを読む"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "ショーノート"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "前のチャプター"
+    },
+    {
+      "name": "chapters_label",
+      "value": "チャプター"
+    },
+    {
+      "name": "next_chapter",
+      "value": "次のチャプター"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "タップして詳細を表示します。"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "ポッドキャストのホストサーバーがファイルの場所を認識していません。削除されている可能性があります。"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "ダウンロードログ"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "このポッドキャストをメインリストに表示"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "選択されたすべての購読に共通するタグだけが表示されます。その他のタグは影響を受けません。"
+    },
+    {
+      "name": "add_tag",
+      "value": "タグを追加"
+    },
+    {
+      "name": "filtered_label",
+      "value": "フィルター処理されています"
+    },
+    {
+      "name": "include_terms",
+      "value": "以下の用語のいずれかを含むエピソードのみを含める"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "以下の用語のいずれかを含むエピソードを除外する"
+    },
+    {
+      "name": "add_term",
+      "value": "用語を追加"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "指定時間より短いエピソードを除外する"
+    },
+    {
+      "name": "time_minutes",
+      "value": "分"
+    },
+    {
+      "name": "statistics_label",
+      "value": "統計情報"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "すべてのポッドキャスト »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "サポート"
+    },
+    {
+      "name": "description_label",
+      "value": "説明"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "購読"
+    },
+    {
+      "name": "show_info_label",
+      "value": "情報を表示"
+    },
+    {
+      "name": "filter",
+      "value": "フィルター"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "ポッドキャスト設定を表示"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "最後の更新に失敗しました。タップすると詳細が表示されます。"
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "このポッドキャストはまだ購読していません。簡単に無料でアクセスし、再生履歴を保存できるように購読してください。"
+    },
+    {
+      "name": "preview_episodes",
+      "value": "エピソードプレビュー"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "受信トレイ内"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "動画"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "お気に入りに追加済み"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "キューに追加済み"
+    },
+    {
+      "name": "open_podcast",
+      "value": "ポッドキャストを開く"
+    },
+    {
+      "name": "no_media_label",
+      "value": "アイテムにメディアファイルが含まれていません"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "ポッドキャスト設定"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "最初をスキップ"
+    },
+    {
+      "name": "time_seconds",
+      "value": "秒"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "最後をスキップ"
+    },
+    {
+      "name": "reset",
+      "value": "リセット"
+    },
+    {
+      "name": "confirm_label",
+      "value": "確認"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "購読"
+    },
+    {
+      "name": "home_label",
+      "value": "ホーム"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "ようこそ、AntennaPod へ！"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "現在、購読しているポッドキャストがありません。メニューを開いてポッドキャストを追加してください。"
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "提案をシャッフル"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "年間レビュー"
+    },
+    {
+      "name": "close_label",
+      "value": "閉じる"
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "次のページをロード"
+    },
+    {
+      "name": "settings_label",
+      "value": "設定"
+    },
+    {
+      "name": "cancel_label",
+      "value": "キャンセル"
+    },
+    {
+      "name": "global_default",
+      "value": "全般のデフォルト"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "無音の音声部分をスキップ"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "速度ダウン"
+    },
+    {
+      "name": "increase_speed",
+      "value": "速度アップ"
+    },
+    {
+      "name": "no",
+      "value": "いいえ"
+    },
+    {
+      "name": "yes",
+      "value": "はい"
+    },
+    {
+      "name": "queue_label",
+      "value": "キュー"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod は、ボランティアの人たちが自由時間に開発しています。素晴らしい評価を付けて、彼らの仕事に対する感謝を共有してください。"
+    },
+    {
+      "name": "rating_rate",
+      "value": "AntennaPod を評価"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "翻訳、サポート、デザイン、またはコーディングといった形で貢献してくれると嬉しいです!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "貢献する方法"
+    },
+    {
+      "name": "rating_later",
+      "value": "後で"
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "ポッドキャストを削除"
+    },
+    {
+      "name": "sort",
+      "value": "並べ替え"
+    },
+    {
+      "name": "search_label",
+      "value": "検索"
+    },
+    {
+      "name": "share_label",
+      "value": "共有"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "SNS向けメッセージ"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "再生位置を含める"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "メディアアドレス"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "メディアファイル"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "ソート順を保持"
+    },
+    {
+      "name": "speed_presets",
+      "value": "プリセット"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "ショートカットの追加"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "この画面でのスワイプ操作を有効にする"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "キューに追加"
+    },
+    {
+      "name": "swipe_left",
+      "value": "左へスワイプ"
+    },
+    {
+      "name": "change_setting",
+      "value": "変更"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "スリープタイマーをセット"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "スリープタイマーを無効にする"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "振ってリセット"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "終了前に短く振動"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "再生をタップした時に自動的にスリープタイマーを有効化"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "時間の間隔を変更"
+    },
+    {
+      "name": "transcript",
+      "value": "書き起こし"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "再生済みを削除"
+    },
+    {
+      "name": "refresh_label",
+      "value": "更新"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "履歴をクリア"
+    },
+    {
+      "name": "delete_label",
+      "value": "削除"
+    },
+    {
+      "name": "download_label",
+      "value": "ダウンロード"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "キューから削除"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "受信トレイから取り除く"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "お気に入りに追加"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "お気に入りから削除"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "先頭に移動"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "最後に移動"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Webサイトを訪問"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "ローカルフォルダーの再接続"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "フィードのURLを編集"
+    },
+    {
+      "name": "multi_select",
+      "value": "複数選択"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "ポッドキャストをすべて更新"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "受信トレイからすべて取り除く"
+    },
+    {
+      "name": "configure_home",
+      "value": "ホーム画面の設定"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "スリープタイマー"
+    },
+    {
+      "name": "audio_controls",
+      "value": "オーディオコントロール"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "オーディオのみに切り替える"
+    },
+    {
+      "name": "show_transcript",
+      "value": "書き起こしを表示"
+    },
+    {
+      "name": "select_all_label",
+      "value": "すべてを選択"
+    },
+    {
+      "name": "select_all_above",
+      "value": "上のすべてを選択"
+    },
+    {
+      "name": "select_all_below",
+      "value": "下のすべてを選択"
+    },
+    {
+      "name": "edit_tags",
+      "value": "タグを編集"
+    },
+    {
+      "name": "keep_updated",
+      "value": "最新の状態を保つ"
+    },
+    {
+      "name": "episode_notification",
+      "value": "エピソードの通知"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "自動ダウンロードに含める"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "再生後に削除"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "タグ名を変更"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "タグを削除"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "選択解除"
+    },
+    {
+      "name": "lock_queue",
+      "value": "キューをロック"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "キューをクリア"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "購読カウンターを設定"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "列数"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "リスト"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "タイトルを表示"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "クリップボードにコピー"
+    }
+  ]
+}

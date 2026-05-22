@@ -1,0 +1,616 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Lisää podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Takaisin"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Etsi podcastia…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Lisää podcast RSS-osoitteesta"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Lisää paikallinen kansio"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Etsi Apple Podcasteista"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Etsi fyyd:sta"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Etsi Podcast-hakemisto"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Tuo podcastien lista (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Tauko"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Kelaa takaisin"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Toistonopeus"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Pikakelaus eteenpäin"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Ohita jakso"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Älä näytä uudestaan"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "pyyhkäise ylös nähdäksesi jaksomuistion"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Jaksomuistio"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Edellinen kappale"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Kappaleet"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Seuraava kappale"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Napauta nähdäksesi lisätiedot."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Podcastin palvelin ei tiedä, mistä tiedosto löytyy. Se saattaa olla poistettu."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Latausloki"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Näytä yllä olevat tunnisteet (vain sivunavigointi)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Vain yleiset tunnisteet kaikista valituista tilauksista näytetään. Muut tunnisteet pysyvät ennallaan."
+    },
+    {
+      "name": "add_tag",
+      "value": "Lisää tunniste"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Siirry postilaatikkoon"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Suodatettu"
+    },
+    {
+      "name": "include_terms",
+      "value": "Sisällytä vain jaksot, jotka sisältävät minkä tahansa allaolevista termeistä"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Jätä ulkopuolelle jaksot, jotka sisältävät minkä tahansa allaolevista termeistä"
+    },
+    {
+      "name": "add_term",
+      "value": "Lisää termi"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Jätä ulkopuolelle lyhyemmät jaksot kuin"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minuuttia"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Tilastot"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Kaikki podcastit »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Tue"
+    },
+    {
+      "name": "description_label",
+      "value": "Kuvaus"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Tilaa"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Palauta"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Näytä tiedot"
+    },
+    {
+      "name": "filter",
+      "value": "Suodin"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Näytä podcastin asetukset"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Viimeisin päivitys epäonnistui. Paina tästä saadaksesi lisätietoja."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Et ole vielä tilannut tätä podcastia. Tilaa ilmaiseksi, jotta pääset käyttämään sitä helpommin ja säilyttämään sen toistohistorian."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Jaksojen esikatselu"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Saapuneissa"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Merkitty suosikiksi"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Jonossa"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Avaa podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Kohde ei sisällä mediatiedostoa"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcastin asetukset"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Ohita alusta"
+    },
+    {
+      "name": "time_seconds",
+      "value": "sekuntia"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Ohita lopusta"
+    },
+    {
+      "name": "reset",
+      "value": "Resetoi"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Vahvista"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Tilaukset"
+    },
+    {
+      "name": "home_label",
+      "value": "Koti"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Tervetuloa AntennaPodiin!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Et ole vielä tilannut yhtään podcastia. Avaa valikko lisätäksesi podcastin."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Sekoitusehdotukset"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Tarkastele vuotta"
+    },
+    {
+      "name": "close_label",
+      "value": "Sulje"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Suosituimmat podcastisi ja tilastosi kuluneelta vuodelta. Yksinomaan puhelimellasi."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Lataa seuraava sivu"
+    },
+    {
+      "name": "settings_label",
+      "value": "Asetukset"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Peruuta"
+    },
+    {
+      "name": "global_default",
+      "value": "Globaali oletus"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Ohita hiljaisuus"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Hidasta"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Nopeuta"
+    },
+    {
+      "name": "no",
+      "value": "Ei"
+    },
+    {
+      "name": "yes",
+      "value": "Kyllä"
+    },
+    {
+      "name": "queue_label",
+      "value": "Jono"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPodia kehittävät vapaaehtoiset vapaa-ajallaan. Jaa arvostuksesi heidän työstään jättämällä hyvä arvosana."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Arvostele AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Haluatko liittyä? Halusitpa sitten kääntää, tukea, suunnitella tai koodata, otamme sinut mielellämme käyttöön!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Tutustu tapoihin osallistua"
+    },
+    {
+      "name": "rating_later",
+      "value": "Myöhemmin"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Poista/arkistoi"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Poistaminen poistaa KAIKKI podcastin jaksot sekä niiden lataukset, toistohistorian ja tilastot."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arkistointi piilottaa podcastin tilausluettelosta ja estää sen päivitykset. Lataukset, tilastot ja toistotila säilytetään."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Poista"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arkistoi"
+    },
+    {
+      "name": "sort",
+      "value": "Lajittele"
+    },
+    {
+      "name": "search_label",
+      "value": "Etsi"
+    },
+    {
+      "name": "share_label",
+      "value": "Jaa"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Some-viesti"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Sisällytä toistokohta"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Median osoite"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Mediatiedosto"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Pidä lajiteltuna"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Esiasetukset"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Lisää pikakuvake"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Ota pyyhkäisytoiminnot käyttöön tälle näkymälle"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Lisää jonoon"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Pyyhkäisy vasemmalle"
+    },
+    {
+      "name": "change_setting",
+      "value": "Muuta"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Aseta uniajastin"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Lopeta uniajastin"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Ravista nollataksesi"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Värise ennen loppua"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Aktivoi uniajastin automaattisesti, kun painat toistopainiketta"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Muuta aikaaluetta"
+    },
+    {
+      "name": "transcript",
+      "value": "Transkriptio"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Seuraa ääntä"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Poista toistetut"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Virkistä"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Tyhjennä historia"
+    },
+    {
+      "name": "delete_label",
+      "value": "Poista"
+    },
+    {
+      "name": "download_label",
+      "value": "Lataa"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Merkitse toistamattomaksi"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Merkitse toistetuksi"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Poista jonosta"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Poista saapuneista"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Lisää suosikkeihin"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Poista suosikeista"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Palauta toistokohta"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Siirrä ylimmäiseksi"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Siirrä alimmaikseksi"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Vieraile verkkosivustolla"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Yhdistä paikallinen kansio uudelleen"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Muokkaa syötteen URLia"
+    },
+    {
+      "name": "multi_select",
+      "value": "Monivalinta"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Päivitä podcast"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Poista kaikki saapuneista"
+    },
+    {
+      "name": "configure_home",
+      "value": "Määritä kotinäyttö"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Uniajastin"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Audiokontrollit"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Vain ääni"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Näytä transkriptio"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Näytä kommentit"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Valitse kaikki"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Valitse kaikki yllä"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Valitse kaikki alla"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Muokkaa tunnisteita"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Pidä päivitettynä"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Jakson ilmoitukset"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Lataa automaattisesti"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Poista toistamisen jälkeen"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Nimeä tunniste uudelleen"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Poista tunniste"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Poista valinta kaikista"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Lukitse jono"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Tyhjennä jono"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Laskuri"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Sarakkeiden määrä"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Lista"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Näytä otsikot"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arkisto"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopioi leikepöydälle"
+    }
+  ]
+}

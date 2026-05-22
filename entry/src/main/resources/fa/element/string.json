@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "افزودن پادپخش"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "عقب"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "جست‌.جوی پادپخش…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "افزودن پادپخش با نشانی RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "پوشه محلی را بیافزایید"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "جستجوی پادپخش‌های اپل"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "در fyyd جستجو کن"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "جستجوی Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "درون‌ریزی فهرست پادپخس (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "مکث"
+    },
+    {
+      "name": "rewind_label",
+      "value": "پس‌روی"
+    },
+    {
+      "name": "playback_speed",
+      "value": "سرعت پخش"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "پیشبرد سریع"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "رد شدن از قسمت"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "دوباره نمایش نده"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "برای خواندن متن نمایش به سمت بالا بکشید"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "متن نمایش"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "فصل پیش"
+    },
+    {
+      "name": "chapters_label",
+      "value": "فصل‌ها"
+    },
+    {
+      "name": "next_chapter",
+      "value": "فصل بعد"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "برای مشاهده جزئیات ضربه بزنید."
+    },
+    {
+      "name": "feed",
+      "value": "پادپخش"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "گشودن"
+    },
+    {
+      "name": "episode",
+      "value": "قسمت"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "وضعیت"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "کارساز میزبان پادپخش نمی‌داند پرونده را کجا بیابد. شاید پاک شده باشد."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "جزییات فنی"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "نشانی پرونده"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "گزارش بارگیری"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "نمایش برجسب‌های بالا (فقط پیمایش جانبی)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "تنها برجسب‌های معمول از تمامی اشتراک‌های گزیده نشان داده می‌شوند. دیگر برچسب‌ها تأثیر نمی‌پذیرند."
+    },
+    {
+      "name": "add_tag",
+      "value": "افزودن برچسب"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "رفتن به صندوق ورودی"
+    },
+    {
+      "name": "filtered_label",
+      "value": "فیلتر شده"
+    },
+    {
+      "name": "include_terms",
+      "value": "فقط قسمت هایی را شامل هر یک از عبارات زیر را نگه دار"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "قسمت‌های دارای هر یک از عبارات زیر را بردارید"
+    },
+    {
+      "name": "add_term",
+      "value": "افزودن عبارت"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "برداشتن قسمت‌های کوتاه‌تر از"
+    },
+    {
+      "name": "time_minutes",
+      "value": "دقیقه"
+    },
+    {
+      "name": "statistics_label",
+      "value": "آمار"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "همهٔ پادپخش‌ها »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "حمایت"
+    },
+    {
+      "name": "description_label",
+      "value": "شرح"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "اشتراک"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "بازگردانی"
+    },
+    {
+      "name": "show_info_label",
+      "value": "نمایش اطلاعات"
+    },
+    {
+      "name": "filter",
+      "value": "فیلتر"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "نمایش تنظیمات پادپخش"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "آخرین تازه‌سازی شکست خورد. برای دیدن جزییات بزنید."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "هنوز مشترک این پادپخش نیستید. برای دسترسی آسان‌تر و نگه‌داشتن تاریخچه پخش‌اش، رایگان مشترک شوید."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "پیش‌نمایش قسمت‌ها"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "در صندوق ورودی"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "ویدئو"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "علامتگذاری به عنوان مورد علاقه"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "در فهرست پخش"
+    },
+    {
+      "name": "open_podcast",
+      "value": "گشودن پادپخش"
+    },
+    {
+      "name": "no_media_label",
+      "value": "مورد پروندهٔ رسانه‌ای ندارد"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "تنظیمات پادپخش"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "پرش به اول"
+    },
+    {
+      "name": "time_seconds",
+      "value": "ثانیه"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "پرش به آخر"
+    },
+    {
+      "name": "reset",
+      "value": "بازنشانی"
+    },
+    {
+      "name": "confirm_label",
+      "value": "تأیید"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "اشتراک‌ها"
+    },
+    {
+      "name": "home_label",
+      "value": "خانه"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "به آنتناپاد خوش‌آمدید!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "هنوز مشترک پادپخشی نشده‌اید. گشودن فهرست برای افزودن پادپخش."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "بُر زدن پیشنهادها"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "بازبینی سال"
+    },
+    {
+      "name": "close_label",
+      "value": "بستن"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "آمار سال گذشته و برترین پادپخش‌هایتان. فقط روی تلفن خودتان."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "صفحه بعدی را لود کن"
+    },
+    {
+      "name": "settings_label",
+      "value": "تنظیمات"
+    },
+    {
+      "name": "cancel_label",
+      "value": "لغو"
+    },
+    {
+      "name": "global_default",
+      "value": "پیش‌گزیدهٔ سرتاسری"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "پرش از سکوت در صدا"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "کاهش سرعت"
+    },
+    {
+      "name": "increase_speed",
+      "value": "افزایش سرعت"
+    },
+    {
+      "name": "no",
+      "value": "خیر"
+    },
+    {
+      "name": "yes",
+      "value": "بله"
+    },
+    {
+      "name": "queue_label",
+      "value": "صف"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "آنتناپاد به دست داوطلبانی در زمان آزادشان توسعه یافته. با دادن رتبه خوب از آنان قدردانی کنید."
+    },
+    {
+      "name": "rating_rate",
+      "value": "رتبه‌دهی به آنتناپاد"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "می‌خواهید بپیوندید؟ چه بخواهید ترجمه، پشتیبانی، طراحی یا کدزنی کنید از داشتن‌تان خوشحال خواهیم بود!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "کشف راه‌هایی برای مشارکت"
+    },
+    {
+      "name": "rating_later",
+      "value": "بعداً"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "حذف یا بایگانی"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "حذف کردن اشتراک تمامی قسمت‌ها، بارگیری‌ها، تاریخچهٔ پخش و آمارهایش را برمی‌دارد."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "بایگانی کردن اشتراک را از سیاهه نهفته و گشتن به دنبال قسمت‌های جدید را متوقّف می‌کند. بارگیری‌ها، آمارها و وضعیت پخش نگه داشته خواهد شد."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "حذف"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "بایگانی"
+    },
+    {
+      "name": "sort",
+      "value": "مرتب‌سازی"
+    },
+    {
+      "name": "search_label",
+      "value": "جستجو"
+    },
+    {
+      "name": "share_label",
+      "value": "هم‌رسانی"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "پیام اجتماعی"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "موقعیت پخش را لحاظ کنید"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "نشانی رسانه"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "پروندهٔ رسانه"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "مرتب‌شده نگه دار"
+    },
+    {
+      "name": "speed_presets",
+      "value": "پیش تنظیم‌ها"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "افزودن میان‌بر"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "به کار انداختن کنش‌های کشیدنی برای این صفحه"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "افزودن به صف"
+    },
+    {
+      "name": "swipe_left",
+      "value": "کشیدن به چپ"
+    },
+    {
+      "name": "change_setting",
+      "value": "تغییر"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "پخش ادامه دار در تنظیمات از کار افتاده. همواره در پایان قسمت‌ها متوقّف می‌شود."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "تنظیم زمان‌سنج خواب"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "از کار انداختن زمان‌سنج خواب"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "تکان دادن برای بازنشانی"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "لرزش کوتاه پیش از پایان"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "فعّال سازی خودکار شمارشگر معکوس خواب هنگام زدن پخش"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "زمان‌های تعویض"
+    },
+    {
+      "name": "transcript",
+      "value": "ترانوشته"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "پیروی از صدا"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "پاک‌کردن پخش‌شده‌ها"
+    },
+    {
+      "name": "refresh_label",
+      "value": "تازه کردن"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "پاک‌سازی تاریخچه"
+    },
+    {
+      "name": "delete_label",
+      "value": "پاک‌کردن"
+    },
+    {
+      "name": "download_label",
+      "value": "بارگیری"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "علامت به پخش نشده"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "علامت به پخش شده"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "برداشتن از صف"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "برداشتن از صندوق ورودی"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "افزودن به برگزیدگان"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "برداشتن از برگزیدگان"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "بازنشانی موقعیت پخش"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "انتقال به بالا"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "انتقال به پایین"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "رفتن به پایگاه وب"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "اتصال دوباره پوشه محلی"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "URL فید را ویرایش کنید"
+    },
+    {
+      "name": "multi_select",
+      "value": "چند گزینه‌ای"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "نوسازی پادپخش کامل"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "همه موارد را از صندوق ورودی بردار"
+    },
+    {
+      "name": "configure_home",
+      "value": "پیکربندی صفحهٔ اصلی"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "زمان‌سنج خواب"
+    },
+    {
+      "name": "audio_controls",
+      "value": "هدایت‌های صدا"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "تغییر به فقط صدا"
+    },
+    {
+      "name": "show_transcript",
+      "value": "نمایش ترانوشته"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "نمایش دیدگاه‌ها"
+    },
+    {
+      "name": "select_all_label",
+      "value": "انتخاب همه"
+    },
+    {
+      "name": "select_all_above",
+      "value": "انتخاب همهٔ بالایی‌ها"
+    },
+    {
+      "name": "select_all_below",
+      "value": "انتخاب همهٔ پایینی‌ها"
+    },
+    {
+      "name": "edit_tags",
+      "value": "ویرایش برچسب‌ها"
+    },
+    {
+      "name": "keep_updated",
+      "value": "به‌روز ماندن"
+    },
+    {
+      "name": "episode_notification",
+      "value": "آگاه‌سازهای قسمت"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "شامل بارگیری خودکار شود"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "پاک‌کردن پس از پخش"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "تغییر نام برچسب"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "پاک‌کردن برچسب"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "انتخاب هیچ"
+    },
+    {
+      "name": "lock_queue",
+      "value": "قفل صف"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "پاک سازی صف"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "شمارشگر"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "تعداد ستون ها"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "فهرست"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "نمایش عنوان‌ها"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "بایگانی"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "کپی به کلیپ بورد"
+    }
+  ]
+}

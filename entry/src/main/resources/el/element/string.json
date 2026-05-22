@@ -1,0 +1,572 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Προσθήκη podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Πίσω"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Αναζήτηση podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Προσθήκη podcast με τη διεύθυνση RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Προσθήκη τοπικού φακέλου"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Αναζήτηση σε Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Αναζήτηση σε fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Αναζήτηση σε Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Εισαγωγή λίστας podcast (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Παύση"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Ξαναγυρίστε"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Ταχύτητα αναπαραγωγής"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Γρήγορη-μετάβαση"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Παράλειψη επεισοδίου"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Να μην εμφανιστεί ξανά"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Σύρετε προς τα πάνω για να δείτε τις σημειώσεις"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Σημειώσεις"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Προηγούμενο κεφάλαιο"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Κεφάλαια"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Επόμενο κεφάλαιο"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Πατήστε για λεπτομέρειες."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Ο διακομιστής του podcast δεν μπορεί να εντοπίσει το αρχείο. Πιθανόν να έχει διαγραφεί."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Αρχείο καταγραφής λήψεων"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Εμφάνιση του podcast στην κύρια λίστα"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Εμφανίζονται μόνο οι κοινές ετικέτες από όλες τις επιλεγμένες συνδρομές. Οι άλλες ετικέτες παραμένουν ανέπαφες."
+    },
+    {
+      "name": "add_tag",
+      "value": "Προσθήκη ετικέτας"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Φιλτραρισμένα"
+    },
+    {
+      "name": "include_terms",
+      "value": "Συμπερίληψη μόνο επεισοδίων που περιέχουν οποιοδήποτε από τους παρακάτω όρους"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Αποκλεισμός επεισοδίων που περιέχουν οποιοδήποτε από τους παρακάτω όρους"
+    },
+    {
+      "name": "add_term",
+      "value": "Προσθήκη όρου"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Αποκλεισμός επεισοδίων μικρότερων από"
+    },
+    {
+      "name": "time_minutes",
+      "value": "λεπτά"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Στατιστικά"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Όλα τα podcasts »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Υποστήριξη"
+    },
+    {
+      "name": "description_label",
+      "value": "Περιγραφή"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Εγγραφή"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Εμφάνιση πληροφοριών"
+    },
+    {
+      "name": "filter",
+      "value": "Φίλτρο"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Εμφάνιση ρυθμίσεων podcast"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Η τελευταία ανανέωση απέτυχε. Πατήστε για να δείτε λεπτομέρειες."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Δεν έχετε εγγραφεί ακόμα σε αυτό το podcast. Εγγραφείτε δωρεάν για να έχετε πιο εύκολη πρόσβαση και να διατηρήσετε το ιστορικό αναπαραγωγής του."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Προεπισκόπηση επεισοδίου"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Στα εισερχόμενα"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Βίντεο"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Επισημάνθηκε ως αγαπημένο"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Στην ουρά"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Άνοιγμα podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Το αντικείμενο δεν περιλαμβάνει ένα αρχείο πολυμέσων"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Ρυθμίσεις podcast"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Παράλειψη αρχικού"
+    },
+    {
+      "name": "time_seconds",
+      "value": "δευτερόλεπτα"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Παράλειψη τελευταίου"
+    },
+    {
+      "name": "reset",
+      "value": "Επαναφορά"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Επιβεβαίωση"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Συνδρομές"
+    },
+    {
+      "name": "home_label",
+      "value": "Αρχική"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Καλωσήρθατε στο Antennapod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Δεν έχετε εγγραφεί ακόμα σε κανένα podcast. Ανοίξτε το μενού για να προσθέσετε ένα podcast."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Ανακάτεμα προτάσεων"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Ανασκόπηση του έτους"
+    },
+    {
+      "name": "close_label",
+      "value": "Κλείσιμο"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Τα κορυφαία podcasts και στατιστικά στοιχεία σας από το περασμένο έτος. Αποκλειστικά στο τηλέφωνό σας."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Φόρτωση επόμενης σελίδας"
+    },
+    {
+      "name": "settings_label",
+      "value": "Ρυθμίσεις"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Ακύρωση"
+    },
+    {
+      "name": "global_default",
+      "value": "Καθολική προεπιλογή"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Παράλειψη σιωπών ήχου"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Μείωση ταχύτητας"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Αύξηση ταχύτητας"
+    },
+    {
+      "name": "no",
+      "value": "Όχι"
+    },
+    {
+      "name": "yes",
+      "value": "Ναι"
+    },
+    {
+      "name": "queue_label",
+      "value": "Ουρά"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "Το AntennaPod δημιουργήθηκε από εθελοντές στον ελεύθερο τους χρόνο. Θα χαρούμε αν εκτιμήσετε τη δουλειά μας αφήνοντας μια ωραία αξιολόγηση."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Βαθμολογήστε το AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Θέλετε να συμμετέχετε; Είτε θέλετε να μεταφράσετε, να υποστηρίξετε, να σχεδιάσετε ή να γράψετε κώδικα, θα χαρούμε να σας έχουμε μαζί μας!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Ανακαλύψετε τρόπους να συνεισφέρετε"
+    },
+    {
+      "name": "rating_later",
+      "value": "Αργότερα"
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Αφαίρεση podcast"
+    },
+    {
+      "name": "sort",
+      "value": "Ταξινόμηση"
+    },
+    {
+      "name": "search_label",
+      "value": "Αναζήτηση"
+    },
+    {
+      "name": "share_label",
+      "value": "Κοινοποίηση"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Κοινωνικό μήνυμα"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Συμπερίληψη θέσης αναπαραγωγής"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Διεύθυνση Πολυμέσων"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Αρχείο πολυμέσων"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Διατήρηση ταξινομημένων"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Προεπιλογές"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Προσθήκη συντόμευσης"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Ενεργοποίηση ενεργειών ολίσθησης οθόνης για αυτήν την οθόνη"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Προσθήκη στην ουρά"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Ολίσθηση αριστερά"
+    },
+    {
+      "name": "change_setting",
+      "value": "Αλλαγή"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Ρύθμιση του χρονοδιακόπτη ύπνου"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Απενεργοποίηση χρονοδιακόπτη ύπνου"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Κουνήστε το κινητό για αναίρεση"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Δόνηση λίγο πριν το τέλος"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Αυτόματη ενεργοποίηση του χρονοδιακόπτη ύπνου με το πάτημα αναπαραγωγής"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Αλλαγή του χρονικού διαστήματος"
+    },
+    {
+      "name": "transcript",
+      "value": "Μεταγραφή"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Διαγραφή αναπαραγωγής"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Ανανέωση"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Εκκαθάριση ιστορικού"
+    },
+    {
+      "name": "delete_label",
+      "value": "Διαγραφή"
+    },
+    {
+      "name": "download_label",
+      "value": "Λήψη"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Αφαίρεση από την ουρά"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Αφαίρεση από τα εισερχόμενα"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Προσθήκη στα αγαπημένα"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Αφαίρεση από τα αγαπημένα"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Μετακίνηση στην κορυφή"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Μετακίνηση κάτω"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Επισκεφθείτε την ιστοσελίδα"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Επανασύνδεση τοπικού φακέλου"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Επεξεργασία URL ροής"
+    },
+    {
+      "name": "multi_select",
+      "value": "Επιλογή πολλών"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Ανανέωση όλου του podcast"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Αφαίρεση όλων από τα εισερχόμενα"
+    },
+    {
+      "name": "configure_home",
+      "value": "Διαμόρφωση Αρχικής Οθόνης"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Χρονοδιακόπτης ύπνου"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Έλεγχοι ήχου"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Μετάβαση σε μόνο ήχο"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Εμφάνιση μεταγραφής"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Εμφάνιση σχολίων"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Επιλογή όλων"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Επιλογή όλων των παραπάνω"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Επιλογή όλων των παρακάτω"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Επεξεργασία ετικετών"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Διατήρηση ενημερωμένων"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Ειδοποιήσεις επεισοδίου"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Συμπερίληψη στην αυτόματη λήψη"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Διαγραφή μετά την αναπαραγωγή"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Μετονομασία ετικέτας"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Διαγραφή ετικέτας"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Αποεπιλογή όλων"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Κλείδωμα ουράς"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Εκκαθάριση ουράς"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Ορίστε μετρητή συνδρομών"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Αριθμός στηλών"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Λίστα"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Εμφάνιση τίτλων"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Αντιγραφή στο πρόχειρο"
+    }
+  ]
+}

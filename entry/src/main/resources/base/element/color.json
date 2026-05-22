@@ -1,0 +1,72 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "primary",
+      "value": "#FF1976D2"
+    },
+    {
+      "name": "on_primary",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "surface",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "on_surface",
+      "value": "#FF1B1B1F"
+    },
+    {
+      "name": "background",
+      "value": "#FFFEFBFF"
+    },
+    {
+      "name": "on_background",
+      "value": "#FF1B1B1F"
+    },
+    {
+      "name": "outline",
+      "value": "#FF757780"
+    },
+    {
+      "name": "grey100",
+      "value": "#fff5f5f5"
+    },
+    {
+      "name": "white",
+      "value": "#ffffffff"
+    },
+    {
+      "name": "non_square_icon_background",
+      "value": "#22777777"
+    },
+    {
+      "name": "image_readability_tint",
+      "value": "#80000000"
+    },
+    {
+      "name": "black",
+      "value": "#ff000000"
+    },
+    {
+      "name": "light_gray",
+      "value": "#ffbfbfbf"
+    },
+    {
+      "name": "feed_text_bg",
+      "value": "#55333333"
+    },
+    {
+      "name": "gradient_075",
+      "value": "#ff1eb0fc"
+    },
+    {
+      "name": "gradient_025",
+      "value": "#ff2e6ff6"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Adaugă podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Înapoi"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Caută podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Adaugă podcast folosind adresa RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Adaugă director local"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Caută în Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Caută în fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Caută în Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importă lista de podcasturi (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pauză"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Înapoi"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Viteza de redare"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Fast-forward"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Sari peste episod"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Nu arătați din nou"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "trageți cu degetul în sus pentru a citi descrierea"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Descriere"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Capitolul precedent"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Capitole"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Următorul capitol"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Atingeți pentru mai multe detalii."
+    },
+    {
+      "name": "feed",
+      "value": "Podcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Deschide"
+    },
+    {
+      "name": "episode",
+      "value": "Episod"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Status"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Serverul podcastului nu știe unde să găsească fisierul dorit. Acesta ar putea fii sters."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Detalii tehnice"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "Adresa URL a fișierului"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Istoric descărcări"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Arată etichetele de mai sus (folosind numai navigația laterală)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Numai etichetele comune din toate abonamentele selectate sunt afișate. Restul etichetelor sunt neafectate."
+    },
+    {
+      "name": "add_tag",
+      "value": "Adaugă etichetă"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Mergi la inbox"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtrate"
+    },
+    {
+      "name": "include_terms",
+      "value": "Include numai episoade ce conțin oricare din termenii de mai jos"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Exclude episoadele ce conțin termenii de mai jos"
+    },
+    {
+      "name": "add_term",
+      "value": "Adaugă termen"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Exclude episoadele mai scurte de"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minute"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistici"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Toate podcasturile »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Suport"
+    },
+    {
+      "name": "description_label",
+      "value": "Descriere"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Abonează-te"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Restabilire"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Arată informații"
+    },
+    {
+      "name": "filter",
+      "value": "Filtrează"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Arată setările pentru podcst"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Ultima împrospătare a eșuat. Apasa pentru mai multe detalii."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Nu eşti abonat la acest podcast. Aboneazăte gratis pentru al accesa mult mai uşor şi pentru a beneficia de un istoric de redare."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Previzualizarea episoadelor"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "În inbox"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Marchează ca favorit"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "În coada de redare"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Deschide podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Obiectul nu conține un fișier media"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Setări podcast"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Ignoră primele secunde"
+    },
+    {
+      "name": "time_seconds",
+      "value": "secunde"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Ignoră ultimele secunde"
+    },
+    {
+      "name": "reset",
+      "value": "Resetează"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Confirmă"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Abonamente"
+    },
+    {
+      "name": "home_label",
+      "value": "Acasă"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Bine ați venit la AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Nu ești abonat la nici-un podcast. Deschide meniul pentru a adăuga un podcast."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Sugestii aleatorii"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Analizează anul"
+    },
+    {
+      "name": "close_label",
+      "value": "închide"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Podcasturile tale de top și statisticile din anul trecut. Exclusiv de pe telefon."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Încarcă următoarea pagină"
+    },
+    {
+      "name": "settings_label",
+      "value": "Setări"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Anulează"
+    },
+    {
+      "name": "global_default",
+      "value": "Prestabilit Global"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Sari peste liniște în fișierul audio"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Micșorează viteza"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Mărește viteza"
+    },
+    {
+      "name": "no",
+      "value": "Nu"
+    },
+    {
+      "name": "yes",
+      "value": "Da"
+    },
+    {
+      "name": "queue_label",
+      "value": "Coadă"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod is dezvoltat de voluntari în timpul lor liber. Apreciază munca lor lăsân o notă de evaluare bună."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Evaluează AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Vrei să ni te alături ? Indiferent dacă dorești să traduci, să programezi sau să susții comunitatea, am fii bucuroși să vă avem!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Descoperă moduri de a contribui"
+    },
+    {
+      "name": "rating_later",
+      "value": "Mai târziu"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Șterge / arhivează"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Ștergerea va elimina toate episoadele, inclusiv descărcările, istoricul redărilor și statisticile."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arhivarea ascunde abonamentele din listă și căutarea de noi episoade va fi oprită. Descărcările, statisticile și starea de redare sunt păstrate."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Șterge"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arhivare"
+    },
+    {
+      "name": "sort",
+      "value": "Sortare"
+    },
+    {
+      "name": "search_label",
+      "value": "Caută"
+    },
+    {
+      "name": "share_label",
+      "value": "Trimiteți"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Mesaj Social"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Include poziția de redare"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Adresa Media"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Fișier media"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Păstrați sortarea"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Presetări"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Adaugă scurtătură"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Activați gesturile pentru acest ecran"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Adaugă la coadă"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Trage cu degetul spre stânga"
+    },
+    {
+      "name": "change_setting",
+      "value": "Schimbă"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Redarea contină este dezactivată în setări. Redare se oprește mereu la finalul fiecărui episod."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Setează cronometru somn"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Oprește cronometru somn"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Scutură telefonul pentru a reseta"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibrează scurt înainte de final"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Activează automat cronometrul de somn în momenul redării"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Schimbă intervalul de timp"
+    },
+    {
+      "name": "transcript",
+      "value": "Transcript"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Follow audio"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Șterge episoadele redate"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Reîncarcă"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Golește istoric"
+    },
+    {
+      "name": "delete_label",
+      "value": "Șterge"
+    },
+    {
+      "name": "download_label",
+      "value": "Descarcă"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Marchează ca neredat"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Marchează ca redat"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Șterge din coadă"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Elimină din inbox"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Adăugă la favorite"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Elimină din favorite"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Resetează poziția de redare"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Mișcați deasupra"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Mișcați dedesubt"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Vizitează website-ul"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Reconectează directorul local"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Editează fluxurile URL"
+    },
+    {
+      "name": "multi_select",
+      "value": "Selectare multiplă"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Reîncarcă tot podcastul"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Elimină tot din inbox"
+    },
+    {
+      "name": "configure_home",
+      "value": "Setează ecranul Acasă"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Cronometru somn"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Control audio"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Schimbă pe modul numai de audio"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Arată transcriptul"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Arată comentarii"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Selectează toate"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Selectează toate deasupra"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Selectează toate dedesubt"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Editează etichetele"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Menține actualizat"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Notificări episoade"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Include în descărcările automate"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Şterge după redare"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Redenumește etichetele"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Șterge eticheta"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Deselectează toate"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Blochează coada"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Golește coada"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Contorul de abonamente"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Numărul de coloane"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Listă"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Arată titurile"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arhivă"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Copiază"
+    }
+  ]
+}

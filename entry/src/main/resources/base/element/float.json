@@ -1,0 +1,80 @@
+{
+  "float": [
+    {
+      "name": "additional_horizontal_spacing",
+      "value": "0vp"
+    },
+    {
+      "name": "drawer_corner_size",
+      "value": "16vp"
+    },
+    {
+      "name": "floating_select_menu_height",
+      "value": "112vp"
+    },
+    {
+      "name": "external_player_height",
+      "value": "64.0vp"
+    },
+    {
+      "name": "text_size_micro",
+      "value": "12.0fp"
+    },
+    {
+      "name": "audioplayer_playercontrols_length_big",
+      "value": "64.0vp"
+    },
+    {
+      "name": "audioplayer_playercontrols_margin",
+      "value": "12.0vp"
+    },
+    {
+      "name": "audioplayer_playercontrols_length",
+      "value": "48.0vp"
+    },
+    {
+      "name": "thumbnail_length_navlist",
+      "value": "40.0vp"
+    },
+    {
+      "name": "text_size_navdrawer",
+      "value": "16.0fp"
+    },
+    {
+      "name": "text_size_small",
+      "value": "14.0fp"
+    },
+    {
+      "name": "listitem_threeline_verticalpadding",
+      "value": "11.0vp"
+    },
+    {
+      "name": "listitem_threeline_textrightpadding",
+      "value": "8.0vp"
+    },
+    {
+      "name": "list_vertical_padding",
+      "value": "8.0vp"
+    },
+    {
+      "name": "thumbnail_length_queue_item",
+      "value": "56.0vp"
+    },
+    {
+      "name": "listitem_threeline_textleftpadding",
+      "value": "16.0vp"
+    },
+    {
+      "name": "listitem_iconwithtext_height",
+      "value": "48.0vp"
+    },
+    {
+      "name": "listitem_icon_leftpadding",
+      "value": "16.0vp"
+    },
+    {
+      "name": "listitem_iconwithtext_textleftpadding",
+      "value": "16.0vp"
+    }
+  ]
+}
