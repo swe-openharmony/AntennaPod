@@ -1,22 +1,4 @@
-// ====================================================================
 // Page: MainQueuePage
-// App: AntennaPod
-// Android baseline screenshot:
-//   - D:/OH-Appforge/_doc_screenshots_v2/AntennaPod/L1_2_queue.png
-// Android view tree:
-//   - D:/OH-Appforge/_doc_screenshots_v2/AntennaPod/L1_2_queue.xml
-// Layout contract:
-//   - Cyan toolbar "Queue" title (top-left) + 🔍 search + ⋮ overflow (top-right)
-//   - Info bar "N episodes • Time left: X minutes" below toolbar
-//   - Vertical RecyclerView of episode rows:
-//       drag-handle (≡) | square cover placeholder with feed-name text |
-//       date + episode title column | ✓ mark-as-read button on the right
-//   - Bottom navigation: Home / Queue / Inbox / Subscriptions / More
-// Status: REFRESHED in Batch B v2 (was using $r resource refs that may not
-//         exist in build context; converted to literal colors + Text glyphs).
-//         Expanded mock data to 4 episodes per Batch B brief.
-// TODO Phase C: enable List.onMove((from, to) => ...) for drag-reorder.
-// ====================================================================
 
 import { router } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';

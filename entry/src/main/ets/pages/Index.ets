@@ -1,18 +1,4 @@
-// ====================================================================
-// Page: Index (AntennaPod L0 Home — Home dashboard)
-// Android baseline: D:/OH-Appforge/_doc_screenshots_v2/AntennaPod/L0_home.png
-// Layout contract:
-//   - Top cyan strip → "Home" title row (white bg)
-//   - Section "Continue listening" + right-link "Queue »"
-//       → 2 horizontal cards (placeholder art + title + date)
-//   - Section "See what's new"  + "Inbox »"  (description text)
-//   - Section "Get surprised"   + "Episodes »"
-//   - Section "Check your classics" + "Subscriptions »" → 3 empty square cards
-//   - Section "Manage downloads" + "Downloads »"
-//   - Bottom nav 5 tabs: Home | Queue | Inbox | Subscriptions | More
-// Navigation:
-//   - "Queue »" link OR "Queue" bottom tab → MainQueuePage
-// ====================================================================
+// Page: Index
 
 import { router } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
