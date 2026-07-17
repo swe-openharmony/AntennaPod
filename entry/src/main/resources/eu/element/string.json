@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Gehitu podcasta"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Atzera"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Bilatu podcasta…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Gehitu podcasta RSS helbide bidez"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Gehitu tokiko karpeta"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Bilatu Apple Podcasts-en"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Bilatu fyyd-en"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Bilatu Podcast Index-en"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Inportatu podcasten zerrenda (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pausatu"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Egin atzera"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Erreprodukzio abiadura"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Aurrera bizkor"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Saltatu saioa"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Ez erakutsi berriro"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Pasa hatza gorantz saioaren oharrak irakurtzeko"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Saioaren oharrak"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Aurreko kapitulua"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Kapituluak"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Hurrengo kapitulua"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Sakatu xehetasunak ikusteko."
+    },
+    {
+      "name": "feed",
+      "value": "Podcast-a"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Ireki"
+    },
+    {
+      "name": "episode",
+      "value": "Atala"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Egoera"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Podcast ostalariaren zerbitzariak ez daki non aurkitu fitxategia. Baliteke ezabatu izana."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Xehetasun teknikoak"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL fitxategia"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Deskargen erregistroa"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Erakutsi goiko etiketak (alboko nabigazioa soilik)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Hautatutako harpidetza guztien ohiko etiketak baino ez dira erakusten. Gainerako etiketei ez die eragingo."
+    },
+    {
+      "name": "add_tag",
+      "value": "Gehitu etiketa"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Sarrera-otzira joan"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Iragaziak"
+    },
+    {
+      "name": "include_terms",
+      "value": "Barne hartu soilik beheko terminoetako edozein duten saioak"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Baztertu beheko terminoetako edozein duten saioak"
+    },
+    {
+      "name": "add_term",
+      "value": "Gehitu terminoa"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Baztertu hau baino laburragoak diren saioak"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minutu"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Estatistikak"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Podcast guztiak »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Lagundu"
+    },
+    {
+      "name": "description_label",
+      "value": "Deskribapena"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Harpidetu"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Berrezarri"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Programaren informazioa"
+    },
+    {
+      "name": "filter",
+      "value": "Iragazkia"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Erakutsi podcastaren ezarpenak"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Azken eguneraketak huts egin du. Sakatu xehetasunak ikusteko."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Oraindik ez zaude podcast honetara harpidetuta. Harpidetu doan, errazago sartzeko eta erreprodukzio-historia mantentzeko."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Atalen aurreikustaldiak"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Sarrerako ontzian"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Bideoa"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Gogoko gisa markatua"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Ilaran"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Ireki podcasta"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Elementuak ez du multimedia fitxategirik"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcastaren ezarpenak"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Saltatu lehenengoa"
+    },
+    {
+      "name": "time_seconds",
+      "value": "segundo"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Saltatu azkena"
+    },
+    {
+      "name": "reset",
+      "value": "Berrezarri"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Baieztatu"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Harpidetzak"
+    },
+    {
+      "name": "home_label",
+      "value": "Hasiera"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Ongi etorri AntennaPod-era!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Oraindik ez zara harpidetu podcast bakar batera ere. Ireki menua podcast bat gehitzeko."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Nahastu iradokizunak"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Urtea berrikusi"
+    },
+    {
+      "name": "close_label",
+      "value": "Itxi"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Azken urteko zure gogoko podcastak eta estatistikak. Zure telefonoan soilik."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Kargatu hurrengo orria"
+    },
+    {
+      "name": "settings_label",
+      "value": "Ezarpenak"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Ezeztatu"
+    },
+    {
+      "name": "global_default",
+      "value": "Lehenespen globala"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Saltatu audioko isiluneak"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Gutxitu abiadura"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Handitu abiadura"
+    },
+    {
+      "name": "no",
+      "value": "Ez"
+    },
+    {
+      "name": "yes",
+      "value": "Bai"
+    },
+    {
+      "name": "queue_label",
+      "value": "Ilara"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod boluntarioek garatzen dute beren denbora librean. Partekatu haien lanari buruzko iritzia balorazio polita utziz."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Baloratu AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Bat egin nahi duzu? Pozik hartuko zaitugu, egiten duzuna egiten duzula: itzuli, laguntza eskaini, diseinatu edo programatu!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Aurkitu laguntzeko moduak"
+    },
+    {
+      "name": "rating_later",
+      "value": "Geroago"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Ezabatu / artxiboa"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Ezabatzean harpidetza ezabatzen da, atal, deskarga, erreprodukzio-historia eta estatistikak barne."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Artxibatzeak harpidetza zerrendatik ezkutatzen du eta atal berriak bilatzeari uzten dio. Deskargak, estatistikak eta erreprodukzio-egoera gordetzen dira."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Ezabatu"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Artxiboa"
+    },
+    {
+      "name": "sort",
+      "value": "Antolatu"
+    },
+    {
+      "name": "search_label",
+      "value": "Bilatu"
+    },
+    {
+      "name": "share_label",
+      "value": "Partekatu"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Gizarte mezua"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Sartu erreprodukzioaren posizioa"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Multimediaren helbidea"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Multimedia fitxategia"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Eduki antolatuta"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Aurrezarpenak"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Gehitu lasterbidea"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Gaitu hatza pasatzeko ekintzak pantaila honetan"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Gehitu ilaran"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Pasatu hatza ezkerrera"
+    },
+    {
+      "name": "change_setting",
+      "value": "Aldatu"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Erreprodukzio jarraitua desgaituta dago ezarpenetan. Atalaren amaieran beti geldituko da."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Ezarri tenporizadore bat"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Desgaitu tenporizadorea"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Astindu berrezartzeko"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Dar-dar egin gelditu aurretik"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Aktibatu tenporizadorea automatikoki erreproduzitu sakatzean"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Aldatu denbora tartea"
+    },
+    {
+      "name": "transcript",
+      "value": "Transkripzioa"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Jarraitu audioa"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Ezabatu erreproduzitutakoa"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Eguneratu"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Garbitu historia"
+    },
+    {
+      "name": "delete_label",
+      "value": "Ezabatu"
+    },
+    {
+      "name": "download_label",
+      "value": "Deskargatu"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Erreproduzitu gabea gisa ezarri"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Erreproduzituta gisa ezarri"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Kendu ilaratik"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Kendu sarrerako ontzitik"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Gehitu gogokoetara"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Kendu gogokoetatik"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Berrezarri erreprodukzio-posizioa"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Eraman hasierara"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Eraman bukaerara"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Bisitatu webgunea"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Birkonektatu tokiko karpeta"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Editatu jarioaren URLa"
+    },
+    {
+      "name": "multi_select",
+      "value": "Hautaketa anitza"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Eguneratu podcast osoa"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Kendu dena sarrerako ontzitik"
+    },
+    {
+      "name": "configure_home",
+      "value": "Konfiguratu hasierako pantaila"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Tenporizadorea"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Audio kontrolak"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Aldatu soilik audiora"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Transkripzioa erakutsi"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Erakutsi iruzkinak"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Hautatu dena"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Hautatu goiko guztiak"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Hautatu beheko guztiak"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Editatu etiketak"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Mantendu eguneratuta"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Saioen jakinarazpenak"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Sartu deskarga automatikoetan"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Erreproduzitu ondoren ezabatu"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Aldatu izena etiketari"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Ezabatu etiketa"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Desautatu dena"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Blokeatu ilara"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Garbitu ilara"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Kontagailua"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Zutabe kopurua"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Zerrenda"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Tituluak erakutsi"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Artxiboa"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopiatu arbelean"
+    }
+  ]
+}

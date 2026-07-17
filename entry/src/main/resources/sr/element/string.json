@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Додај подкаст"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Назад"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Претрага подкаста…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Додајте подкаст по RSS адреси"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Додај локални фолдер"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Претрага Apple Podcasts-а"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Претрага fyyd-а"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Претрага Podcast Index-а"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Увоз листе подкаста (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Пауза"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Премотавање уназад"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Брзина репродукције"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Премотавање унапред"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Прескочи епизоду"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Не приказуј поново"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "превуците нагоре да бисте прочитали белешке уз епизоду"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Белешке уз епизоду"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Претходно поглавље"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Поглавља"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Следеће поглавље"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Додирните да видите детаље."
+    },
+    {
+      "name": "feed",
+      "value": "Поткаст"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Отвори"
+    },
+    {
+      "name": "episode",
+      "value": "Епизода"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Статус"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Сервер подкаста не зна где да пронађе фајл. Можда је избрисан."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Технички детаљи"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL датотеке"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Преузми евиденцију"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Прикажи овај подкаст изнад тагова (само стражња навигација)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Приказане су само уобичајене ознаке из свих изабраних претплата. Остале ознаке остају непромењене."
+    },
+    {
+      "name": "add_tag",
+      "value": "Додајте ознаку"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Иди у сандуче"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Филтрирано"
+    },
+    {
+      "name": "include_terms",
+      "value": "Обухвати само епизоде које садрже било који од доленаведених термина"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Изостави епизоде које садрже било који од доленаведених термина"
+    },
+    {
+      "name": "add_term",
+      "value": "Додај термин"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Изостави епизоде краће од"
+    },
+    {
+      "name": "time_minutes",
+      "value": "минути"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Статистика"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Сви подкасти »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Подршка"
+    },
+    {
+      "name": "description_label",
+      "value": "Опис"
+    },
+    {
+      "name": "url_label",
+      "value": "URL адреса"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Претплати се"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Поврати"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Прикажи информације"
+    },
+    {
+      "name": "filter",
+      "value": "Филтер"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Прикажи подешавања подкаста"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Последње освежавање није успело. Додирните да видите детаље."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Још увек нисте претплаћени на овај подкаст. Претплатите се бесплатно да бисте му лакше приступили и задржали историју репродукције."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Преглед епизода"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "У сандучету"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Видео"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Означено као омиљено"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "У редоследу"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Отвори подкаст"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Предмет не садржи фајл медија"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Подешавања подкаста"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Прескочити првих"
+    },
+    {
+      "name": "time_seconds",
+      "value": "секунди"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Прескочити последњих"
+    },
+    {
+      "name": "reset",
+      "value": "Ресетуј"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Потврди"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Претплате"
+    },
+    {
+      "name": "home_label",
+      "value": "Почетна"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Добро дошли у AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Још увек не пратите ниједан подкаст. Отворите мени да бисте додали подкаст."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Мешај препоручено"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Прегледај годину"
+    },
+    {
+      "name": "close_label",
+      "value": "Затвори"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Ваши најбољи подкасти и статистика из прошле године. Искључиво на вашем телефону."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Учитај следећу страницу"
+    },
+    {
+      "name": "settings_label",
+      "value": "Подешавања"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Откажи"
+    },
+    {
+      "name": "global_default",
+      "value": "Глобално подразумевано"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Прескочи тишину"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Смањи брзину"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Повећај брзину"
+    },
+    {
+      "name": "no",
+      "value": "Не"
+    },
+    {
+      "name": "yes",
+      "value": "Да"
+    },
+    {
+      "name": "queue_label",
+      "value": "Редослед"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod развијају волонтери у слободно време. Поделите своју захвалност за њихов рад остављајући лепу оцену."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Оцени AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Желите да се придружите? Било да желите да преводите, подржите, дизајнирате или кодирате, били бисмо срећни да вас имамо!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Откриј начине за допринос"
+    },
+    {
+      "name": "rating_later",
+      "value": "Касније"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Обриши или архивирај"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Брисање уклања претплату укључујући све њене епизоде, преузимања, историју репродукције и статистике."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Архивирање сакрива претплату са листе и прекида тражење нових епизода. Преузимања, статистике и стање репродукције су сачувани."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Обриши"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Архивирај"
+    },
+    {
+      "name": "sort",
+      "value": "Сортирање"
+    },
+    {
+      "name": "search_label",
+      "value": "Претрага"
+    },
+    {
+      "name": "share_label",
+      "value": "Дели"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Друштвена порука"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Обухвати позицију репродукције"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Адреса медија"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Фајл медија"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Остави сортирано"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Шаблони"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Додај пречицу"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Омогући радње превлачења за овај екран"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Додај у редослед"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Превлачење улево"
+    },
+    {
+      "name": "change_setting",
+      "value": "Промени"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Континуирана репродукција је онемогућена у подешавањима. Увек ће се прекинути након завршетка епизоде."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Подешавање тајмера за спавање"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Онемогући тајмер за спавање"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Протрести за ресетовање"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Вибрација мало пре краја"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Аутоматски активирај тајмер за спавање при започињању репродукције"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Промени распон времена"
+    },
+    {
+      "name": "transcript",
+      "value": "Транскрипт"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Прати аудио"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Избриши слушано"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Освежи"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Очисти историју"
+    },
+    {
+      "name": "delete_label",
+      "value": "Избриши"
+    },
+    {
+      "name": "download_label",
+      "value": "Преузми"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Означи као неслушано"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Означи као слушано"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Уклони из редоследа"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Уклони из сандучета"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Додај у омиљено"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Уклони из омиљених"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Ресетуј позицију репродукције"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Помери на врх"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Помери на дно"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Посети веб-сајт"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Поново повежи локални фолдер"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Измена URL адресе фида"
+    },
+    {
+      "name": "multi_select",
+      "value": "Вишеструки избор"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Освежи цео подкаст"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Уклони све из сандучета"
+    },
+    {
+      "name": "configure_home",
+      "value": "Подешавање почетног екрана"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Тајмер за спавање"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Контроле звука"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Пребаци на само звук"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Прикажи транскрипт"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Прикажи коментаре"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Изабери све"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Изабери све изнад"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Изабери све испод"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Измени ознаке"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Задржи ажурирано"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Обавештења о епизодама"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Обухватање у аутоматским преузимањима"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Избриши након завршетка"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Преименуј ознаку"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Избриши ознаку"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Поништи избор свега"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Закључај редослед"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Очисти редослед"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Бројач"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Број колона"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Листа"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Прикажи наслове"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Архива"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Копирај у привремену меморију"
+    }
+  ]
+}

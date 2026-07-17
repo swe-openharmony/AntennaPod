@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Adicionar podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Recuar"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Pesquisar podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Adicionar podcast via feed RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Adicionar pasta local"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Pesquisar em Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Pesquisar em fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Pesquisar em Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importar lista de podcasts (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pausa"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Recuo rápido"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Velocidade de reprodução"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Avanço rápido"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Ignorar episódio"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Não mostrar novamente"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "deslize acima para mostrar as notas"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Notas"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Capítulo anterior"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Capítulos"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Capítulo seguinte"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Toque para ver detalhes."
+    },
+    {
+      "name": "feed",
+      "value": "Podcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Abrir"
+    },
+    {
+      "name": "episode",
+      "value": "Episódio"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Estado"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "O servidor do podcast não sabe onde está o ficheiro. Pode ter sido eliminado."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Detalhes técnicos"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL do ficheiro"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Registo de transferências"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Mostrar acima das etiquetas (apenas navegação lateral)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Apenas as etiquetas comuns a todas as subscrições selecionadas serão mostradas. As outras não serão afetadas."
+    },
+    {
+      "name": "add_tag",
+      "value": "Adicionar etiqueta"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Ir para a caixa de entrada"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtrados"
+    },
+    {
+      "name": "include_terms",
+      "value": "Incluir apenas os episódios que possuam qualquer um dos termos abaixo"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Excluir episódios que possuam qualquer um dos termos abaixo"
+    },
+    {
+      "name": "add_term",
+      "value": "Adicionar termo"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Excluir episódios com duração inferior a"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minutos"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Estatísticas"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Todos os podcasts »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Apoiar"
+    },
+    {
+      "name": "description_label",
+      "value": "Descrição"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Subscrever"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Restaurar"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Mostrar informações"
+    },
+    {
+      "name": "filter",
+      "value": "Filtro"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Mostrar definições do podcast"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "A última atualização falhou. Toque para ver os detalhes."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Ainda não efetuou a subscrição de quaisquer podcasts. Subscreva alguns para lhes aceder e guardar o seu histórico de reprodução."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Antevisão de episódios"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Na caixa de entrada"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Vídeo"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Marcar como favorito"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Na fila"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Abrir podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "O item não contém um ficheiro multimédia"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Definições do podcast"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Ignorar os primeiros"
+    },
+    {
+      "name": "time_seconds",
+      "value": "segundos"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Ignorar os últimos"
+    },
+    {
+      "name": "reset",
+      "value": "Repor"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Confirmar"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Subscrições"
+    },
+    {
+      "name": "home_label",
+      "value": "Início"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Bem-vindo a AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Ainda não subscreveu quaisquer podcasts. Abra o menu para adicionar um."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Sugestões de mistura"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Rever o ano"
+    },
+    {
+      "name": "close_label",
+      "value": "Fechar"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Os seus melhores podcasts e estatísticas do ano passado. Exclusivamente no seu telemóvel."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Carregar página seguinte"
+    },
+    {
+      "name": "settings_label",
+      "value": "Definições"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Cancelar"
+    },
+    {
+      "name": "global_default",
+      "value": "Predefinições"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Ignorar silêncio no áudio"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Diminuir velocidade"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Aumentar velocidade"
+    },
+    {
+      "name": "no",
+      "value": "Não"
+    },
+    {
+      "name": "yes",
+      "value": "Sim"
+    },
+    {
+      "name": "queue_label",
+      "value": "Fila"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod é desenvolvido por voluntários durante o seu tempo livre. Classifique a aplicação e demonstre que aprecia o trabalho desenvolvido."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Classificar AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Gostaria de ajudar? Pode ajudar na tradução, no fórum, no código-fonte e mais!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Descobrir formas de participar"
+    },
+    {
+      "name": "rating_later",
+      "value": "Mais tarde"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Eliminar / arquivo"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "A eliminação remove a subscrição, incluindo todos os episódios, transferências, histórico de reprodução e estatísticas."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arquivar oculta a subscrição da lista e deixa de procurar novos episódios. As transferências, as estatísticas e o estado de reprodução são mantidos."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Eliminar"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arquivar"
+    },
+    {
+      "name": "sort",
+      "value": "Ordenar por"
+    },
+    {
+      "name": "search_label",
+      "value": "Pesquisar"
+    },
+    {
+      "name": "share_label",
+      "value": "Partilhar"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Mensagem social"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Incluir posição de reprodução"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Link do ficheiro"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Ficheiro multimédia"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Manter ordenação"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Pré-definidas"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Adicionar atalho"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Ativar gestos para este ecrã"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Adicionar à fila"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Deslize à esquerda"
+    },
+    {
+      "name": "change_setting",
+      "value": "Alterar"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "A reprodução contínua está desativada nas definições. A reprodução é interrompida no final do episódio."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Ativar temporizador"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Desativar temporizador"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Agitar para repor"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibrar antes de terminar"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Ativar temporizador automaticamente ao tocar no botão Reproduzir"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Alterar intervalo"
+    },
+    {
+      "name": "transcript",
+      "value": "Transcrição"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Seguir áudio"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Eliminar os que foram ouvidos"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Atualizar"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Limpar histórico"
+    },
+    {
+      "name": "delete_label",
+      "value": "Eliminar"
+    },
+    {
+      "name": "download_label",
+      "value": "Transferir"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Marcar como não ouvido"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Marcar como ouvido"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Remover da fila"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Remover da caixa de entrada"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Adicionar aos favoritos"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Remover dos favoritos"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Repor posição de reprodução"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Mover para o topo"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Mover para o fundo"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Aceder ao site"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Restabelecer ligação a pasta local"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Editar URL"
+    },
+    {
+      "name": "multi_select",
+      "value": "Seleção múltipla"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Atualizar podcast"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Remover tudo da caixa de entrada"
+    },
+    {
+      "name": "configure_home",
+      "value": "Configurar página inicial"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Temporizador"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Controlos de áudio"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Trocar para apenas áudio"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Mostrar transcrição"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Mostrar comentários"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Marcar tudo"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Marcar tudo acima"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Marcar tudo abaixo"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Editar etiquetas"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Manter atualizada"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Notificações de episódios"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Incluir nas transferências automáticas"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Eliminar após reprodução"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Alterar nome da etiqueta"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Eliminar etiqueta"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Desmarcar tudo"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Bloquear fila"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Limpar fila"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Contador"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Número de colunas"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Lista"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Mostrar títulos"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arquivo"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Copiar para a área de transferência"
+    }
+  ]
+}

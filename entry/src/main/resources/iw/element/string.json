@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "הוספת הסכת"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "חזרה"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "חיפוש הסכת…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "הוספת הסכת לפי כתובת RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "הוספת תיקייה מקומית"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "חיפוש ב־Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "בחיפוש ב־fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "חיפוש ב־Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "לייבא רשימת הסכתים (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "השהיה"
+    },
+    {
+      "name": "rewind_label",
+      "value": "חזרה לאחור"
+    },
+    {
+      "name": "playback_speed",
+      "value": "מהירות נגינה"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "הרצה מהירה קדימה"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "דילוג על פרק"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "לא להציג שוב"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "החלקה למעלה מציגה את הערות הפרק"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "הערות הפרק"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "הפרק הקודם"
+    },
+    {
+      "name": "chapters_label",
+      "value": "קטעים"
+    },
+    {
+      "name": "next_chapter",
+      "value": "הפרק הבא"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "יש לגעת כדי להציג עוד פרטים."
+    },
+    {
+      "name": "feed",
+      "value": "הסכת"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "פתיחה"
+    },
+    {
+      "name": "episode",
+      "value": "פרק"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "מצב"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "השרת של מארח ההסכתים לא יודע איפה למצוא את הקובץ. יכול להיות שהוא נמחק."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "פרטים טכניים"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "כתובת הקובץ"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "יומן הורדות"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "הצגת התגיות שלעיל (ניווט צד בלבד)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "רק תגיות שמשותפות לכל המינויים הנבחרים מוצגות. תגיות אחרות לא משתתפות."
+    },
+    {
+      "name": "add_tag",
+      "value": "הוספת תגית"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "מעבר לדואר הנכנס"
+    },
+    {
+      "name": "filtered_label",
+      "value": "מסונן"
+    },
+    {
+      "name": "include_terms",
+      "value": "הכללת פרקים שמכילים ביטוי כלשהו מאלו שלהלן"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "החרגת פרקים שמכילים ביטוי כלשהו מאלו שלהלן"
+    },
+    {
+      "name": "add_term",
+      "value": "הוספת תקופה"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "החרגת פרקים שאורכם אינו עולה על"
+    },
+    {
+      "name": "time_minutes",
+      "value": "דקות"
+    },
+    {
+      "name": "statistics_label",
+      "value": "סטטיסטיקה"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "כל ההסכתים »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "עידוד"
+    },
+    {
+      "name": "description_label",
+      "value": "תיאור"
+    },
+    {
+      "name": "url_label",
+      "value": "כתובת"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "הרשמה"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "שחזור"
+    },
+    {
+      "name": "show_info_label",
+      "value": "הצגת מידע"
+    },
+    {
+      "name": "filter",
+      "value": "מסנן"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "הצגת הגדרות הסכת"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "הרענון האחרון נכשל. נגיעה תציג פרטים נוספים."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "עדיין לא נרשמת להסכת הזה. ניתן להירשם בחינם כדי לגשת אליו בקלות ולשמור על היסטוריית הנגינה שלו."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "תצוגה מקדימה של פרק"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "בפריטים הנכנסים"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "וידאו"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "מסומן כמועדף"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "בתור"
+    },
+    {
+      "name": "open_podcast",
+      "value": "פתיחת הסכת"
+    },
+    {
+      "name": "no_media_label",
+      "value": "הפריט אינו מכיל קובץ מדיה"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "הגדרות הסכת"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "לדלג על הראשון"
+    },
+    {
+      "name": "time_seconds",
+      "value": "שניות"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "לדלג על האחרון"
+    },
+    {
+      "name": "reset",
+      "value": "איפוס"
+    },
+    {
+      "name": "confirm_label",
+      "value": "אישור"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "הסכתים"
+    },
+    {
+      "name": "home_label",
+      "value": "בית"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "ברוך בואך לאנטנה־פּוֹד!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "לא נרשמת עדיין לאף הסכת. יש לפתוח את התפריט ולהוסיף הסכת."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "ערבוב הצעות"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "סקירה שנתית"
+    },
+    {
+      "name": "close_label",
+      "value": "סגירה"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "ההסכתים והסטטיסטיקה המובילים שלך מהשנה החולפת. בלעדית לטלפון שלך."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "טעינת הדף הבא"
+    },
+    {
+      "name": "settings_label",
+      "value": "הגדרות"
+    },
+    {
+      "name": "cancel_label",
+      "value": "ביטול"
+    },
+    {
+      "name": "global_default",
+      "value": "ברירת מחדל גלובלית"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "דילוג על שקט בשמע"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "האטה"
+    },
+    {
+      "name": "increase_speed",
+      "value": "האצה"
+    },
+    {
+      "name": "no",
+      "value": "לא"
+    },
+    {
+      "name": "yes",
+      "value": "כן"
+    },
+    {
+      "name": "queue_label",
+      "value": "תור"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "אנטנה־פּוֹד מפותחת על ידי מתנדבים בזמנם הפנוי. אפשר לשתף את הערכתך לעבודתם על ידי דירוג חיובי בהתאם."
+    },
+    {
+      "name": "rating_rate",
+      "value": "דירוג אנטנה־פּוֹד"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "מעניין אותך להצטרף? בין אם למטרות תרגום, תמיכה, עיצוב או פיתוח, נשמח לקבל את עזרתך!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "חשיפת הדרכים להתנדבות"
+    },
+    {
+      "name": "rating_later",
+      "value": "אחר כך"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "מחיקה / ארכיון"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "מחיקה תסיר את ﬤﬥ הפרקים כולל ההורדות, היסטוריית הנגינה והסטטיסטיקה."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "העברה לארכיון תסתיר מרשימת המינויים ותפסיק את קבלת העדכונים. הורדות, סטטיסטיקות ומצב הנגינה יישמרו."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "מחיקה"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "העברה לארכיון"
+    },
+    {
+      "name": "sort",
+      "value": "מיון"
+    },
+    {
+      "name": "search_label",
+      "value": "חיפוש"
+    },
+    {
+      "name": "share_label",
+      "value": "שיתוף"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "הודעה חברתית"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "לכלול את נקודת הנגינה"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "כתובת מדיה"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "קובץ מדיה"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "להשאיר ממוין"
+    },
+    {
+      "name": "speed_presets",
+      "value": "ערכות מוגדרות"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "הוספת קיצור דרך"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "הפעלת פעולות החלקה למסך הזה"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "הוספה לתור"
+    },
+    {
+      "name": "swipe_left",
+      "value": "החלקה שמאלה"
+    },
+    {
+      "name": "change_setting",
+      "value": "שינוי"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "נגינה רציפה כבויה בהגדרות. תמיד לעצור בסוף הפרק."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "הגדרת מתזמן שינה"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "השבתת מתזמן שינה"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "יש לנער כדי לאפס"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "להפעיל רטט קל לפני הסיום"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "להפעיל את מתזמן השינה עם לחיצה על נגינה"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "שינוי טווח הזמן"
+    },
+    {
+      "name": "transcript",
+      "value": "תמלול"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "מעקב אחר השמע"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "מחיקת אלו שהושמעו"
+    },
+    {
+      "name": "refresh_label",
+      "value": "רענון"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "פינוי היסטוריה"
+    },
+    {
+      "name": "delete_label",
+      "value": "מחיקה"
+    },
+    {
+      "name": "download_label",
+      "value": "הורדה"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "סימון כלא הושמע"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "סימון כהושמע"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "הסרה מהתור"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "הסרה מהדואר הנכנס"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "הוספה למועדפים"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "הסרה מהמועדפים"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "איפוס נקודת נגינה"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "העברה למעלה"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "העברה למטה"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "ביקור באתר"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "חיבור מחדש לתיקייה מקומית"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "עריכת כתובת ערוץ"
+    },
+    {
+      "name": "multi_select",
+      "value": "לבחור מגוון"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "רענון מלא של ההסכת"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "הסרה של הכול מהדואר הנכנס"
+    },
+    {
+      "name": "configure_home",
+      "value": "הגדרת מסך הבית"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "מתזמן שינה"
+    },
+    {
+      "name": "audio_controls",
+      "value": "פקדי שמע"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "מעבר לשמע בלבד"
+    },
+    {
+      "name": "show_transcript",
+      "value": "הצגת תמלול"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "הצגת הערות"
+    },
+    {
+      "name": "select_all_label",
+      "value": "בחירת הכול"
+    },
+    {
+      "name": "select_all_above",
+      "value": "בחירת כל אלו שלעיל"
+    },
+    {
+      "name": "select_all_below",
+      "value": "בחירת כל אלו שלהלן"
+    },
+    {
+      "name": "edit_tags",
+      "value": "עריכת תגיות"
+    },
+    {
+      "name": "keep_updated",
+      "value": "לשמור על עדכניות"
+    },
+    {
+      "name": "episode_notification",
+      "value": "התראות פרקים"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "לכלול בהורדות אוטומטיות"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "למחוק לאחר הנגינה"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "שינוי שם תגית"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "מחיקת תגית"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "ביטול הבחירה"
+    },
+    {
+      "name": "lock_queue",
+      "value": "נעילת תור"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "פינוי תור"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "מונה"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "מספר העמודות"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "רשימה"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "הצגת כותרות"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "ארכיון"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "העתקה ללוח הגזירים"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Tilføj podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Tilbage"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Søg podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Tilføj podcast via RSS-adresse"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Tilføj lokal mappe"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Søg i Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Søg i fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Søg i Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importér podcastliste (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Sæt på pause"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Spol tilbage"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Afspilningshastighed"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Spol frem"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Spring afsnit over"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Vis ikke igen"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Stryg op for at læse beskrivelse af afsnit"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Beskrivelse"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Forrige kapitel"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Kapitler"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Næste kapitel"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Tryk for se detaljer."
+    },
+    {
+      "name": "feed",
+      "value": "Podcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Åbn"
+    },
+    {
+      "name": "episode",
+      "value": "Afsnit"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Status"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Podcast-værtens server ved ikke, hvor filen skal findes. Den kan være blevet slettet."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Tekniske detaljer"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "Fil-URL"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Overførselslog"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Vis over etiketter (kun sidenavigation)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Kun fælles etiketter fra alle valgte abonnementer vises. Andre etiketter forbliver upåvirkede."
+    },
+    {
+      "name": "add_tag",
+      "value": "Tilføj etiket"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Gå til indbakke"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtrerede"
+    },
+    {
+      "name": "include_terms",
+      "value": "Medtag kun afsnit, der indeholder en af nedenstående termer"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Medtag ikke afsnit, der indeholder en af følgende termer"
+    },
+    {
+      "name": "add_term",
+      "value": "Tilføj etikette"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Medtag ikke afsnit, der er kortere end"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minutter"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistik"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Alle podcasts »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Støt"
+    },
+    {
+      "name": "description_label",
+      "value": "Beskrivelse"
+    },
+    {
+      "name": "url_label",
+      "value": "Webadresse"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Abonner"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Gendan"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Vis information"
+    },
+    {
+      "name": "filter",
+      "value": "Filtrér"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Vis podcast-indstillinger"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Sidste opdatering mislykkedes. Tryk for at se detaljer."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Du abonnerer ikke på denne podcast endnu. Abonner gratis for at få lettere adgang til den og beholde dens afspilningshistorik."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Forsmag på afsnit"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "I indbakken"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Markeret som favorit"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "I køen"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Åbn podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Element indeholder ikke en mediefil"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcast-indstillinger"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Overspring første"
+    },
+    {
+      "name": "time_seconds",
+      "value": "sekunder"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Overspring sidste"
+    },
+    {
+      "name": "reset",
+      "value": "Nulstil"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Bekræft"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Abonnementer"
+    },
+    {
+      "name": "home_label",
+      "value": "Hjem"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Velkommen til AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Du abonnerer endnu ikke på nogen podcasts. Åbn menuen for at tilføje en podcast."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Forslag til blanding"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Gennemgå året"
+    },
+    {
+      "name": "close_label",
+      "value": "Luk"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Dine foretrukne podcasts og statistikker fra det forgangne år. Udelukkende på din telefon."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Indlæs næste side"
+    },
+    {
+      "name": "settings_label",
+      "value": "Indstillinger"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Annuller"
+    },
+    {
+      "name": "global_default",
+      "value": "Global standard"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Spring stilhed over"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Mindsk hastighed"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Øg hastighed"
+    },
+    {
+      "name": "no",
+      "value": "Nej"
+    },
+    {
+      "name": "yes",
+      "value": "Ja"
+    },
+    {
+      "name": "queue_label",
+      "value": "Kø"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod er udviklet af frivillige i deres fritid. Del din påskønnelse af deres arbejde ved at give en god bedømmelse."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Bedøm AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Har du lyst til at være med? Uanset om du vil oversætte, supportere, designe eller kode, vil vi være glade for at have dig med!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Find ud af, hvordan du kan bidrage"
+    },
+    {
+      "name": "rating_later",
+      "value": "Senere"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Slet / arkivér"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Sletning fjerner abonnementet, herunder alle dets afsnit, overførsler, afspilningshistorik og statistikker."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arkivering skjuler abonnementet fra listen og stopper med at søge efter nye afsnit. Overførsler, statistik og afspilningsstatus bevares."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Slet"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arkivér"
+    },
+    {
+      "name": "sort",
+      "value": "Sorter"
+    },
+    {
+      "name": "search_label",
+      "value": "Søg"
+    },
+    {
+      "name": "share_label",
+      "value": "Del"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Social besked"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Inkluder afspilningsposition"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Medieadresse"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Mediefil"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Hold sorteret"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Forudindstillinger"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Tilføj genvej"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Aktivér strygehandlinger for denne skærm"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Føj til kø"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Stryg til venstre"
+    },
+    {
+      "name": "change_setting",
+      "value": "Ændr"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Kontinuerlig afspilning er deaktiveret i indstillingerne. Stopper altid ved afslutningen af afsnittet."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Indstil søvntimer"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Slå søvntimer fra"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Ryst for at nulstille"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibrer kort før afslutning"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Aktivér automatisk slukkefunktion ved at tryk på afspil"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Skift tidsinterval"
+    },
+    {
+      "name": "transcript",
+      "value": "Transskription"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Følg lyd"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Slet afspillede"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Opdater"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Ryd historik"
+    },
+    {
+      "name": "delete_label",
+      "value": "Slet"
+    },
+    {
+      "name": "download_label",
+      "value": "Hent"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Markér som uafspillet"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Markér som afspillet"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Fjern fra kø"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Fjern fra indbakken"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Føj til favoritter"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Fjern fra favoritter"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Nulstil afspilningsposition"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Flyt til toppen"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Flyt til bunden"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Besøg hjemmeside"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Genforbind lokal mappe"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Rediger feed-URL"
+    },
+    {
+      "name": "multi_select",
+      "value": "Vælg flere"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Opdater hele podcasten"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Fjern alle fra indbakken"
+    },
+    {
+      "name": "configure_home",
+      "value": "Konfigurer hjem-skærm"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Søvntimer"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Lydknapper"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Skift til ren lyd"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Vis transskription"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Vis kommentarer"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Vælg alle"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Vælg alt ovenfor"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Vælg alt nedenfor"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Rediger etiketter"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Hold opdateret"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Afsnit-notifikationer"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Inkludér i automatiske overførsler"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Slet efter afspilning"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Omdøb etiket"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Slet etikette"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Fravælg alle"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Lås kø"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Ryd kø"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Tæller"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Antal kolonner"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Liste"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Vis titler"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arkiv"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopier til udklipsholder"
+    }
+  ]
+}

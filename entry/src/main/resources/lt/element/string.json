@@ -1,0 +1,616 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Pridėti tinklalaidę"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Atgal"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Ieškoti tinklalaidės…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Pridėti podcast'ą pagal RSS adresą"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Pridėti vietinį aplanką"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Paieška Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Ieškoti „fyyd“"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Paieška Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importuoti tinklalaidžių sąrašą (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pristabdyti"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Atsukti"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Atkūrimo greitis"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "greitai pirmyn"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Praleisti epizodą"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Daugiau neberodyti"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "jei norite skaityti laidos užrašus, perbraukite pirštu į viršų"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Laidos užrašai"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Ankstesnis skyrius"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Skyriai"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Kitas skyrius"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Palieskite, jei norite pamatyti išsamesnę informaciją."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Tinklalaidę talpinantis serveris nežino, kur rasti failą. Gali būti, jog failas buvo ištrintas."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Atsisiųskite žurnalą"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Rodyti aukščiau esančias žymes (tik, kai navigacijos skydelis yra šone)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Rodomos tik bendros visų pasirinktų prenumeratų žymės. Kitos žymės lieka nepaveiktos."
+    },
+    {
+      "name": "add_tag",
+      "value": "Pridėti žymę"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Eiti į gautuosius"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtruota"
+    },
+    {
+      "name": "include_terms",
+      "value": "Įtraukite tik tuos epizodus, kuriuose yra kuris nors iš toliau nurodytų terminų"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Išskirti seriją, kurioje yra bet kuris iš šių terminų"
+    },
+    {
+      "name": "add_term",
+      "value": "Pridėti terminą"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Neįtraukti epizodų, trumpesnių nei"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minutės"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistika"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Visos podcast'ai »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Parama"
+    },
+    {
+      "name": "description_label",
+      "value": "Aprašymas"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Prenumeruoti"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Atstatyti"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Rodyti informaciją"
+    },
+    {
+      "name": "filter",
+      "value": "Filtruoti"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Rodyti tinklalaidės nustatymus"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Paskutinis atnaujinimas nepavyko. Bakstelėkite , kad peržiūrėtumėte išsamią informaciją."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Dar nesate užsiprenumeravę šio podkasto. Užsiprenumeruokite nemokamai, kad galėtumėte lengviau jį pasiekti ir išsaugoti jo atkūrimo istoriją."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Epizodo peržiūra"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Gautuosiuose"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Vaizdas"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Kaip mėgstamiausią pažymėti"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Eilėje"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Atviras podcast'as"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Elementas neturi medijos failo"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Tinklalaidės nustatymai"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Praleisti paskutines"
+    },
+    {
+      "name": "time_seconds",
+      "value": "sekundės"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Praleisti pirmas"
+    },
+    {
+      "name": "reset",
+      "value": "Nustatyti iš naujo"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Patvirtinti"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Prenumeratos"
+    },
+    {
+      "name": "home_label",
+      "value": "Pagrindinis"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Sveiki atvykę į AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Dar nesate užsiprenumeravę jokių podcast'ų. Atidarykite šoninį meniu ir pridėkite podkastą."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Sumaišyti pasiūlymus"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Metų peržiūra"
+    },
+    {
+      "name": "close_label",
+      "value": "Užverti"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Jūsų mėgstamiausios praėjusių metų tinklalaidės ir statistika. Išskirtinai jūsų telefone."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Įkelti kitą puslapį"
+    },
+    {
+      "name": "settings_label",
+      "value": "Nustatymai"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Atšaukti"
+    },
+    {
+      "name": "global_default",
+      "value": "Visuotinis numatytasis"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Praleiskite tylą garso įraše"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Sumažinti spartą"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Padidinti spartą"
+    },
+    {
+      "name": "no",
+      "value": "Ne"
+    },
+    {
+      "name": "yes",
+      "value": "Taip"
+    },
+    {
+      "name": "queue_label",
+      "value": "Eilė"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod kuria savanoriai laisvalaikiu. Pasidalykite savo dėkingumu už jų darbą palikdami gražų įvertinimą."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Įvertinkite AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Norite prisijungti? Nesvarbu, ar norite versti, palaikyti, kurti ar programuoti, mes mielai jus priimtume!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Atraskite būdų, kaip prisidėti"
+    },
+    {
+      "name": "rating_later",
+      "value": "Vėliau"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Ištrinti / archyvuoti"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Ištrynus bus pašalinti VISI jos epizodai, įskaitant atsisiuntimus, atkūrimo istoriją ir statistiką."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Archyvavus ji neberodoma prenumeratų sąraše ir negaunami atnaujinimai. Išsaugojami atsisiuntimai, statistika ir atkūrimo būsena."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Ištrinti"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Archyvuoti"
+    },
+    {
+      "name": "sort",
+      "value": "Rikiuoti"
+    },
+    {
+      "name": "search_label",
+      "value": "Paieška"
+    },
+    {
+      "name": "share_label",
+      "value": "Dalintis"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Socialinė žinutė"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Įtraukti atkūrimo poziciją"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Medijos adresas"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Medijos failu"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Išlaikyti rikiavimą"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Išsaugotos reikšmės"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Pridėti spartųjį klavišą"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Įgalinti perbraukimo veiksmus šiame ekrane"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Įtraukti į eilę"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Braukite kairėn"
+    },
+    {
+      "name": "change_setting",
+      "value": "Keisti"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Nustatyti miego laikmatį"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Išjungti miego laikmatį"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Pakratykite, kad nustatyti iš naujo"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibruoti prieš pat pabaigą"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Automatiškai įjungti miego laikmatį paspaudus groti"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Keisti laiko intervalą"
+    },
+    {
+      "name": "transcript",
+      "value": "Transkripcija"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Sekti garso įrašą"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Ištrinti grojo"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Atnaujinti"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Išvalyti istoriją"
+    },
+    {
+      "name": "delete_label",
+      "value": "Ištrinti"
+    },
+    {
+      "name": "download_label",
+      "value": "Atsisiųsti"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Pažymėti kaip neperklausytą"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Pažymėti kaip perklausytą"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Pašalinti iš eilės"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Pašalinti iš gaunamųjų laiškų dėžutės"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Pridėti prie mėgstamiausių"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Pašalinti iš mėgstamiausių"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Atstatyti atkūrimo poziciją"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Perkelti į viršų"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Perkelti į apačią"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Apsilankykite svetainėje"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Prijungti vietinį aplanką iš naujo"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Redaguoti kanalo URL"
+    },
+    {
+      "name": "multi_select",
+      "value": "Pažymėti keletą"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Atnaujinti visą tinklalaidę"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Pašalinti viską iš gautųjų"
+    },
+    {
+      "name": "configure_home",
+      "value": "Konfigūruoti pagrindinį ekraną"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Miego laikmatis"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Garso valdikliai"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Perjungti tik į garso režimą"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Rodyti transkripciją"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Rodyti komentarus"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Pažymėti visus"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Pažymėti visus aukščiau"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Pažymėti visus žemiau"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Redaguoti žymes"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Laikykitės aktualumo"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Epizodų pranešimai"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Įtraukti į automatinius atsiuntimus"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Ištrinti po atkūrimo"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Pervadinti žymę"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Ištrinti žymę"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Nepažymėti nieko"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Užrakinimo eilė"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Išvalyti eilę"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Skaitiklis"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Stulpelių skaičius"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Sąrašas"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Rodyti pavadinimus"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Archyvas"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopijuoti į iškarpinę"
+    }
+  ]
+}

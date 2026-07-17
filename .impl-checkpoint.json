@@ -1,0 +1,15 @@
+{
+  "app_name": "AntennaPod",
+  "model_name": "opus-4.7",
+  "phase_1_bootstrap_done": true,
+  "template_version": "hmos_app_template",
+  "resource_convert_done": true,
+  "phase_2_plan_path": "D:/HomeTrans/spec_to_app/harmony/.work/opus-4.7/AntennaPod/phase_3_queue.json",
+  "phase_3_pages_done": ["main_add_podcast", "main_downloads", "main_episodes", "main_favorites", "main_history", "main_home", "main_inbox", "main_queue", "main_statistics", "main_subscriptions", "pref_auto_deletion", "pref_downloads", "pref_import_export", "pref_main", "pref_playback", "pref_swipe", "pref_user_interface", "preference_root", "online_feed_view"],
+  "phase_3_pages_failed": [],
+  "phase_4_manifest_patched": true,
+  "phase_5_sanity_passed": ["main_add_podcast", "main_downloads", "main_episodes", "main_favorites", "main_history", "main_home", "main_inbox", "main_queue", "main_statistics", "main_subscriptions", "pref_auto_deletion", "pref_downloads", "pref_import_export", "pref_main", "pref_playback", "pref_swipe", "pref_user_interface", "preference_root", "online_feed_view"],
+  "phase_5_sanity_failed": [],
+  "last_run_at": "2026-05-12",
+  "last_run_phase": "6"
+}

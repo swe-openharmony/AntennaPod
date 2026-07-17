@@ -1,0 +1,616 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Pridať podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Späť"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Hľadať podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Pridať podcast cez RSS adresu"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Pridať lokálny priečinok"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Hľadať v Apple Podcastoch"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Hľadať v službe fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Hľadať v Podcast index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importovať zoznam podcastov (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pozastaviť"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Pretočiť späť"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Rýchlosť prehrávania"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Rýchlo vpred"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Preskočiť epizódu"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Znovu nezobrazovať"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "potiahnuť hore pre čítanie poznámok"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Poznámky"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Predchádzajúca kapitola"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Kapitoly"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Nasledujúca kapitola"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Kliknite tu pre zobrazenie detailov."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Server podcastu nemôže nájsť súbor. Pravdepodobne bol zmazaný."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Záznam sťahovaní"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Zobraziť vyššie uvedené značky (iba bočná navigácia)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Zobrazia sa iba spoločné štítky zo všetkých vybraných odberov. Ostatné štítky zostanú nedotknuté."
+    },
+    {
+      "name": "add_tag",
+      "value": "Pridať štítok"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Prejsť do Noviniek"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filter zapnutý"
+    },
+    {
+      "name": "include_terms",
+      "value": "Zahrnúť epizódy, ktoré obsahujú niektoré z nižšie uvedených výrazov"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Vynechať epizódy, ktoré obsahujú niektoré z nižšie uvedených výrazov"
+    },
+    {
+      "name": "add_term",
+      "value": "Pridať pravidlo"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Vynechať epizódy kratšie ako"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minúty"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Štatistiky"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Všetky podcasty »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Podporiť"
+    },
+    {
+      "name": "description_label",
+      "value": "Popis"
+    },
+    {
+      "name": "url_label",
+      "value": "Odkaz URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Odoberať"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Obnoviť"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Zobraziť informácie"
+    },
+    {
+      "name": "filter",
+      "value": "Filter"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Zobraziť nastavenia podcastu"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Posledné obnovenie zlyhalo. Klepnutím zobrazíte podrobnosti."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Ešte neodoberáte tento podcast. Prihláste sa na jeho odber. Je to zadarmo a budete mať k nemu jednoduchší prístup a môžete používať históriu prehrávania."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Ukážka epizód"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "V novinkách"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Označené ako obľúbené"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "V poradí"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Otvoriť podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Položka neobsahuje mediálny súbor"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Nastavenia podcastu"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Preskočiť prvých"
+    },
+    {
+      "name": "time_seconds",
+      "value": "sekundy"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Preskočiť posledných"
+    },
+    {
+      "name": "reset",
+      "value": "Vynulovať"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Potvrdiť"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Odbery"
+    },
+    {
+      "name": "home_label",
+      "value": "Domov"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Vitajte v aplikácii AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Zatiaľ nie ste ešte prihlásený na odber žiadneho podcastu. Otvorte bočné menu a pridajte podcast."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Premiešať návrhy"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Prehľad roka"
+    },
+    {
+      "name": "close_label",
+      "value": "Ukončiť"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Vaše najlepšie podcasty a štatistiky za posledný rok. Exkluzívne vo vašom telefóne."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Načítať ďalšiu stránku"
+    },
+    {
+      "name": "settings_label",
+      "value": "Nastavenia"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Zrušiť"
+    },
+    {
+      "name": "global_default",
+      "value": "Globálne predvolené nastavenia"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Preskočiť ticho vo zvuku"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Znížiť rýchlosť"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Zvýšiť rýchlosť"
+    },
+    {
+      "name": "no",
+      "value": "Nie"
+    },
+    {
+      "name": "yes",
+      "value": "Áno"
+    },
+    {
+      "name": "queue_label",
+      "value": "Poradie"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod vyvíjajú dobrovoľníci vo svojom voľnom čase. Podeľte sa o svoje ocenenie ich práce zanechaním pekného hodnotenia."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Ohodnoťte AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Chcieť sa pridať? Či už chcete prekladať, podporovať, navrhovať alebo programovať, radi vás privítame!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Objavte spôsoby, ako môžete prispieť"
+    },
+    {
+      "name": "rating_later",
+      "value": "Neskôr"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Odstrániť/archivovať"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Odstránenie zmaže odber vrátane všetkých jeho epizód, stiahnutých súborov, histórie prehrávania a štatistík."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Archivácia skryje odber zo zoznamu a zastaví vyhľadávanie nových epizód. Stiahnuté súbory, štatistiky a stav prehrávania zostanú."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Odstrániť"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Archivovať"
+    },
+    {
+      "name": "sort",
+      "value": "Zoradiť"
+    },
+    {
+      "name": "search_label",
+      "value": "Hľadať"
+    },
+    {
+      "name": "share_label",
+      "value": "Zdieľať"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Sociálna správa"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Zahrnúť pozíciu prehrávania"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Adresa média"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Mediálny súbor"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Udržať zoradené"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Predvoľby"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Pridať skratku"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Povoliť akcie potiahnutím prstu pre túto obrazovku"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Pridať do poradia"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Potiahnutie doľava"
+    },
+    {
+      "name": "change_setting",
+      "value": "Zmeniť"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Nastaviť časovač vypnutia"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Zakázať časovač vypnutia"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Resetovať potrasením"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Pred koncom krátko vibrovať"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Automaticky aktivovať časovač vypnutia po stlačení tlačidla prehrávania"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Zmeniť časový rozsah"
+    },
+    {
+      "name": "transcript",
+      "value": "Prepis"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Sledovať zvuk"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Odstrániť prehraté"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Aktualizovať"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Vymazať históriu"
+    },
+    {
+      "name": "delete_label",
+      "value": "Zmazať"
+    },
+    {
+      "name": "download_label",
+      "value": "Stiahnuť"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Označiť ako neprehrané"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Označiť ako prehrané"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Odstrániť z poradia"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Odstrániť z Noviniek"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Pridať medzi obľúbené"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Odstrániť z obľúbených"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Obnoviť pozíciu prehrávania"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Presunúť na začiatok"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Presunúť na koniec"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Navštíviť webovú stránku"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Znova pripojiť lokálny priečinok"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Upraviť URL adresu kanálu"
+    },
+    {
+      "name": "multi_select",
+      "value": "Viacnásobný výber"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Aktualizovať celý podcast"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Odstrániť všetko z noviniek"
+    },
+    {
+      "name": "configure_home",
+      "value": "Nastavenie domácej obrazovky"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Časovač vypnutia"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Ovládanie zvuku"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Prepnúť len na audio"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Zobraziť prepis"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Zobraziť komentáre"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Označiť všetko"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Vybrať všetky vyššie"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Vybrať všetky nižšie"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Upraviť štítky"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Priebežne aktualizovať"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Oznámenia o epizódach"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Zahrnúť do automatického sťahovania"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Odstrániť po prehratí"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Premenovať štítok"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Odstrániť značku"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Zrušiť označenie"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Zamknúť poradie"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Vyprázdniť poradie"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Počítadlo"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Počet stĺpcov"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Zoznam"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Zobraziť názvy"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Archív"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Skopírovať do schránky"
+    }
+  ]
+}

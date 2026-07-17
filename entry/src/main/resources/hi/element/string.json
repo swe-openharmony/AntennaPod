@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "पॉडकास्ट जोड़ें"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "पीछे जाएं"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "पॉडकास्ट खोजें…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "RSS पते से पॉडकास्ट जोड़ें"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "लोकल फोल्डर जोड़ें"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Apple Podcasts में खोजें"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "fyyd में खोजें"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Podcast Index में खोजें"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "पॉडकास्ट लिस्ट (OPML) आयात करें"
+    },
+    {
+      "name": "pause_label",
+      "value": "रोकें"
+    },
+    {
+      "name": "rewind_label",
+      "value": "रिवाइंड करें"
+    },
+    {
+      "name": "playback_speed",
+      "value": "प्लेबैक स्पीड"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "फास्ट-फॉरवर्ड करें"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "अगले एपिसोड पर जाएं"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "वापस ना दिखाएं"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "कार्यक्रम के बारे में पढ़ने के लिए ऊपर स्वाइप करें"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "कार्यक्रम के बारे में"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "पिछला चैप्टर"
+    },
+    {
+      "name": "chapters_label",
+      "value": "चैप्टर"
+    },
+    {
+      "name": "next_chapter",
+      "value": "अगला चैप्टर"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "जानकारी देखने के लिए टैप करें।"
+    },
+    {
+      "name": "feed",
+      "value": "पॉडकास्ट"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "खोलें"
+    },
+    {
+      "name": "episode",
+      "value": "एपिसोड"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "स्टेटस"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "पॉडकास्ट होस्ट के सर्वर को फाइल नहीं मिल रहा। शायद वो मिट गया है।"
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "तकनीकी जानकारी"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "फाइल URL"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "डाउनलोड लॉग"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "टैग के ऊपर दिखाएं (सिर्फ साइड नैविगेशन में)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "चुने गए सब्सक्रिप्शनों के सिर्फ कॉमन टैग दिखाए गए है। बाकी टैग वैसे के वैसे रहते है।"
+    },
+    {
+      "name": "add_tag",
+      "value": "लेबल जोड़ें"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "इनबॉक्स में जाएं"
+    },
+    {
+      "name": "filtered_label",
+      "value": "फिल्टर किया गया"
+    },
+    {
+      "name": "include_terms",
+      "value": "सिर्फ इन शब्दों का इस्तेमाल करनेवाले एपिसोड शामिल करें"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "इन शब्दों का इस्तेमाल करनेवाले एपिसोड शामिल ना करें"
+    },
+    {
+      "name": "add_term",
+      "value": "शब्द डालें"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "इससे छोटे एपिसोड शामिल ना करें"
+    },
+    {
+      "name": "time_minutes",
+      "value": "मिनट"
+    },
+    {
+      "name": "statistics_label",
+      "value": "आंकड़े"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "सब पॉडकास्ट »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "सपोर्ट"
+    },
+    {
+      "name": "description_label",
+      "value": "जानकारी"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "सब्सक्राइब करें"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "वापस लाएं"
+    },
+    {
+      "name": "show_info_label",
+      "value": "जानकारी दिखाएं"
+    },
+    {
+      "name": "filter",
+      "value": "फिल्टर करें"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "पॉडकास्ट सेटिंग दिखाएं"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "आखिरी रिफ्रेश नहीं हो पाया। जानकारी के लिए टैप करें।"
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "आपने इस पॉडकास्ट को अभी तक सब्सक्राइब नहीं किया हैं। फ्री में सब्सक्राइब करके इसकी प्लेबैक इतिहास सेव करें और आसानी से एक्सेस करें।"
+    },
+    {
+      "name": "preview_episodes",
+      "value": "एपिसोड प्रीव्यू"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "इनबॉक्स में"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "वीडियो"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "मनपसंद मार्क किया गया"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "कतार में"
+    },
+    {
+      "name": "open_podcast",
+      "value": "पॉडकास्ट खोलें"
+    },
+    {
+      "name": "no_media_label",
+      "value": "आइटम में मीडिया फाइल नहीं है"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "पॉडकास्ट सेटिंग"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "शुरूआत का छोड़ें"
+    },
+    {
+      "name": "time_seconds",
+      "value": "सेकंड"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "आखिरी का छोड़ें"
+    },
+    {
+      "name": "reset",
+      "value": "रीसेट करें"
+    },
+    {
+      "name": "confirm_label",
+      "value": "ठीक हैं"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "सब्सक्रिप्शन"
+    },
+    {
+      "name": "home_label",
+      "value": "होम"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "AntennaPod में वेलकम!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "आपने अभी तक किसी पॉडकास्ट को सब्सक्राइब नहीं किया हैं। पॉडकास्ट जोड़ने के लिए मेन्यू खोलें।"
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "शफल रैकमैंडेशन"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "अपना साल देखें"
+    },
+    {
+      "name": "close_label",
+      "value": "बंद करें"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "बीते साल से आपके टॉप पॉडकास्ट और आंकड़े। सब कुछ आपके फोन पर लोकल है।"
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "अगला पेज लोड करें"
+    },
+    {
+      "name": "settings_label",
+      "value": "सेटिंग"
+    },
+    {
+      "name": "cancel_label",
+      "value": "कैंसिल करें"
+    },
+    {
+      "name": "global_default",
+      "value": "ग्लोबल डिफॉल्ट"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "ऑडियो में सन्नाटा स्किप करें"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "स्पीड कम करें"
+    },
+    {
+      "name": "increase_speed",
+      "value": "स्पीड ज़्यादा करें"
+    },
+    {
+      "name": "no",
+      "value": "ना"
+    },
+    {
+      "name": "yes",
+      "value": "हां"
+    },
+    {
+      "name": "queue_label",
+      "value": "कतार"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod को आपके जैसे लोग अपने फ्री टाइम में बनाते है। अगर आपको ऐप अच्छा लगा तो हमको एक अच्छी रेटिंग देकर थैंक्स बोलें।"
+    },
+    {
+      "name": "rating_rate",
+      "value": "AntennaPod को रेटिंग दें"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "जुड़ना चाहते हैं? चाहे आपको अनुवाद करना है, सपोर्ट देना है, डिज़ाइन बनाना है, या कोड करना है, हमें हर तरह से खुशी होगी!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "मदद करने के तरीके देखें"
+    },
+    {
+      "name": "rating_later",
+      "value": "बाद में"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "मिटाएं / आर्काइव करें"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "मिटाने पर सब्सक्रिप्शन और उसके सारे एपिसोड, डाउनलोड, प्लेबैक इतिहास, और आंकड़े भी मिट जाएंगे।"
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "आर्काइव करने पर सब्सक्रिप्शन लिस्ट में छुपा दिया जाएगा और उसके नए एपिसोड देखना बंद हो जाएगा। डाउनलोड, आंकड़े, और प्लेबैक इतिहास वैसे के वैसे रखे जाते हैं।"
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "मिटाएं"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "आर्काइव करें"
+    },
+    {
+      "name": "sort",
+      "value": "सॉर्ट करें"
+    },
+    {
+      "name": "search_label",
+      "value": "खोजें"
+    },
+    {
+      "name": "share_label",
+      "value": "शेयर करें"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "सोशल मैसेज"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "प्लेबैक पोज़िशन भी भेजें"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "मीडिया पता"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "मीडिया फाइल"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "सॉर्ट किया हुआ रखें"
+    },
+    {
+      "name": "speed_presets",
+      "value": "प्रिसेट"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "शॉर्टकट जोड़ें"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "इस स्क्रीन के लिए स्वाइप एक्शन ऑन करें"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "कतार में जोड़ें"
+    },
+    {
+      "name": "swipe_left",
+      "value": "लेफ्ट स्वाइप"
+    },
+    {
+      "name": "change_setting",
+      "value": "बदलें"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "लगातार प्लेबैक सेटिंग में बंद हैं। हर एपिसोड के आखिर में रुक रहे हैं।"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "नींद घड़ी सेट करें"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "नींद घड़ी हटाएं"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "रिसेट करने के लिए हिलाएं"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "खत्म होने से कुछ देर पहले वाइब्रेट करें"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "प्ले बटन दबाने पर नींद घड़ी अपने-आप ऑन करें"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "टाइम रेंज बदलें"
+    },
+    {
+      "name": "transcript",
+      "value": "ट्रांस्क्रिप्ट"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "ऑडियो फॉलो करें"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "सुने गए मिटाएं"
+    },
+    {
+      "name": "refresh_label",
+      "value": "रिफ्रेश करें"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "इतिहास साफ कर दें"
+    },
+    {
+      "name": "delete_label",
+      "value": "मिटाएं"
+    },
+    {
+      "name": "download_label",
+      "value": "डाउनलोड करें"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "अनसुना मार्क करें"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "सुना हुआ मार्क करें"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "कतार से हटाएं"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "इनबॉक्स से हटाएं"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "मनपसंद में जोड़ें"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "मनपसंद से हटाएं"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "प्लेबैक पोज़ीशन रिसेट करें"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "सबसे ऊपर ले जाएं"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "सबसे नीचे ले जाएं"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "वेबसाइट पर जाएं"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "लोकल फोल्डर से वापस जुड़ें"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "फीड URL बदलें"
+    },
+    {
+      "name": "multi_select",
+      "value": "कई चुनें"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "पूरा पॉडकास्ट रिफ्रेश करें"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "इनबॉक्स से सब हटाएं"
+    },
+    {
+      "name": "configure_home",
+      "value": "होमस्क्रीन बदलें"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "नींद घड़ी"
+    },
+    {
+      "name": "audio_controls",
+      "value": "ऑडियो कंट्रोल"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "सिर्फ ऑडियो इस्तेमाल करें"
+    },
+    {
+      "name": "show_transcript",
+      "value": "ट्रांस्क्रिप्ट दिखाएं"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "कमेंट दिखाएं"
+    },
+    {
+      "name": "select_all_label",
+      "value": "सब चुनें"
+    },
+    {
+      "name": "select_all_above",
+      "value": "ऊपर के सब चुनें"
+    },
+    {
+      "name": "select_all_below",
+      "value": "नीचे के सब चुनें"
+    },
+    {
+      "name": "edit_tags",
+      "value": "लेबल बदलें"
+    },
+    {
+      "name": "keep_updated",
+      "value": "अप-टू-डेट रखें"
+    },
+    {
+      "name": "episode_notification",
+      "value": "एपिसोड नोटिफिकेशन"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "ऑटो डाउनलोड में शामिल करें"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "सुनने के बाद मिटा दें"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "टैग का नाम बदलें"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "टैग मिटाएं"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "किसी को ना चुनें"
+    },
+    {
+      "name": "lock_queue",
+      "value": "कतार लॉक करें"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "कतार साफ करें"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "काउंटर"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "कॉलम का नंबर"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "लिस्ट"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "टाइटल दिखाएं"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "आर्काइव"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "क्लिपबोर्ड पर कॉपी करें"
+    }
+  ]
+}

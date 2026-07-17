@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "新增 Podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "返回"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "搜尋 Podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "從 RSS 新增 Podcast"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "新增本機資料夾"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "從 Apple Podcasts 搜尋"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "搜尋 fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "從 Podcast Index 搜尋"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "自 OPML 匯入 Podcast 清單"
+    },
+    {
+      "name": "pause_label",
+      "value": "暫停"
+    },
+    {
+      "name": "rewind_label",
+      "value": "倒轉"
+    },
+    {
+      "name": "playback_speed",
+      "value": "播放速度"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "快轉"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "跳過這一集"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "不再顯示"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "上滑查看資訊欄"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "資訊欄"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "上一章"
+    },
+    {
+      "name": "chapters_label",
+      "value": "章節"
+    },
+    {
+      "name": "next_chapter",
+      "value": "下一章節"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "點擊查閱詳情。"
+    },
+    {
+      "name": "feed",
+      "value": "Podcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "打開"
+    },
+    {
+      "name": "episode",
+      "value": "單集"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "狀態"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Podcast 伺服器找不到該檔案。它可能已被刪除。"
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "技術細節"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "檔案 URL"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "下載紀錄"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "顯示上述標籤（僅限側邊導覽列）"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "只顯示所有選取訂閱的共通標籤。其他標籤則不受影響。"
+    },
+    {
+      "name": "add_tag",
+      "value": "新增標籤"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "移至最新單集"
+    },
+    {
+      "name": "filtered_label",
+      "value": "已過濾"
+    },
+    {
+      "name": "include_terms",
+      "value": "列出包含以下任何條件的集數"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "排除包含以下任何條件的集數"
+    },
+    {
+      "name": "add_term",
+      "value": "新增條件"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "排除短於指定時間長度的集數"
+    },
+    {
+      "name": "time_minutes",
+      "value": "分鐘"
+    },
+    {
+      "name": "statistics_label",
+      "value": "統計"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "所有 Podcasts »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "支持"
+    },
+    {
+      "name": "description_label",
+      "value": "描述"
+    },
+    {
+      "name": "url_label",
+      "value": "網址"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "訂閱"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "復原"
+    },
+    {
+      "name": "show_info_label",
+      "value": "顯示資料"
+    },
+    {
+      "name": "filter",
+      "value": "篩選"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "顯示 Podcast 設定"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "上次重新整理失敗。點擊查看詳細資訊。"
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "您尚未訂閱此 Podcast。免費訂閱可讓您更容易存取並保留其播放記錄。"
+    },
+    {
+      "name": "preview_episodes",
+      "value": "集數預覽"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "在最新單集中"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "影片"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "標記為最愛"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "在待播清單中"
+    },
+    {
+      "name": "open_podcast",
+      "value": "打開 Podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "項目不包含媒體檔案"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcast 設定"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "跳過最初幾秒"
+    },
+    {
+      "name": "time_seconds",
+      "value": "秒"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "跳過最後幾秒"
+    },
+    {
+      "name": "reset",
+      "value": "重設"
+    },
+    {
+      "name": "confirm_label",
+      "value": "確定"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "訂閱"
+    },
+    {
+      "name": "home_label",
+      "value": "首頁"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "歡迎來到 AntennaPod！"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "您還沒有訂閱任何 Podcast。 請開啟選單以新增 Podcast。"
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "隨機播放建議"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "回顧這一年"
+    },
+    {
+      "name": "close_label",
+      "value": "關閉"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "您過去一年最常聽的 Podcast 和統計數據。僅限在您的手機。"
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "載入下一頁"
+    },
+    {
+      "name": "settings_label",
+      "value": "設定"
+    },
+    {
+      "name": "cancel_label",
+      "value": "取消"
+    },
+    {
+      "name": "global_default",
+      "value": "全域預設"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "跳過沒有聲音的部分"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "放慢"
+    },
+    {
+      "name": "increase_speed",
+      "value": "加速"
+    },
+    {
+      "name": "no",
+      "value": "否"
+    },
+    {
+      "name": "yes",
+      "value": "是"
+    },
+    {
+      "name": "queue_label",
+      "value": "待播清單"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod 是由志工利用空閒時間開發的。請留下好評，分享您對他們工作的欣賞。"
+    },
+    {
+      "name": "rating_rate",
+      "value": "評分 AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "想要加入嗎？無論您是想翻譯、支援、設計或編碼，我們都非常歡迎您的加入！"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "瞭解貢獻方式"
+    },
+    {
+      "name": "rating_later",
+      "value": "稍後"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "刪除 / 封存"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "刪除將移除訂閱，包括其所有集數、下載內容、播放紀錄和統計資料。"
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "封存會將訂閱從清單中隱藏，並停止尋找新集數。下載、統計資料和播放狀態將被保留。"
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "刪除"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "封存"
+    },
+    {
+      "name": "sort",
+      "value": "排序"
+    },
+    {
+      "name": "search_label",
+      "value": "搜尋"
+    },
+    {
+      "name": "share_label",
+      "value": "分享"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "社群訊息"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "包括播放位置"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "媒體地址"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "媒體檔案"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "維持排序"
+    },
+    {
+      "name": "speed_presets",
+      "value": "備選清單"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "新增捷徑"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "啟用此螢幕的滑動操作"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "加入至待播清單"
+    },
+    {
+      "name": "swipe_left",
+      "value": "向左滑動"
+    },
+    {
+      "name": "change_setting",
+      "value": "變更"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "設定中已停用連續播放功能，每集結束時將停止播放。"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "設定睡眠定時"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "停用睡眠定時"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "晃動手機以重置計時"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "在時間到之前短暫震動手機"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "按下播放時會自動啟動睡眠計時器"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "更改時間範圍"
+    },
+    {
+      "name": "transcript",
+      "value": "逐字稿"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "跟隨音訊"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "刪除已播放集數"
+    },
+    {
+      "name": "refresh_label",
+      "value": "重新整理"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "清除播放紀錄"
+    },
+    {
+      "name": "delete_label",
+      "value": "刪除"
+    },
+    {
+      "name": "download_label",
+      "value": "下載"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "表示為未播放"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "標示為已播放"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "從待播清單中移除"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "從最新單集中移除"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "新增至最愛"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "從最愛中移除"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "重置播放位置"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "移到最前"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "移到最後"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "造訪網頁"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "重新連接本機資料夾"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "編輯源連結"
+    },
+    {
+      "name": "multi_select",
+      "value": "多重選取"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "更新所有 Podcast"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "移除全部最新單集"
+    },
+    {
+      "name": "configure_home",
+      "value": "設定主頁面"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "睡眠定時"
+    },
+    {
+      "name": "audio_controls",
+      "value": "聲音控制"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "切換到僅音訊"
+    },
+    {
+      "name": "show_transcript",
+      "value": "顯示逐字稿"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "顯示評論"
+    },
+    {
+      "name": "select_all_label",
+      "value": "全選"
+    },
+    {
+      "name": "select_all_above",
+      "value": "選取以上全部"
+    },
+    {
+      "name": "select_all_below",
+      "value": "選取以下全部"
+    },
+    {
+      "name": "edit_tags",
+      "value": "編輯標籤"
+    },
+    {
+      "name": "keep_updated",
+      "value": "保持更新"
+    },
+    {
+      "name": "episode_notification",
+      "value": "單集通知"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "加入自動下載"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "播放後刪除"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "重新命名標籤"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "刪除標籤"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "取消選取"
+    },
+    {
+      "name": "lock_queue",
+      "value": "鎖定待播清單"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "清空待播清單"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "計數器"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "顯示欄數"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "清單"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "顯示標題"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "封存"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "複製到剪貼簿"
+    }
+  ]
+}

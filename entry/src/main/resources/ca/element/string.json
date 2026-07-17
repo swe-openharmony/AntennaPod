@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Afegiu pòdcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Enrere"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Cerca pòdcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Afegiu pòdcast per adreça RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Afegiu carpeta local"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Cerca a Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Cerca a fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Cerca a Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importa llista de podcasts (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pausa"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Rebobina"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Velocitat de reproducció"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Avança ràpidament"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Omet l'episodi"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "No ho mostris més"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Llisca amunt per llegir les notes"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Notes"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Capítol anterior"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Capítols"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Capítol següent"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Toqueu per veure detalls."
+    },
+    {
+      "name": "feed",
+      "value": "Pòdcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Obrir"
+    },
+    {
+      "name": "episode",
+      "value": "Episodi"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Estat"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "El servidor de l'amfitrió de podcasts no sap on trobar el fitxer. És possible que s’hagi eliminat."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Detalls tècnics"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL del canal"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Registre de baixades"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Mostra a sobre de les etiquetes (només a la navegació lateral)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Només es mostren les etiquetes comunes a les subscripcions seleccionades. No afecta les altres etiquetes."
+    },
+    {
+      "name": "add_tag",
+      "value": "Afegiu etiqueta"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Ves a la safata d'entrada"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtrat"
+    },
+    {
+      "name": "include_terms",
+      "value": "Inclou només episodis que contenen els termes següents"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Exclou només episodis que contenen els termes següents"
+    },
+    {
+      "name": "add_term",
+      "value": "Afegir terme"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Exclou episodis més curts que"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minuts"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Estadístiques"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Tots els pòdcasts →"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Suport"
+    },
+    {
+      "name": "description_label",
+      "value": "Descripció"
+    },
+    {
+      "name": "url_label",
+      "value": "Enllaç web"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Subscriu"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Restaurar"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Mostra informació"
+    },
+    {
+      "name": "filter",
+      "value": "Filtra"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Mostra la configuració del pòdcast"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "No s'ha pogut actualitzar. Premeu per veure'n els detalls."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Encara no esteu subscrit a aquest pòdcast. Subscriure's gratuïtament per accedir-hi amb més facilitat i mantenir la seva història de reproducció."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Vista prèvia dels episodis"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "A la safata d'entrada"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Vídeo"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Marcat com a preferit"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "A la cua"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Obre el pòdcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "L'element no conté cap fitxer multimèdia"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Configuració del pòdcast"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Omet els primers"
+    },
+    {
+      "name": "time_seconds",
+      "value": "segons"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Omet els darrers"
+    },
+    {
+      "name": "reset",
+      "value": "Reiniciar"
+    },
+    {
+      "name": "confirm_label",
+      "value": "D'acord"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Subscripcions"
+    },
+    {
+      "name": "home_label",
+      "value": "Inici"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Benvinguts/des a l'AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Encara no us heu subscrit a cap pòdcast. Obriu el menú per a afegir-ne un."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Barreja els suggeriments"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Revisa l'any"
+    },
+    {
+      "name": "close_label",
+      "value": "Tanca"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Els vostres pòdcasts i estadístiques més importants de l'any passat. Exclusivament al telèfon."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Carrega la següent pàgina"
+    },
+    {
+      "name": "settings_label",
+      "value": "Configuració"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Cancel·la"
+    },
+    {
+      "name": "global_default",
+      "value": "Global per defecte"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Saltar silenci a l'audio"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Disminueix la velocitat"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Augmenta la velocitat"
+    },
+    {
+      "name": "no",
+      "value": "No"
+    },
+    {
+      "name": "yes",
+      "value": "Sí"
+    },
+    {
+      "name": "queue_label",
+      "value": "Cua"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "Un grup de voluntaris desenvolupa AntennaPod en el seu temps lliure. Compartiu el vostre agraïment per la seva feina deixant una bona puntuació."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Valoreu AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Us voleu unir? Tant si voleu traduir, ajudar, dissenyar o programar, serem molt feliços de tenir-vos amb nosaltres!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Descobriu maneres de contribuir"
+    },
+    {
+      "name": "rating_later",
+      "value": "Més tard"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Eliminar / Arxivar"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Eliminar suprimeix la subscripció, inclosos tots els episodis, les descàrregues, l’historial de reproducció i les estadístiques."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arxivar amaga la subscripció de la llista i deixa de cercar episodis nous. Es conserven les descàrregues, les estadístiques i l’estat de reproducció."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Eliminar"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arxivar"
+    },
+    {
+      "name": "sort",
+      "value": "Ordena"
+    },
+    {
+      "name": "search_label",
+      "value": "Cerca"
+    },
+    {
+      "name": "share_label",
+      "value": "Comparteix"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Missatge social"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Inclou la posició de reproducció"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Adreça del mitjà"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Fitxer multimèdia"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Mantingues ordenats"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Valors predeterminats"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Afegiu drecera"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Habilita accions de lliscament"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Afegiu a la cua"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Llisca a l'esquerra"
+    },
+    {
+      "name": "change_setting",
+      "value": "Canvia"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "La reproducció contínua està desactivada a la configuració. Sempre s’atura al final de l’episodi."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Defineix un temporitzador"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Desactiva el temporitzador"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Sacseja per restablir"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibra una mica abans del final"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Activació automàtica del temporitzador en reproduir"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Canvia el rang de temps"
+    },
+    {
+      "name": "transcript",
+      "value": "Transcripció"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Seguiu l'àudio"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Eliminar reproduit"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Actualitza"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Neteja l'historial"
+    },
+    {
+      "name": "delete_label",
+      "value": "Esborra"
+    },
+    {
+      "name": "download_label",
+      "value": "Baixa"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Marca com a no reproduït"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Marca com a reproduït"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Suprimeix de la cua"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Elimina de la Safata d'entrada"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Afegiu a preferits"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Suprimeix de preferits"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Restabliu la posició de reproducció"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Mou al principi"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Mou al final"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Visita el lloc web"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Torna a connectar la carpeta local"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Edita l'enllaç del canal"
+    },
+    {
+      "name": "multi_select",
+      "value": "Selecció múltiple"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Actualitza el pòdcast sencer"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Elimina-ho tot de la safata d'entrada"
+    },
+    {
+      "name": "configure_home",
+      "value": "Configureu la pantalla d'Inici"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Temporitzador"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Controls d'àudio"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Canvia a només àudio"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Mostra la transcripció"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Mostra els comentaris"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Selecciona-ho tot"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Seleccionar tots cap amunt"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Seleccionar cap a baix"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Edita etiquetes"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Mantenir actualitzat"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Notificacions d'episodi nou"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Inclou a baixades automàtiques"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Suprimeix en reproduir"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Canvia etiqueta"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Suprimeix l'etiqueta"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Deselecciona-ho tot"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Bloca la cua"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Esborra la cua"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Comptador"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Nombre de columnes"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Llista"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Mostra els títols"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arxius"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Còpia al porta-retalls"
+    }
+  ]
+}

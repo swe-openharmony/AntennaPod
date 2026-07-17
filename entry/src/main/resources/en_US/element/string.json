@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "AntennaPod"
+    },
+    {
+      "name": "module_desc",
+      "value": "AntennaPod main module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "AntennaPod main entry ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AntennaPod"
+    }
+  ]
+}

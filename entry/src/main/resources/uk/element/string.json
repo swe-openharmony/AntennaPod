@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Додати подкаст"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Назад"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Шукати подкаст…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Додати подкаст за RSS-адресою"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Додати локальну папку"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Шукати на Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Шукати на Fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Шукати на Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Імпортувати список подкастів (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Пауза"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Перемотка назад"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Швидкість відтворення"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Перемотати вперед"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Пропустити випуск"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Більше не показувати"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "проведіть пальцем угору, щоб прочитати примітки"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Примітки"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Попередній розділ"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Глави"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Наступний розділ"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Торкніться, щоб переглянути деталі."
+    },
+    {
+      "name": "feed",
+      "value": "Подкаст"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Відкрити"
+    },
+    {
+      "name": "episode",
+      "value": "Епізод"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Статус"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Сервер подкасту не знає, де знайти файл. Можливо, його видалили."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Технічні деталі"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL-адреса файлу"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Завантажити файли журналу"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Показати вищезгадані теги (лише бічна навігація)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Показані лише спільні теги з усіх вибраних підписок. Інші теги залишаються без змін."
+    },
+    {
+      "name": "add_tag",
+      "value": "Додати тег"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Перейти до папки \"Вхідні\""
+    },
+    {
+      "name": "filtered_label",
+      "value": "Фільтровані"
+    },
+    {
+      "name": "include_terms",
+      "value": "Включати лише випуски, що містять якийсь із наведених нижче термінів"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Виключати випуски згідно з наведеними нижче умовами"
+    },
+    {
+      "name": "add_term",
+      "value": "Додати термін"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Виключити випуски коротші за"
+    },
+    {
+      "name": "time_minutes",
+      "value": "хвилин"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Статистика"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Всі подкасти »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Підтримка"
+    },
+    {
+      "name": "description_label",
+      "value": "Опис"
+    },
+    {
+      "name": "url_label",
+      "value": "Посилання"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Підписатися"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Відновити"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Інформація"
+    },
+    {
+      "name": "filter",
+      "value": "Фільтр"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Показати налаштування подкасту"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Останнє оновлення було невдалим. Натисніть, щоб переглянути деталі."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Ви ще не підписані на цей подкаст. Підпишіться безкоштовно, щоб мати доступ до нього та зберігати історію прослуховувань."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Попередній перегляд випусків"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "В теці \"Вхідні\""
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Відео"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Відмічений як улюблений"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "В черзі"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Відкрити подкаст"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Елемент не містить медіафайлу"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Налаштування подкасту"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Пропуск спочатку"
+    },
+    {
+      "name": "time_seconds",
+      "value": "секунд"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Пропуск в кінці"
+    },
+    {
+      "name": "reset",
+      "value": "Скинути"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Підтвердити"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Подкасти"
+    },
+    {
+      "name": "home_label",
+      "value": "Головна"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Вітаємо у AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Ви ще не підписані на жодні подкасти. Відкрийте меню, щоб додати подкаст."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Перетасувати пропозиції"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Перегляньте рік"
+    },
+    {
+      "name": "close_label",
+      "value": "Закрити"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Ваші найпопулярніші подкасти та статистика за минулий рік. Ексклюзивно на вашому телефоні."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Завантажити наступну сторінку"
+    },
+    {
+      "name": "settings_label",
+      "value": "Налаштування"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Скасувати"
+    },
+    {
+      "name": "global_default",
+      "value": "Глобальне налаштування за замовчуванням"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Пропустити тишу в аудіо"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Зменшити швидкість"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Збільшити швидкість"
+    },
+    {
+      "name": "no",
+      "value": "Ні"
+    },
+    {
+      "name": "yes",
+      "value": "Так"
+    },
+    {
+      "name": "queue_label",
+      "value": "Черга"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod розробляється волонтерами у вільний від роботи час (перекладаю це сидячи в офісі, але тсс!). Ви можете проявити вдячність, залишивши приємну оцінку."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Оцініть AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Бажаєте приєднатися? Якщо ви хочете перекладати, підтримувати, створювати дизайн або писати код, ми будемо раді бачити вас!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Дізнайтеся, як зробити свій внесок"
+    },
+    {
+      "name": "rating_later",
+      "value": "Пізніше якось"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Видалити / архівувати"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Видалення видаляє підписку, включаючи всі її епізоди, завантаження, історію відтворення та статистику."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Архівування приховує підписку зі списку та припиняє пошук нових епізодів. Завантаження, статистика та стан відтворення зберігаються."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Видалити"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Архів"
+    },
+    {
+      "name": "sort",
+      "value": "Впорядкувати"
+    },
+    {
+      "name": "search_label",
+      "value": "Пошук"
+    },
+    {
+      "name": "share_label",
+      "value": "Поділитися"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Повідомлення"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Включити позицію відтворення"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Адреса медіафайлу"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Медіафайл"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Зберегти сортування"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Заготовки"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Додати ярлик"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Увімкнути дії проведенням пальцем на цьому екрані"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Додати до черги"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Проведення пальцем уліво"
+    },
+    {
+      "name": "change_setting",
+      "value": "Змінити"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Безперервне відтворення вимкнено в налаштуваннях. Завжди зупиняється в кінці епізоду."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Встановіть таймер сну"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Вимкнути таймер сну"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Скинути струшуванням"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Вібрувати незадовго до кінця"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Автоматично активувати таймер сну при натисканні кнопки відтворення"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Змінити проміжок часу"
+    },
+    {
+      "name": "transcript",
+      "value": "Транскрипція"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Слідкуйте за аудіо"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Видалити відтворене"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Оновити"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Очистити історію"
+    },
+    {
+      "name": "delete_label",
+      "value": "Видалити"
+    },
+    {
+      "name": "download_label",
+      "value": "Завантажити"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Позначити як невідтворене"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Позначити як відтворене"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Вилучити з черги"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Вилучити з вхідних"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Додати до обраного"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Вилучити з обраних"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Скинути позицію відтворення"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Догори"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Донизу"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Відвідати сайт"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Перепід'єднати локальну папку"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Редагувати URL-адресу каналу"
+    },
+    {
+      "name": "multi_select",
+      "value": "Мультивибір"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Оновити весь подкаст"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Видалити все з вхідних"
+    },
+    {
+      "name": "configure_home",
+      "value": "Налаштувати головний екран"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Таймер сну"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Керування звуком"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Відтворювати лише аудіо"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Показати транскрипцію"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Показати коментарі"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Обрати все"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Вибрати все вище"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Вибрати все нижче"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Редагувати теги"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Слідкувати за оновленнями"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Сповіщення про випуски"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Включити до автозавантаження"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Видаляти після відтворення"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Перейменувати тег"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Видалити тег"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Скинути виділення"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Заблокувати чергу"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Очистити чергу"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Лічильник"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Кількість стовпців"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Список"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Відображати назви підписок"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Архів"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Копіювати"
+    }
+  ]
+}

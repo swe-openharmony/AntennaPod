@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Agiunghe podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "In segus"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Chirca unu podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Agiunghe podcasts dae s'indiritzu RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Agiunghe una cartella locale"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Chirca in Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Chirca in fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Chirca in Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importa una lista de podcasts (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pone in pàusa"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Torrada in segus"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Velotzidade de riprodutzione"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Avantzamentu lestru"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Brinca s'episòdiu"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "No ammustres prus"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "iscurre in artu pro lèghere is notas de su programma"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Notas de su programma"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Capìtulu pretzedente"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Capìtulos"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Capìtulu imbeniente"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Toca pro bìdere is detàllios."
+    },
+    {
+      "name": "feed",
+      "value": "Podcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Aberi"
+    },
+    {
+      "name": "episode",
+      "value": "Episòdiu"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Istadu"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Su serbidore de su podcast non iscit in ue depet imbiare s'archìviu. Podet dare chi siat istadu eliminadu."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Caraterìsticas tècnicas"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL de s'archìviu"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Iscàrriga informe"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Mustra etichetas in pitzus (isceti in sa navigatzione laterale)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "S'ammustrant isceti etichetas comunas a totu is sutiscritziones seletzionadas. Is àteras etichetas non sunt modificadas."
+    },
+    {
+      "name": "add_tag",
+      "value": "Agiunghe un'eticheta"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Bae a sa cartella de intrada"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtradu"
+    },
+    {
+      "name": "include_terms",
+      "value": "Include isceti is episòdios chi cuntèngiat unu de is faeddos in bàsciu"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Esclude is episòdios chi cuntèngiant unu de is faeddos in bàsciu"
+    },
+    {
+      "name": "add_term",
+      "value": "Agiunghe unu faeddu"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Esclude is episòdios prus curtzos de"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minutos"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Istatìsticas"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Totu is podcasts »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Agiudu"
+    },
+    {
+      "name": "description_label",
+      "value": "Descritzione"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Sutascrie·mi"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Recùpera"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Ammustra informatzione"
+    },
+    {
+      "name": "filter",
+      "value": "Filtru"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Ammustra sa cunfiguratzione de su podcast"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Errore in s'ùrtima atualizatzione. Toca pro ammustrare is detàllios."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Nissuna sutiscritzione a custu podcast. Sutascrie·ti de badas pro un'atzessu lestru e pro ddu mantènnere in sa cronologia de riprodutzione."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Previsualizatzione de episòdios"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "In sa cartella de intrada"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Vìdeu"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Sinna comente preferidu"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "In sa lista"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Aberi su podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "S'elementu non cuntenet nissunu archìviu multimediale"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Cunfiguratzione de su podcast"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Brinca is primos"
+    },
+    {
+      "name": "time_seconds",
+      "value": "segundos"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Brinca is ùrtimos"
+    },
+    {
+      "name": "reset",
+      "value": "Reseta"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Cunfirma"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Sutiscritziones"
+    },
+    {
+      "name": "home_label",
+      "value": "Pàgina printzipale"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Ti donamus su benebènnidu a AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Non tenes ancora sutiscritziones a nissunu podcast. Aberi su menù pro nd'agiùnghere unu."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Ammistura is cussìgios"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Resumu de s'annu"
+    },
+    {
+      "name": "close_label",
+      "value": "Serra"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Is podcast tuos prus ascurtados e is istatìsticas de s'annu coladu. Isceti in su telèfonu tuo."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Càrriga sa pàgina imbeniente"
+    },
+    {
+      "name": "settings_label",
+      "value": "Cunfiguratzione"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Annulla"
+    },
+    {
+      "name": "global_default",
+      "value": "Valores predefinidos globales"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Omite is silèntzios in s'àudio"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Ismèngua sa lestresa"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Aumenta sa lestresa"
+    },
+    {
+      "name": "no",
+      "value": "Nono"
+    },
+    {
+      "name": "yes",
+      "value": "Eja"
+    },
+    {
+      "name": "queue_label",
+      "value": "Elencu"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod est isvilupadu dae un'iscuadra de voluntàrios in su tempus lìberu. Ammustra·ddis chi aprètzias su traballu issoro cun una valutatzione positiva."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Lassa una valutatzione de AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Ti boles aunire a nois? Si boles agiudare in sa tradutzione, su disinnu o su còdighe, t'amus a acòllere cun praghere!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Iscoberi àteras maneras de contribuire"
+    },
+    {
+      "name": "rating_later",
+      "value": "A pustis"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Cantzella / archìvia"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Sa cantzelladura annullat sa sutiscritzione, includende totu is episòdios, is iscarrigamentos, sa cronologia de riprodutzione e is istatìsticas."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "S'archiviatzione cuat sa sutiscritzione dae sa lista e tzessat de chircare episòdios noos. Si cunservant is iscarrigamentos, is istatìsticas e s'istadu de riprodutzione."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Cantzella"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Archìvia"
+    },
+    {
+      "name": "sort",
+      "value": "Assenta"
+    },
+    {
+      "name": "search_label",
+      "value": "Chirca"
+    },
+    {
+      "name": "share_label",
+      "value": "Cumpartzi"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Messàgiu sotziale"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Include sa positzione de riprodutzione"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Indiritzu de s'elementu multimediale"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Archìviu multimediale"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Mantene assentadu"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Predefinidos"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Agiunghe collegamentu curtzu"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Ativa atziones de iscurrimentu in custu ischermu"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Agiunghe a sa lista"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Iscurrigamentu a manca"
+    },
+    {
+      "name": "change_setting",
+      "value": "Càmbia"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Sa riprodutzione continuada est disativada in is cunfiguratziones. Sa riprodutzione si firmat semper a s'agabbu de un'episòdiu."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Cunfigura unu temporizadore"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Disativa su temporizadore"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Iscùtina pro resetare"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibratzione curtza prima de s'agabbu"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Ativatzione automàtica de su temporizadore"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Modìfica su perìodu temporale"
+    },
+    {
+      "name": "transcript",
+      "value": "Trascritzione"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Sighi s'àudio"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Cantzella cussos riproduidos"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Atualiza"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Isbòida sa cronologia"
+    },
+    {
+      "name": "delete_label",
+      "value": "Cantzella"
+    },
+    {
+      "name": "download_label",
+      "value": "Iscàrriga"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Sinna comente non riproduidu"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Sinna comente riproduidu"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Boga dae sa lista"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Boga dae sa cartella de intrada"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Agiunghe a is preferidos"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Boga dae is preferidos"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Ripristina sa positzione de riprodutzione"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Move in susu"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Move in bàsciu"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Bìsita su situ web"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Torra a connètere sa cartella locale"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Modìfica s'indiritzu de su canale"
+    },
+    {
+      "name": "multi_select",
+      "value": "Multi-seletzione"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Atualiza su podcast intreu"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Boga totu dae sa cartella de intrada"
+    },
+    {
+      "name": "configure_home",
+      "value": "Cunfigura s'ischermu printzipale"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Temporizadore"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Controllos de àudio"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Cola a àudio ebbia"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Ammustra sa trascritzione"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Mustra is cummentos"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Seletziona totu"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Seletziona de inoghe in artu"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Seletziona de inoghe in bàsciu"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Modìfica is etichetas"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Mantene atualizadu"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Notìficas de episòdios"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Include in is iscarrigamentos in automàticu"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Cantzella a pustis de sa riprodutzione"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Càmbia s'eticheta"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Cantzella s'eticheta"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Deseletziona totu"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Bloca s'elencu"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Lìmpia s'elencu"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Contadore"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Nùmeru de colunnas"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Lista"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Ammustra is tìtulos"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Archìviu"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Còpia in punta de billete"
+    }
+  ]
+}

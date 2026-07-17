@@ -1,0 +1,628 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Podcast ekle"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Geri"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Podcast ara…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "RSS adresine göre podcast ekle"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Cihazdan yerel klasör ekle"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Apple Podcasts'de ara"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "fyyd'de arama yap"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Podcastindex.org'da ara"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Podcast listesini içe aktar (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Duraklat"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Geri sar"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Oynatma hızı"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Hızlı ileri sarma"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Bölümü atla"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Tekrar gösterme"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "bölüm notlarını okumak için yukarı kaydır"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Bölüm Notları"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Önceki kısım"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Kısımlar"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Sonraki kısım"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Ayrıntıları görüntülemek için dokunun."
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Aç"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Durum"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Podcast'in bulunduğu sunucu, dosyayı nerede bulacağını bilmiyor. Silinmiş olabilir."
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "Dosya adresi"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "İndirme kaydı"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Etiketlerin üstünde göster (yalnızca yan gezinme)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Yalnızca seçilen tüm aboneliklerdeki ortak etiketler gösterilir. Diğer etiketler etkilenmez."
+    },
+    {
+      "name": "add_tag",
+      "value": "Etiket ekle"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Gelen kutusuna git"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtrelendi"
+    },
+    {
+      "name": "include_terms",
+      "value": "Yalnızca aşağıdaki şartlardan herhangi birini içeren bölümleri dahil et"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Aşağıdaki şartlardan herhangi birini içeren bölümleri hariç tut"
+    },
+    {
+      "name": "add_term",
+      "value": "Terim ekle"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Şundan kısa bölümleri hariç tut"
+    },
+    {
+      "name": "time_minutes",
+      "value": "dakika"
+    },
+    {
+      "name": "statistics_label",
+      "value": "İstatistikler"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Bütün podcastler »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Destek"
+    },
+    {
+      "name": "description_label",
+      "value": "Tanım"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Üye ol"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Geri yükle"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Bilgiyi göster"
+    },
+    {
+      "name": "filter",
+      "value": "Filtre"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Podcast ayarlarını göster"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Son yenileme başarısız oldu. Ayrıntıları görüntülemek için dokunun."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Bu podcaste henüz abone değilsiniz. Daha kolay erişmek ve oynatma geçmişini saklamak için ücretsiz abone olun."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Bölüm önizlemesi"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Gelen kutusunda"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Vidyo"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Favori olarak işaretlendi"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Kuyrukta"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Podcasti aç"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Öğe, bir medya dosyası içermiyor"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcast ayarları"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Birinciyi atla"
+    },
+    {
+      "name": "time_seconds",
+      "value": "saniye"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Sonuncuyu atla"
+    },
+    {
+      "name": "reset",
+      "value": "Sıfırla"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Onayla"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Abonelikler"
+    },
+    {
+      "name": "home_label",
+      "value": "Ana Sayfa"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "AntennaPod'a hoşgeldin!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Henüz hiçbir podcast'e abone olmadın. Menüyü aç ve bir podcast ekle."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Önerileri karıştır"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Yılı gözden geçirin"
+    },
+    {
+      "name": "close_label",
+      "value": "Kapat"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Geçen yıldan baş podcastleriniz ve istatistikleriniz. Yalnızca telefonunuzda."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Sonraki sayfayı yükle"
+    },
+    {
+      "name": "settings_label",
+      "value": "Ayarlar"
+    },
+    {
+      "name": "cancel_label",
+      "value": "İptal"
+    },
+    {
+      "name": "global_default",
+      "value": "Küresel varsayılan"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Sesteki boşlukları atla"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Hızı azalt"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Hızı artır"
+    },
+    {
+      "name": "no",
+      "value": "Hayır"
+    },
+    {
+      "name": "yes",
+      "value": "Evet"
+    },
+    {
+      "name": "queue_label",
+      "value": "Kuyruk"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod, gönüllüler tarafından boş zamanlarında geliştirilir. Güzel bir puan bırakarak çalışmalarına olan takdirinizi paylaşın."
+    },
+    {
+      "name": "rating_rate",
+      "value": "AntennaPod'u değerlendir"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Katılmak ister misiniz? İster çeviri, ister destek, ister tasarım veya kodlama yapmak isteyin, sizi aramızda görmekten mutluluk duyarız!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Katkıda bulunmanın yollarını keşfedin"
+    },
+    {
+      "name": "rating_later",
+      "value": "Sonra"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Sil / arşivle"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Silme işlemi tüm bölümleri, indirmeleri, oynatma geçmişini ve istatistikleri de içeren aboneliği kaldırır."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arşivleme işlemi, abonelik listesinden gizler ve güncelleme almamasını sağlar. İndirilenler, istatistikler ve oynatma durumu korunur."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Sil"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arşivle"
+    },
+    {
+      "name": "sort",
+      "value": "Sırala"
+    },
+    {
+      "name": "search_label",
+      "value": "Ara"
+    },
+    {
+      "name": "share_label",
+      "value": "Paylaş"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Sosyal medya mesajı"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Dinleme konumunu dahil et"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Medya adresi"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Medya dosyası"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Sıralamayı sabitle"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Kayıtlı Hızlar"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Kısayol ekle"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Bu ekran için kaydırma işlemlerini etkinleştirin"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Sıraya ekle"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Sola kaydır"
+    },
+    {
+      "name": "change_setting",
+      "value": "Değiştir"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Zamanlayıcıyı ayarla"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Zamanlayıcıyı devre dışı bırak"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Sıfırlamak için salla"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Bitmeden önce kısa süre titre"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Oynata basıldığında, uyku zamanlayıcısı otomatik olarak etkinleştirilsin"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Zaman aralığını değiştir"
+    },
+    {
+      "name": "transcript",
+      "value": "Transkript"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Sesi takip et"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Oynatılanı sil"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Yenile"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Geçmişi temizle"
+    },
+    {
+      "name": "delete_label",
+      "value": "Sil"
+    },
+    {
+      "name": "download_label",
+      "value": "İndir"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Oynatılmadı olarak işaretle"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Oynatıldı olarak işaretle"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Sıradan çıkar"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Gelen kutusundan sil"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Favorilere ekle"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Favorilerden kaldır"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Oynatma konumunu sıfırla"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "En üste taşı"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "En alta taşı"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Web sitemizi ziyaret edin"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Yerel klasöre tekrar bağlan"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "URL düzenle"
+    },
+    {
+      "name": "multi_select",
+      "value": "Çoklu seçim"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Tüm Podcastleri yenile"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Gelen kutusunu temizle"
+    },
+    {
+      "name": "configure_home",
+      "value": "Ana ekranı özelleştir"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Zamanlayıcı"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Ses kontrolleri"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Sadece Ses Moduna Dön"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Transkripti göster"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Yorumları göster"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Hepsini seç"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Üsttekilerin tümünü seç"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Alttakilerin tümünü seç"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Etiketleri düzenle"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Güncel tutun"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Bölüm bildirimleri"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Otomatik indirmelere dahil et"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Oynattıktan sonra sil"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Etiketleri yeniden adlandır"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Etiketi sil"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Tüm seçimleri geri al"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Sırayı kilitle"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Sırayı temizle"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Sayaç"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Sütunların sayısı"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Liste"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Başlıkları göster"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arşiv"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopyala"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Lägg till podcast"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Tillbaka"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Sök podcast…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Lägg till podcast med RSS-adress"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Lägg till i lokal katalog"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Sök i Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Sök i fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Sök i Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Importera podcastlista (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Pausa"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Backa"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Uppspelningshastighet"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Spola framåt"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Hoppa över avsnittet"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Visa inte igen"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "svep upp för att läsa avsnittsanteckningar"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Avsnittsanteckningar"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Föregående kapitel"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Kapitel"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Nästa kapitel"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Tryck för att visa detaljer."
+    },
+    {
+      "name": "feed",
+      "value": "Podcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Öppna"
+    },
+    {
+      "name": "episode",
+      "value": "Avsnitt"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Status"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Podcastens server kunde inte hitta filen. Den kan ha tagits bort."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Tekniska detaljer"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "Fil URL"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Nedladdningslogg"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Visa ovanför etiketter (endast i sidomeny)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Visar endast gemensamma etiketter bland valda prenumerationer. Andra etiketter påverkas inte."
+    },
+    {
+      "name": "add_tag",
+      "value": "Lägg till etikett"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Gå till inkorgen"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Filtrerad"
+    },
+    {
+      "name": "include_terms",
+      "value": "Inkludera endast avsnitt som innehåller någon av termerna nedan"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Exkludera avsnitt som innehåller någon av termerna nedan"
+    },
+    {
+      "name": "add_term",
+      "value": "Lägg till term"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Exkludera avsnitt kortare än"
+    },
+    {
+      "name": "time_minutes",
+      "value": "minuter"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistik"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Alla poddar »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Stöd"
+    },
+    {
+      "name": "description_label",
+      "value": "Beskrivning"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Prenumerera"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Återställ"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Visa information"
+    },
+    {
+      "name": "filter",
+      "value": "Filtrera"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Visa podcastinställningar"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Senaste uppdateringen misslyckades. Tryck för att visa detaljer."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Du prenumererar inte på denna podcast än. Prenumerera gratis för att lättare komma åt den och spåra uppspelningshistorik."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Avsnittsförhandsvisning"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "I inkorgen"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Markerad som favorit"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "I kön"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Öppna podcast"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Artikeln innehåller ingen mediafil"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Podcastinställningar"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Hoppa över början"
+    },
+    {
+      "name": "time_seconds",
+      "value": "sekunder"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Hoppa över slut"
+    },
+    {
+      "name": "reset",
+      "value": "Återställ"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Bekräfta"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Prenumerationer"
+    },
+    {
+      "name": "home_label",
+      "value": "Hem"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Välkommen till AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Du prenumererar inte på några poddar än. Öppna menyn för att lägga till en podcast."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Slumpa förslag"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Gå igenom året"
+    },
+    {
+      "name": "close_label",
+      "value": "Stäng"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Dina favoritpoddar och statistik från det senaste året. Endast i din telefon."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Ladda nästa sida"
+    },
+    {
+      "name": "settings_label",
+      "value": "Inställningar"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Avbryt"
+    },
+    {
+      "name": "global_default",
+      "value": "Global standardinställning"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Hoppa över tystnad i ljud"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Sänk hastigheten"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Öka hastigheten"
+    },
+    {
+      "name": "no",
+      "value": "Nej"
+    },
+    {
+      "name": "yes",
+      "value": "Ja"
+    },
+    {
+      "name": "queue_label",
+      "value": "Kö"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod utvecklas av frivilliga på deras fritid. Visa din uppskattning för deras arbete genom att lämna en positiv bedömning."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Betygsätt AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Vill du hjälpa till? Oavsett om du vill översätta, tillhanda hålla support, design eller kod är vi glada att ha dig med!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Upptäck sätt att bidra"
+    },
+    {
+      "name": "rating_later",
+      "value": "Senare"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Ta bort / arkivera"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Borttagning av prenumerationen raderar alla dess avsnitt, nedladdningar, uppspelningshistorik och statistik."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Arkivering döljer prenumerationen från prenumerationslistan och uppdatering av nya avsnitt upphör. Nedladdningar, statistik och uppspelningsposition behålls."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Ta bort"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arkivera"
+    },
+    {
+      "name": "sort",
+      "value": "Sortering"
+    },
+    {
+      "name": "search_label",
+      "value": "Sök"
+    },
+    {
+      "name": "share_label",
+      "value": "Dela"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Socialt meddelande"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Inkludera uppspelningsposition"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Mediaadress"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Mediafil"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Behåll sorterad"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Förhandsinställningar"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Lägg till genväg"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Aktivera svepåtgärder för denna skärm"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Lägg till i kön"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Svep till vänster"
+    },
+    {
+      "name": "change_setting",
+      "value": "Ändra"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Kontinuerlig uppspelning är inaktiverad i inställningarna. Stoppar alltid på slutet av ett avsnitt."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Ställ in insomningstimer"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Stäng av insomningstimer"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Skaka för att återställa"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Vibrera kort innan slutet"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Aktivera insomningstimern automatiskt när du trycker på play"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Ändra tidsspann"
+    },
+    {
+      "name": "transcript",
+      "value": "Transkription"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Följ ljuduppspelning"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Ta bort spelade"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Uppdatera"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Rensa historiken"
+    },
+    {
+      "name": "delete_label",
+      "value": "Ta bort"
+    },
+    {
+      "name": "download_label",
+      "value": "Ladda ned"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Markera som ospelad"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Markera som spelad"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Ta bort från kön"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Ta bort från inkorg"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Lägg till i favoriter"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Ta bort från favoriter"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Nollställ uppspelningspositionen"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Flytta överst"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Flytta sist"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Besök webbsidan"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Återanslut lokal katalog"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Redigera flödes-URL"
+    },
+    {
+      "name": "multi_select",
+      "value": "Välj flera"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Uppdatera hela podcasten"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Töm allt i inkorg"
+    },
+    {
+      "name": "configure_home",
+      "value": "Konfigurera hemskärm"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Insomningstimer"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Ljudkontroller"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Växla till endast ljud"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Visa transkription"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Visa kommentarer"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Välj alla"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Välj alla ovanför"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Välj alla nedanför"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Redigera etiketter"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Håll uppdaterad"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Avsnittsaviseringar"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Inkludera i automatiska nedladdningar"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Radera efter uppspelning"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Byt namn på etikett"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Ta bort etikett"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Avmarkera alla"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Lås kö"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Rensa kön"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Räknare"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Antal kolumner"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Lista"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Visa titlar"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arkiv"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Kopiera till urklipp"
+    }
+  ]
+}

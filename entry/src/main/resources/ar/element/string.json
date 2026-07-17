@@ -1,0 +1,600 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "إضافة مسموعية"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "الرجوع"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "ابحث عن مسموعيَّة…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "أضف مسموعيَّة برابط RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "أضف مجلد محلي"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "ابحث Apple Podcasts"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "ابحث fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "ابحث Podcast Index"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "استورد قائمة المسموعيَّات (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "ايقاف مؤقت"
+    },
+    {
+      "name": "rewind_label",
+      "value": "العودة للخلف"
+    },
+    {
+      "name": "playback_speed",
+      "value": "سرعة التشغيل"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "التقدم السريع"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "تخطي الحلقة"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "لا تظهرها مرة ثانية"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "اسحب لأعلى لقراءة ملاحظات الحلقة"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "ملاحظات الحلقة"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "الفصل السابق"
+    },
+    {
+      "name": "chapters_label",
+      "value": "فصول"
+    },
+    {
+      "name": "next_chapter",
+      "value": "الفصل التالي"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "اضغط لرؤية التفاصيل."
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "تعذر خادم المسموعيَّة من العثور على الملف. من الأرجح أن الملف محذوف."
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "سجل التنزيلات"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "اعرض هذه المسموعيَّة في القائمة الرئيسية"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "ستعرض العلامات المشتركة بين الاشتراكات المختارة فقط. لن تعدل العلامات الأخرى."
+    },
+    {
+      "name": "add_tag",
+      "value": "أضف علامة"
+    },
+    {
+      "name": "filtered_label",
+      "value": "مصفى"
+    },
+    {
+      "name": "include_terms",
+      "value": "اشمل الحلقات التي تحتوي على أي من المصطلحات أدناه"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "استبعد الحلقات التي تحتوي على أي من المصطلحات أدناه"
+    },
+    {
+      "name": "add_term",
+      "value": "إضافة مصطلح"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "استبعد الحلقات الاقصر من"
+    },
+    {
+      "name": "time_minutes",
+      "value": "دقائق"
+    },
+    {
+      "name": "statistics_label",
+      "value": "الإحصائيات"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "جميع المسموعيَّات »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "ادعم"
+    },
+    {
+      "name": "description_label",
+      "value": "الوصف"
+    },
+    {
+      "name": "url_label",
+      "value": "عنوان الموقع"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "اشترك"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "استعِد"
+    },
+    {
+      "name": "show_info_label",
+      "value": "اظهر معلومات"
+    },
+    {
+      "name": "filter",
+      "value": "المصفاة"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "أظهِر إعدادات المسموعيَّة"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "فشلت آخر عملية تحديث. اضغط لرؤية التفاصيل."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "لم تشترك بهذه المسموعيَّة. اشترك مجانًا لتصل إلى محتواها بسهولة ولتبقي سجل تشغيلها."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "معاينة الحلقات"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "في صندوق الوارد"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "فيديو"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "علمت كمفضلة"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "في الطابور"
+    },
+    {
+      "name": "open_podcast",
+      "value": "افتح المسموعيَّة"
+    },
+    {
+      "name": "no_media_label",
+      "value": "لا يوجد ملف وسائط بالعنصر"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "إعدادات المسموعيَّة"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "تخطى الأول"
+    },
+    {
+      "name": "time_seconds",
+      "value": "ثواني"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "تخطى الآخر"
+    },
+    {
+      "name": "reset",
+      "value": "إعادة التعيين"
+    },
+    {
+      "name": "confirm_label",
+      "value": "تأكيد"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "الاشتراكات"
+    },
+    {
+      "name": "home_label",
+      "value": "الصفحة الرئيسية"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "مرحبًا بك في أنتنابد!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "لم تشترك بأي مسموعيَّة بعد. افتح القائمة لإضافة مسموعيَّات."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "اخلط الإقتراحات"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "راجع العام"
+    },
+    {
+      "name": "close_label",
+      "value": "اغلاق"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "أعلى المسموعيَّات والإحصائيات الخاصة بك من العام الماضي. حصريًا على جوالك."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "تحميل الصفحة التالية"
+    },
+    {
+      "name": "settings_label",
+      "value": "الإعدادات"
+    },
+    {
+      "name": "cancel_label",
+      "value": "الغاء"
+    },
+    {
+      "name": "global_default",
+      "value": "الاعدادات الافتراضية"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "تخطي الصمت في الصوت"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "قلل السرعة"
+    },
+    {
+      "name": "increase_speed",
+      "value": "زد السرعة"
+    },
+    {
+      "name": "no",
+      "value": "لا"
+    },
+    {
+      "name": "yes",
+      "value": "نعم"
+    },
+    {
+      "name": "queue_label",
+      "value": "الطابور"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "يطوَّر أنتنابد على يد متطوعين في وقت فراغهم. اظهر تقديرك لعملهم بوضع تقييم جيد."
+    },
+    {
+      "name": "rating_rate",
+      "value": "تقييم أنتنابد"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "هل تود الأنضمام؟ سواء كنت تود الترجمة أو الدعم أو التصميم أو التطوير، سنكون سعداء بك!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "اكتشف طرق للمساهمة"
+    },
+    {
+      "name": "rating_later",
+      "value": "لاحقاً"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "احذف / أرشِف"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "يؤدي الحذف إلى إزالة الاشتراك وجميع حلقاته، وتنزيلاته، وسجل تشغيله، وإحصائياته."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "تؤدي الأرشفة إلى إخفاء الاشتراك من القائمة وتجنب تحديثه. ستبقى التنزيلات، والإحصائيات، وسجل التشغيل."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "احذِف"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "أرشِف"
+    },
+    {
+      "name": "sort",
+      "value": "رتب"
+    },
+    {
+      "name": "search_label",
+      "value": "البحث"
+    },
+    {
+      "name": "share_label",
+      "value": "مشاركة"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "رسالة اجتماعية"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "اشمل موضع التشغيل"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "عنوان الوسائط"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "ملف الوسائط"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "أبقها مرتبة"
+    },
+    {
+      "name": "speed_presets",
+      "value": "إعدادات أولية"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "أضف اختصارا"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "تفعيل السحب في هذه الواجهة"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "أضف للطابور"
+    },
+    {
+      "name": "swipe_left",
+      "value": "سحب إلى اليسار"
+    },
+    {
+      "name": "change_setting",
+      "value": "تغيير"
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "ضبط مؤقت النوم"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "إلغاء مؤقت النوم"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "هز الجهاز لإعادة الضبط"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "اهتزاز وقت قصير قبل النهاية"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "فعّل مؤقت النوم آليا عند تشغيل الحلقة"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "غير النطاق الزمني"
+    },
+    {
+      "name": "transcript",
+      "value": "نسخة نصية"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "احذف المشغَّل"
+    },
+    {
+      "name": "refresh_label",
+      "value": "تحديث"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "امح السجل"
+    },
+    {
+      "name": "delete_label",
+      "value": "احذف"
+    },
+    {
+      "name": "download_label",
+      "value": "نزّل"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "علِّم كمشغل"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "أزل من الطابور"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "أزل من صندوق الوارد"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "اضافة للمفضلات"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "أزل من المفضلات"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "ارفعه للأعلى"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "أنزله للأدنى"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "زيارة الموقع"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "إعادة توصيل المجلد المحلي"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "عدل على الرابط"
+    },
+    {
+      "name": "multi_select",
+      "value": "اختيار متعدد"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "حدِّث كامل المسموعيَّة"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "أزل الكل من صندوق الوارد"
+    },
+    {
+      "name": "configure_home",
+      "value": "اضبط الصفحة الرئيسية"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "مؤقت النوم"
+    },
+    {
+      "name": "audio_controls",
+      "value": "ضوابط الصوت"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "بدل إلى الصوت فقط"
+    },
+    {
+      "name": "show_transcript",
+      "value": "اظهر النسخة النصية"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "أظهر التعليقات"
+    },
+    {
+      "name": "select_all_label",
+      "value": "اختر الكل"
+    },
+    {
+      "name": "select_all_above",
+      "value": "حدد الكل أعلاه"
+    },
+    {
+      "name": "select_all_below",
+      "value": "حدد الكل أدناه"
+    },
+    {
+      "name": "edit_tags",
+      "value": "تعديل العلامات"
+    },
+    {
+      "name": "keep_updated",
+      "value": "أبقه محدثا"
+    },
+    {
+      "name": "episode_notification",
+      "value": "تنبيه بالحلقات الجديدة"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "تضمين في التنزيل التلقائي"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "احذف بعد إنتهاء التشغيل"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "إعادة تسمية العلامات"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "احذف العلامة"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "ألغ اختيار الكل"
+    },
+    {
+      "name": "lock_queue",
+      "value": "اقفل الطابور"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "امح الطابور"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "حدد عداد الاشتراكات"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "عدد الأعمدة"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "قائمة"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "اظهر العناوين"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "الأرشيف"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "انسخ للحافظة"
+    }
+  ]
+}

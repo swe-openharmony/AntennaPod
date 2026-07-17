@@ -1,0 +1,644 @@
+{
+  "string": [
+    {
+      "name": "add_feed_label",
+      "value": "Tambahkan siniar"
+    },
+    {
+      "name": "toolbar_back_button_content_description",
+      "value": "Kembali"
+    },
+    {
+      "name": "search_podcast_hint",
+      "value": "Cari siniar…"
+    },
+    {
+      "name": "add_podcast_by_url",
+      "value": "Cari siniar berdasarkan alamat RSS"
+    },
+    {
+      "name": "add_local_folder",
+      "value": "Tambahkan folder lokal"
+    },
+    {
+      "name": "search_itunes_label",
+      "value": "Cari Siniar Apple"
+    },
+    {
+      "name": "search_fyyd_label",
+      "value": "Cari fyyd"
+    },
+    {
+      "name": "search_podcastindex_label",
+      "value": "Cari Indeks Siniar"
+    },
+    {
+      "name": "opml_add_podcast_label",
+      "value": "Impor daftar podcast (OPML)"
+    },
+    {
+      "name": "pause_label",
+      "value": "Jeda"
+    },
+    {
+      "name": "rewind_label",
+      "value": "Putar ulang"
+    },
+    {
+      "name": "playback_speed",
+      "value": "Kecepatan pemutaran"
+    },
+    {
+      "name": "fast_forward_label",
+      "value": "Maju-lekaskan"
+    },
+    {
+      "name": "skip_episode_label",
+      "value": "Lewati episode"
+    },
+    {
+      "name": "checkbox_do_not_show_again",
+      "value": "Jangan tampilkan lagi"
+    },
+    {
+      "name": "shownotes_contentdescription",
+      "value": "Gesek ke atas untuk membaca catatan acara"
+    },
+    {
+      "name": "shownotes_label",
+      "value": "Catatan acara"
+    },
+    {
+      "name": "prev_chapter",
+      "value": "Bab sebelumnya"
+    },
+    {
+      "name": "chapters_label",
+      "value": "Bab"
+    },
+    {
+      "name": "next_chapter",
+      "value": "Bab selanjutnya"
+    },
+    {
+      "name": "download_error_tap_for_details",
+      "value": "Ketuk untuk melihat perincian."
+    },
+    {
+      "name": "feed",
+      "value": "Podcast"
+    },
+    {
+      "name": "download_log_open_feed",
+      "value": "Buka"
+    },
+    {
+      "name": "episode",
+      "value": "Episode"
+    },
+    {
+      "name": "download_log_details_human_readable_reason_title",
+      "value": "Status"
+    },
+    {
+      "name": "download_error_not_found",
+      "value": "Peladen hos siniar yang bersangkutan tidak menemukan berkas yang diminta; berkas kemungkinan telah dihapus."
+    },
+    {
+      "name": "download_log_details_technical_reason_title",
+      "value": "Detail teknis"
+    },
+    {
+      "name": "download_log_details_file_url_title",
+      "value": "URL file"
+    },
+    {
+      "name": "downloads_log_label",
+      "value": "Catatan pengunduhan"
+    },
+    {
+      "name": "feed_folders_include_root",
+      "value": "Tampilkan tag di atas (hanya navigasi samping)"
+    },
+    {
+      "name": "multi_feed_common_tags_info",
+      "value": "Hanya penanda umum dari langganan terpilih yang ditampilkan. Penanda lainnya tidak terpengaruhi."
+    },
+    {
+      "name": "add_tag",
+      "value": "Tambah label"
+    },
+    {
+      "name": "no_queue_items_inbox_has_items_button_label",
+      "value": "Pergi ke kotak masuk"
+    },
+    {
+      "name": "filtered_label",
+      "value": "Disaring"
+    },
+    {
+      "name": "include_terms",
+      "value": "Masukkan hanya jika episode berisikan istilah yang ditentukan di bawah"
+    },
+    {
+      "name": "exclude_terms",
+      "value": "Kecualikan episode yang berisikan istilah yang ditentukan di bawah"
+    },
+    {
+      "name": "add_term",
+      "value": "Tambahkan ketentuan"
+    },
+    {
+      "name": "exclude_episodes_shorter_than",
+      "value": "Kecualikan episode yang lebih pendek dari"
+    },
+    {
+      "name": "time_minutes",
+      "value": "menit"
+    },
+    {
+      "name": "statistics_label",
+      "value": "Statistik"
+    },
+    {
+      "name": "statistics_view_all",
+      "value": "Semua siniar »"
+    },
+    {
+      "name": "support_funding_label",
+      "value": "Ayo Dukung Kami"
+    },
+    {
+      "name": "description_label",
+      "value": "Deskripsi"
+    },
+    {
+      "name": "url_label",
+      "value": "URL"
+    },
+    {
+      "name": "subscribe_label",
+      "value": "Langganan"
+    },
+    {
+      "name": "restore_archive_label",
+      "value": "Pulihkan"
+    },
+    {
+      "name": "show_info_label",
+      "value": "Tampilkan informasi"
+    },
+    {
+      "name": "filter",
+      "value": "Penapis"
+    },
+    {
+      "name": "show_feed_settings_label",
+      "value": "Tampilkan pengaturan siniar"
+    },
+    {
+      "name": "refresh_failed_msg",
+      "value": "Penyegaran terakhir gagal. Ketuk untuk melihat detail."
+    },
+    {
+      "name": "state_deleted_not_subscribed",
+      "value": "Anda belum melanggani siniar ini. Langgani demi mendapatkan akses gratis dengan lebih mudah dan simpan riwayat pemutarannya."
+    },
+    {
+      "name": "preview_episodes",
+      "value": "Pratayangan episode"
+    },
+    {
+      "name": "is_inbox_label",
+      "value": "Di dalam kotak masuk"
+    },
+    {
+      "name": "media_type_video_label",
+      "value": "Video"
+    },
+    {
+      "name": "is_favorite_label",
+      "value": "Ditandai sebagai favorit"
+    },
+    {
+      "name": "in_queue_label",
+      "value": "Di dalam antrean putar"
+    },
+    {
+      "name": "open_podcast",
+      "value": "Buka siniar"
+    },
+    {
+      "name": "no_media_label",
+      "value": "Item yang dipilih tidak berisi berkas media"
+    },
+    {
+      "name": "feed_settings_label",
+      "value": "Pengaturan siniar"
+    },
+    {
+      "name": "pref_feed_skip_intro",
+      "value": "Lewati bagian awal"
+    },
+    {
+      "name": "time_seconds",
+      "value": "detik"
+    },
+    {
+      "name": "pref_feed_skip_ending",
+      "value": "Lewati bagian akhir"
+    },
+    {
+      "name": "reset",
+      "value": "Atur ulang"
+    },
+    {
+      "name": "confirm_label",
+      "value": "Konfirmasikan"
+    },
+    {
+      "name": "subscriptions_label",
+      "value": "Langganan"
+    },
+    {
+      "name": "home_label",
+      "value": "Beranda"
+    },
+    {
+      "name": "home_welcome_title",
+      "value": "Selamat datang di AntennaPod!"
+    },
+    {
+      "name": "home_welcome_text",
+      "value": "Anda belum melanggani siniar apa pun. Buka menu di samping untuk menambahkan siniar."
+    },
+    {
+      "name": "shuffle_suggestions",
+      "value": "Saran acak"
+    },
+    {
+      "name": "echo_home_header",
+      "value": "Ulasan Tahun Ini"
+    },
+    {
+      "name": "close_label",
+      "value": "Tutup"
+    },
+    {
+      "name": "echo_home_subtitle",
+      "value": "Siniar teratas dan statistik siniar Anda sedari tahun lalu. Eksklusif hanya pada perangkat Anda."
+    },
+    {
+      "name": "load_next_page_label",
+      "value": "Muat laman berikutnya"
+    },
+    {
+      "name": "settings_label",
+      "value": "Pengaturan"
+    },
+    {
+      "name": "cancel_label",
+      "value": "Batalkan"
+    },
+    {
+      "name": "global_default",
+      "value": "Default global"
+    },
+    {
+      "name": "pref_skip_silence_title",
+      "value": "Lewati keheningan audio"
+    },
+    {
+      "name": "decrease_speed",
+      "value": "Kurangi kecepatan"
+    },
+    {
+      "name": "increase_speed",
+      "value": "Tingkatkan kecepatan"
+    },
+    {
+      "name": "no",
+      "value": "Tidak"
+    },
+    {
+      "name": "yes",
+      "value": "Ya"
+    },
+    {
+      "name": "queue_label",
+      "value": "Antrean"
+    },
+    {
+      "name": "rating_volunteers_label",
+      "value": "AntennaPod dikembangkan oleh para sukarelawan. Berikan penghargaan kepada mereka dengan memberikan ulasan dan penilaian yang bersifat membangun dan menghargai."
+    },
+    {
+      "name": "rating_rate",
+      "value": "Nilai AntennaPod"
+    },
+    {
+      "name": "rating_contribute_label",
+      "value": "Ingin berkontribusi? Kami sangat terbuka dengan bantuan penerjemahan, pemberian dukungan, desain, kode, atau bantuan dalam bentuk apa pun!"
+    },
+    {
+      "name": "rating_contribute_button",
+      "value": "Telusuri cara agar dapat berkontribusi"
+    },
+    {
+      "name": "rating_later",
+      "value": "Nanti saja"
+    },
+    {
+      "name": "remove_archive_feed_label",
+      "value": "Hapus / arsipkan"
+    },
+    {
+      "name": "feed_delete_explanation_delete",
+      "value": "Menghapus akan menghapus langganan termasuk semua episodenya, unduhan, riwayat pemutaran, dan statistik."
+    },
+    {
+      "name": "feed_delete_explanation_archive",
+      "value": "Pengarsipan menyembunyikan langganan dari daftar dan berhenti mencari episode baru. Unduhan, statistik, dan status pemutaran tetap disimpan."
+    },
+    {
+      "name": "remove_feed_label",
+      "value": "Hapus"
+    },
+    {
+      "name": "archive_feed_label_verb",
+      "value": "Arsip"
+    },
+    {
+      "name": "sort",
+      "value": "Urutkan"
+    },
+    {
+      "name": "search_label",
+      "value": "Telusuri"
+    },
+    {
+      "name": "share_label",
+      "value": "Bagikan"
+    },
+    {
+      "name": "share_dialog_for_social",
+      "value": "Pesan sosial"
+    },
+    {
+      "name": "share_playback_position_dialog_label",
+      "value": "Masukkan posisi pemutaran"
+    },
+    {
+      "name": "share_dialog_media_address",
+      "value": "Alamat media"
+    },
+    {
+      "name": "share_dialog_media_file_label",
+      "value": "Berkas media"
+    },
+    {
+      "name": "keep_sorted",
+      "value": "Tetap terurut"
+    },
+    {
+      "name": "speed_presets",
+      "value": "Praatur"
+    },
+    {
+      "name": "add_shortcut",
+      "value": "Tambahkan pintasan"
+    },
+    {
+      "name": "enable_swipeactions",
+      "value": "Aktifkan aksi gesek pada laman ini"
+    },
+    {
+      "name": "add_to_queue_label",
+      "value": "Tambahkan ke antrean putar"
+    },
+    {
+      "name": "swipe_left",
+      "value": "Gesek ke kiri"
+    },
+    {
+      "name": "change_setting",
+      "value": "Ganti"
+    },
+    {
+      "name": "multiple_sleep_episodes_while_continuous_playback_disabled",
+      "value": "Pemutaran berkelanjutan dinonaktifkan di pengaturan. Selalu berhenti di akhir episode."
+    },
+    {
+      "name": "set_sleeptimer_label",
+      "value": "Atur pewaktu tidur"
+    },
+    {
+      "name": "disable_sleeptimer_label",
+      "value": "Nonaktifkan pewaktu tidur"
+    },
+    {
+      "name": "shake_to_reset_label",
+      "value": "Goyangkan untuk mengatur ulang"
+    },
+    {
+      "name": "timer_vibration_label",
+      "value": "Getar sesaat sebelum berakhir"
+    },
+    {
+      "name": "auto_enable_label",
+      "value": "Aktifkan pewaktu tidur secara otomatis saat menekan tombol 'putar'"
+    },
+    {
+      "name": "auto_enable_change_times",
+      "value": "Ubah jangka waktu"
+    },
+    {
+      "name": "transcript",
+      "value": "Salinan"
+    },
+    {
+      "name": "transcript_follow_audio_label",
+      "value": "Ikuti audio"
+    },
+    {
+      "name": "delete_downloads_played",
+      "value": "Hapus unduhan terputar"
+    },
+    {
+      "name": "refresh_label",
+      "value": "Segarkan"
+    },
+    {
+      "name": "clear_history_label",
+      "value": "Hapus riwayat"
+    },
+    {
+      "name": "delete_label",
+      "value": "Hapus"
+    },
+    {
+      "name": "download_label",
+      "value": "Unduh"
+    },
+    {
+      "name": "mark_as_unplayed_label",
+      "value": "Tandai sebagai belum dimainkan"
+    },
+    {
+      "name": "mark_as_played_label",
+      "value": "Tandai sebagai sudah dimainkan"
+    },
+    {
+      "name": "remove_from_queue_label",
+      "value": "Hapus dari antrean putar"
+    },
+    {
+      "name": "remove_inbox_label",
+      "value": "Hapus dari kotak masuk"
+    },
+    {
+      "name": "add_to_favorite_label",
+      "value": "Tambahkan ke daftar favorit"
+    },
+    {
+      "name": "remove_from_favorite_label",
+      "value": "Hapus dari daftar favorit"
+    },
+    {
+      "name": "reset_playback_position_label",
+      "value": "Atur ulang posisi pemutaran"
+    },
+    {
+      "name": "move_to_top_label",
+      "value": "Pindahkan ke atas daftar"
+    },
+    {
+      "name": "move_to_bottom_label",
+      "value": "Pindahkan ke bawah daftar"
+    },
+    {
+      "name": "visit_website_label",
+      "value": "Lihat situs"
+    },
+    {
+      "name": "reconnect_local_folder",
+      "value": "Hubungkan kembali folder lokal"
+    },
+    {
+      "name": "edit_url_menu",
+      "value": "Sunting URL umpan"
+    },
+    {
+      "name": "multi_select",
+      "value": "Pilih banyak"
+    },
+    {
+      "name": "load_complete_feed",
+      "value": "Pembaruan podcast selesai"
+    },
+    {
+      "name": "remove_all_inbox_label",
+      "value": "Hapus semua episode dari kotak masuk"
+    },
+    {
+      "name": "configure_home",
+      "value": "Konfigurasi layar utama"
+    },
+    {
+      "name": "sleep_timer_label",
+      "value": "Pewaktu tidur"
+    },
+    {
+      "name": "audio_controls",
+      "value": "Kontrol audio"
+    },
+    {
+      "name": "player_switch_to_audio_only",
+      "value": "Ganti ke audio saja"
+    },
+    {
+      "name": "show_transcript",
+      "value": "Tampilkan salinan"
+    },
+    {
+      "name": "visit_social_interact_label",
+      "value": "Tampilkan komentar"
+    },
+    {
+      "name": "select_all_label",
+      "value": "Pilih semua"
+    },
+    {
+      "name": "select_all_above",
+      "value": "Pilih semua di atas"
+    },
+    {
+      "name": "select_all_below",
+      "value": "Pilih semua di bawah"
+    },
+    {
+      "name": "edit_tags",
+      "value": "Sunting label"
+    },
+    {
+      "name": "keep_updated",
+      "value": "Tetap mutakhirkan"
+    },
+    {
+      "name": "episode_notification",
+      "value": "Notifikasi episode"
+    },
+    {
+      "name": "auto_download_label",
+      "value": "Sertakan pada pengunduhan otomatis"
+    },
+    {
+      "name": "pref_auto_delete_playback_title",
+      "value": "Hapus setelah putar"
+    },
+    {
+      "name": "rename_tag_label",
+      "value": "Ubah nama label"
+    },
+    {
+      "name": "delete_tag_label",
+      "value": "Hapus penanda"
+    },
+    {
+      "name": "deselect_all_label",
+      "value": "Batal pilih semua"
+    },
+    {
+      "name": "lock_queue",
+      "value": "Kunci antrean putar"
+    },
+    {
+      "name": "clear_queue_label",
+      "value": "Bersihkan antrean"
+    },
+    {
+      "name": "pref_nav_drawer_feed_counter_title",
+      "value": "Penghitung"
+    },
+    {
+      "name": "subscription_num_columns",
+      "value": "Jumlah kolom"
+    },
+    {
+      "name": "subscription_display_list",
+      "value": "Daftar"
+    },
+    {
+      "name": "pref_show_subscription_title",
+      "value": "Tampilkan judul"
+    },
+    {
+      "name": "archive_feed_label_noun",
+      "value": "Arsip"
+    },
+    {
+      "name": "copy_to_clipboard",
+      "value": "Salin ke papan klip"
+    }
+  ]
+}
