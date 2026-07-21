@@ -1,307 +1,316 @@
 import { router } from '@kit.ArkUI';
-import { promptAction } from '@kit.ArkUI';
+import { preferences } from '@kit.ArkData';
+import { common } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+const TAG = 'EpisodeLifecycle';
+const STORE = 'antpod_episode_lifecycle';
 
-const TAG = 'OnlineFeedViewPage';
-
-interface EpisodePreview {
+interface EpisodeItem {
   title: string;
-  dateShort: string;
-  dateLong: string;
-  size: string;
-  duration: string;
-  durationDesc: string;
+  date: string;
+  declaredDuration: string;
+  description: string;
 }
 
 @Entry
 @Component
 struct OnlineFeedViewPage {
+  @State private feedUrl: string = '';
+  @State private loaded: boolean = false;
   @State private subscribed: boolean = false;
-  @State private feedTitle: string = 'The Daily';
-  @State private feedAuthor: string = 'The New York Times';
-  @State private feedDescription: string =
-    'This is what the news should sound like. The biggest stories of our time, told by the best journalists in the world. Hosted by Michael Barbaro, Rachel Abrams and Natalie Kitroeff. Twenty minutes a day, six days a week, ready by 6 a.m. \n\nSubscribe today at nytimes.com/podcasts or on Apple Podcasts and Spotify. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcatcher.';
+  @State private selectedTitle: string = '';
+  @State private downloaded: boolean = false;
+  @State private played: boolean = false;
+  @State private playedOnly: boolean = false;
+  @State private filterOpen: boolean = false;
+  @State private deleteOpen: boolean = false;
+  @State private confirmDelete: boolean = false;
+  @State private status: string = '';
 
-  @State private episodes: EpisodePreview[] = [
-    {
-      title: 'Is China Winning the A.I. Race?',
-      dateShort: 'May 11',
-      dateLong: 'May 11, 2026',
-      size: '29 MB',
-      duration: '00:29:41',
-      durationDesc: 'Duration: 29 minutes'
-    },
-    {
-      title: 'For Mother’s Day, Classic Mom-isms',
-      dateShort: 'May 10',
-      dateLong: 'May 10, 2026',
-      size: '',
-      duration: '00:29:59',
-      durationDesc: ''
-    },
-    {
-      title: 'A Personal Finance Star on What Millennials Need From Their Boomer Parents',
-      dateShort: 'May 9',
-      dateLong: 'May 9, 2026',
-      size: '32 MB',
-      duration: '00:33:10',
-      durationDesc: 'Duration: 33 minutes'
-    },
-    {
-      title: 'The Resurrection of Michael Jackson',
-      dateShort: 'May 8',
-      dateLong: 'May 8, 2026',
-      size: '31 MB',
-      duration: '00:32:42',
-      durationDesc: 'Duration: 32 minutes'
-    },
-    {
-      title: 'What the End of Spirit Airlines Means for the Future of Flying',
-      dateShort: 'May 7',
-      dateLong: 'May 7, 2026',
-      size: '',
-      duration: '',
-      durationDesc: ''
-    }
+  private episodes: EpisodeItem[] = [
+    { title: 'Lifecycle Delta', date: 'Date unavailable', declaredDuration: '--:--', description: 'Delta lifecycle authority description.' },
+    { title: 'Lifecycle Charlie', date: 'Date unavailable', declaredDuration: '--:--', description: 'Charlie lifecycle authority description.' },
+    { title: 'Lifecycle Bravo', date: 'Date unavailable', declaredDuration: '--:--', description: 'Bravo lifecycle authority description.' },
+    { title: 'Lifecycle Alpha', date: 'Date unavailable', declaredDuration: '--:--', description: 'Alpha lifecycle authority description.' }
   ];
 
-  private onSubscribe(): void {
-    this.subscribed = !this.subscribed;
-    hilog.info(0x0000, TAG, 'subscribe toggled: %{public}s', `${this.subscribed}`);
-    promptAction.showToast({
-      message: this.subscribed ? 'Subscribed' : 'Unsubscribed',
-      duration: 1500
+  aboutToAppear(): void {
+    const params = router.getParams() as Record<string, Object>;
+    const routedUrl = params ? params['feedUrl'] : undefined;
+    if (typeof routedUrl === 'string') {
+      this.feedUrl = routedUrl;
+    }
+    this.restore().then(() => {
     });
   }
 
-  private onBack(): void {
-    router.back();
+  private async store(): Promise<preferences.Preferences> {
+    return await preferences.getPreferences(getContext(this) as common.UIAbilityContext, { name: STORE });
   }
 
-  private onMoreOptions(): void {
-    hilog.info(0x0000, TAG, 'more options tapped');
+  private async restore(): Promise<void> {
+    try {
+      const store = await this.store();
+      this.subscribed = await store.get('subscribed', false) as boolean;
+      this.downloaded = await store.get('downloaded', false) as boolean;
+      this.played = await store.get('played', false) as boolean;
+      this.playedOnly = await store.get('playedOnly', false) as boolean;
+      this.loaded = this.subscribed;
+    } catch (error) {
+      hilog.error(0x0000, TAG, 'restore failed: %{public}s', String(error));
+    }
+  }
+
+  private async persist(): Promise<void> {
+    const store = await this.store();
+    await store.put('subscribed', this.subscribed);
+    await store.put('downloaded', this.downloaded);
+    await store.put('played', this.played);
+    await store.put('playedOnly', this.playedOnly);
+    await store.flush();
+  }
+
+  private loadFixture(): void {
+    // Base shell deliberately preserves the route and stable controls while
+    // omitting feed retrieval and metadata binding.
+    this.loaded = true;
+    this.status = '';
+  }
+
+  private subscribe(): void {
+    // Preserve the in-process navigation shell, but intentionally omit persistence.
+    this.subscribed = true;
+  }
+
+  private downloadAlpha(): void {
+    // UI shell only: download and persistence intentionally excised.
+  }
+
+  private markPlayed(): void {
+    // UI shell only: played-state mutation intentionally excised.
+  }
+
+  private applyPlayedFilter(): void {
+    // Preserve navigation out of the dialog, but omit filtering and persistence.
+    this.filterOpen = false;
+  }
+
+  private deleteSubscription(): void {
+    // Preserve the destructive confirmation shell, but omit deletion/persistence.
+    this.confirmDelete = false;
+    this.deleteOpen = false;
   }
 
   @Builder
-  private buildEpisodeRow(ep: EpisodePreview) {
-    Column() {
-      Text(ep.title)
-        .fontSize(15)
-        .fontWeight(FontWeight.Medium)
+  private Toolbar() {
+    Row() {
+      Button('Back')
+        .id('toolbar_back')
+        .backgroundColor(Color.Transparent)
         .fontColor($r('app.color.on_surface'))
-        .maxLines(2)
-        .textOverflow({ overflow: TextOverflow.Ellipsis })
-        .width('100%');
-
-      Row({ space: 12 }) {
-        Text(ep.dateShort)
-          .fontSize(12)
-          .fontColor($r('app.color.on_surface'))
-          .opacity(0.7);
-
-        if (ep.dateLong.length > 0) {
-          Text(ep.dateLong)
-            .fontSize(12)
-            .fontColor($r('app.color.on_surface'))
-            .opacity(0.0)
-            .visibility(Visibility.None);
-        }
-
-        if (ep.size.length > 0) {
-          Text(ep.size)
-            .fontSize(12)
-            .fontColor($r('app.color.on_surface'))
-            .opacity(0.7);
-        }
-
-        if (ep.duration.length > 0) {
-          Text(ep.duration)
-            .fontSize(12)
-            .fontColor($r('app.color.on_surface'))
-            .opacity(0.7);
-        }
-      }
-      .width('100%')
-      .margin({ top: 4 });
-
-      if (ep.durationDesc.length > 0) {
-        Text(ep.durationDesc)
-          .fontSize(0)
-          .height(0)
-          .accessibilityText(ep.durationDesc);
+        .onClick(() => router.back());
+      Text(this.selectedTitle.length > 0 ? this.selectedTitle : 'Add podcast by RSS address')
+        .fontSize(19)
+        .fontWeight(FontWeight.Medium)
+        .layoutWeight(1)
+        .maxLines(1);
+      if (this.subscribed && this.selectedTitle.length === 0) {
+        Button('Filter')
+          .id('feed_filter')
+          .backgroundColor(Color.Transparent)
+          .fontColor($r('app.color.primary'))
+          .onClick(() => { this.filterOpen = true; });
+        Button('More options')
+          .id('feed_more')
+          .backgroundColor(Color.Transparent)
+          .fontColor($r('app.color.primary'))
+          .onClick(() => { this.deleteOpen = true; });
       }
     }
+    .width('100%')
+    .height(58)
+    .padding({ left: 4, right: 4 })
+    .alignItems(VerticalAlign.Center)
+    .backgroundColor($r('app.color.surface'));
+  }
+
+  @Builder
+  private FixtureEntry() {
+    Column({ space: 12 }) {
+      Text('RSS address').fontSize(16).fontWeight(FontWeight.Medium).width('100%');
+      TextInput({ placeholder: 'https://example.org/feed.xml', text: this.feedUrl })
+        .id('rss_address')
+        .accessibilityText('RSS address')
+        .onChange((value: string) => { this.feedUrl = value; });
+      Button('Open feed')
+        .id('open_feed')
+        .width('100%')
+        .onClick(() => this.loadFixture());
+      if (this.status.length > 0) {
+        Text(this.status).id('fixture_status').fontColor('#B3261E').width('100%');
+      }
+    }
+    .padding(20)
+    .width('100%')
+    .alignItems(HorizontalAlign.Start);
+  }
+
+  @Builder
+  private EpisodeRow(episode: EpisodeItem) {
+    Column({ space: 4 }) {
+      Text(episode.title).fontSize(16).fontWeight(FontWeight.Medium).width('100%');
+      Text(episode.date).fontSize(13).fontColor('#666666').width('100%');
+      Text(episode.declaredDuration).fontSize(13).fontColor('#666666').width('100%');
+      if (episode.title === 'Lifecycle Alpha' && this.played) {
+        Text('Played').fontSize(13).fontColor($r('app.color.primary')).width('100%');
+      }
+    }
+    .id(`episode_${episode.title}`)
+    .accessibilityText(`${episode.title}${episode.title === 'Lifecycle Alpha' && this.played ? '. Played' : ''}`)
     .padding({ left: 16, right: 16, top: 12, bottom: 12 })
     .width('100%')
     .alignItems(HorizontalAlign.Start)
-    .accessibilityText(ep.title);
+    .onClick(() => { this.selectedTitle = episode.title; });
+  }
+
+  @Builder
+  private Feed() {
+    Column() {
+      Scroll() {
+        Column({ space: 8 }) {
+          Text('Lifecycle Authority Podcast').id('txtvTitle').fontSize(24).fontWeight(FontWeight.Bold).width('100%');
+          Text('Authority Fixture Author').id('txtvAuthor').fontSize(15).fontColor('#666666').width('100%');
+          Text('A deterministic local-feed authority fixture for episode lifecycle behavior.')
+            .id('headerDescriptionLabel').fontSize(14).width('100%');
+          if (!this.subscribed) {
+            Button('Subscribe').id('butSubscribe').width('100%').onClick(() => this.subscribe());
+          } else {
+            Text('Subscribed').id('subscription_state').fontColor($r('app.color.primary')).width('100%');
+          }
+          if (this.playedOnly) {
+            Text('Played filter').id('active_filter').fontWeight(FontWeight.Medium).width('100%');
+            if (this.played) {
+              this.EpisodeRow(this.episodes[3]);
+            } else {
+              Text('No episodes').width('100%');
+            }
+          } else {
+            ForEach(this.episodes, (episode: EpisodeItem) => {
+              this.EpisodeRow(episode);
+            }, (episode: EpisodeItem) => `${episode.title}|${this.played}`);
+          }
+        }
+        .padding(16)
+        .width('100%')
+        .alignItems(HorizontalAlign.Start);
+      }
+      .layoutWeight(1)
+      .width('100%');
+      if (this.status.length > 0) {
+        Text(this.status).id('lifecycle_status').fontSize(13).padding(8).width('100%').textAlign(TextAlign.Center);
+      }
+    }
+    .width('100%')
+    .layoutWeight(1);
+  }
+
+  @Builder
+  private EpisodeDetail() {
+    Scroll() {
+      Column({ space: 14 }) {
+        Text('Lifecycle Authority Podcast').fontSize(14).fontColor('#666666').width('100%');
+        Text('Lifecycle Alpha').fontSize(25).fontWeight(FontWeight.Bold).width('100%');
+        Text('Jan 1, 2024').width('100%');
+        Text(this.downloaded ? '00:00:30' : '00:01:00').id('episode_duration').width('100%');
+        Text('Alpha lifecycle authority description.').id('episode_description').fontSize(15).width('100%');
+        Row({ space: 12 }) {
+          Button(this.downloaded ? 'Play' : 'Stream').id('stream_play');
+          Button(this.downloaded ? 'Delete' : 'Download')
+            .id('download_delete')
+            .onClick(() => {
+              if (!this.downloaded) {
+                this.downloadAlpha();
+              }
+            });
+        }
+        .width('100%');
+        Button(this.played ? 'Mark as unplayed' : 'Mark as played')
+          .id('played_action')
+          .width('100%')
+          .onClick(() => this.markPlayed());
+        Button('Back to feed').id('detail_back').width('100%').onClick(() => { this.selectedTitle = ''; });
+      }
+      .padding(20)
+      .width('100%')
+      .alignItems(HorizontalAlign.Start);
+    }
+    .layoutWeight(1)
+    .width('100%');
+  }
+
+  @Builder
+  private FilterSheet() {
+    Column({ space: 12 }) {
+      Text('Filter episodes').fontSize(20).fontWeight(FontWeight.Bold).width('100%');
+      Text('Played').id('played_filter_choice').fontSize(17).padding(12).width('100%').onClick(() => this.applyPlayedFilter());
+      Button('Cancel').width('100%').onClick(() => { this.filterOpen = false; });
+    }
+    .padding(20)
+    .width('92%')
+    .backgroundColor(Color.White)
+    .borderRadius(16);
+  }
+
+  @Builder
+  private DeleteSheet() {
+    Column({ space: 10 }) {
+      Text('Lifecycle Authority Podcast').fontSize(20).fontWeight(FontWeight.Bold).width('100%');
+      Text('Delete / archive').fontSize(17).width('100%');
+      Text('Delete removes the subscription, episodes, downloads, and playback history.').fontSize(14).width('100%');
+      Text('Archive removes the subscription but keeps downloaded episodes.').fontSize(14).width('100%');
+      Button('Cancel').id('delete_cancel').width('100%').onClick(() => { this.deleteOpen = false; });
+      Button('Archive').id('archive_action').width('100%');
+      Button('Delete').id('delete_action').width('100%').onClick(() => { this.confirmDelete = true; });
+      if (this.confirmDelete) {
+        Text('Delete subscription?').fontSize(18).fontWeight(FontWeight.Bold).width('100%');
+        Text('This cannot be undone.').width('100%');
+        Button('Confirm Delete').id('confirm_delete').width('100%').onClick(() => this.deleteSubscription());
+      }
+    }
+    .padding(20)
+    .width('92%')
+    .backgroundColor(Color.White)
+    .borderRadius(16);
   }
 
   build() {
-    Column() {
-      // Toolbar
-      Row() {
-        Button({ type: ButtonType.Circle, stateEffect: true }) {
-          Image($r('app.media.ic_arrow_full_up'))
-            .width(22)
-            .height(22)
-            .rotate({ z: 1, angle: -90 })
-            .fillColor($r('app.color.on_surface'));
+    Stack({ alignContent: Alignment.Center }) {
+      Column() {
+        this.Toolbar();
+        if (!this.loaded) {
+          this.FixtureEntry();
+        } else if (this.selectedTitle.length > 0) {
+          this.EpisodeDetail();
+        } else {
+          this.Feed();
         }
-        .backgroundColor(Color.Transparent)
-        .width(40)
-        .height(40)
-        .id('toolbar_back')
-        .accessibilityText('Back')
-        .accessibilityDescription('Back')
-        .onClick(() => this.onBack());
-
-        Text('')
-          .layoutWeight(1);
-
-        Button({ type: ButtonType.Circle, stateEffect: true }) {
-          Image($r('app.media.ic_arrow_full_down'))
-            .width(20)
-            .height(20)
-            .fillColor($r('app.color.on_surface'));
-        }
-        .backgroundColor(Color.Transparent)
-        .width(40)
-        .height(40)
-        .id('action_more_options')
-        .accessibilityText('More options')
-        .accessibilityDescription('More options')
-        .onClick(() => this.onMoreOptions());
       }
-      .id('toolbar')
       .width('100%')
-      .height(56)
-      .padding({ left: 8, right: 8 })
-      .alignItems(VerticalAlign.Center)
-      .backgroundColor($r('app.color.surface'));
+      .height('100%')
+      .backgroundColor($r('app.color.background'));
 
-      Scroll() {
-        Column() {
-          // Header: cover + title + author
-          Row({ space: 12 }) {
-            Image($r('app.media.app_icon'))
-              .width(96)
-              .height(96)
-              .borderRadius(8)
-              .backgroundColor($r('app.color.grey100'));
-
-            Column({ space: 6 }) {
-              Text(this.feedTitle)
-                .id('txtvTitle')
-                .fontSize(20)
-                .fontWeight(FontWeight.Bold)
-                .fontColor($r('app.color.on_surface'))
-                .maxLines(2)
-                .textOverflow({ overflow: TextOverflow.Ellipsis })
-                .width('100%');
-
-              Text(this.feedAuthor)
-                .id('txtvAuthor')
-                .fontSize(14)
-                .fontColor($r('app.color.on_surface'))
-                .opacity(0.7)
-                .maxLines(1)
-                .textOverflow({ overflow: TextOverflow.Ellipsis })
-                .width('100%');
-            }
-            .layoutWeight(1)
-            .alignItems(HorizontalAlign.Start);
-          }
-          .width('100%')
-          .padding({ left: 16, right: 16, top: 16, bottom: 12 })
-          .alignItems(VerticalAlign.Top);
-
-          // Subscribe card (primary action)
-          Row() {
-            Button() {
-              Text($r('app.string.subscribe_label'))
-                .fontSize(15)
-                .fontWeight(FontWeight.Medium)
-                .fontColor($r('app.color.on_primary'));
-            }
-            .id('butSubscribe')
-            .accessibilityText('Subscribe')
-            .accessibilityDescription('Subscribe')
-            .backgroundColor($r('app.color.primary'))
-            .borderRadius(20)
-            .height(40)
-            .width('100%')
-            .onClick(() => this.onSubscribe());
-          }
-          .id('card')
-          .accessibilityText('Subscribe')
-          .accessibilityDescription('Subscribe')
-          .width('100%')
-          .padding({ left: 16, right: 16, bottom: 8 });
-
-          // Hidden duplicate id wrapper for selector compatibility
-          Row() {
-            Text('')
-              .fontSize(0)
-              .height(0);
-          }
-          .id('transparentBackground')
-          .accessibilityText('Subscribe')
-          .accessibilityDescription('Subscribe')
-          .height(0)
-          .visibility(Visibility.None);
-
-          // Description section
-          Text($r('app.string.description_label'))
-            .fontSize(14)
-            .fontWeight(FontWeight.Medium)
-            .fontColor($r('app.color.on_surface'))
-            .opacity(0.8)
-            .width('100%')
-            .padding({ left: 16, right: 16, top: 12, bottom: 4 });
-
-          Text(this.feedDescription)
-            .id('headerDescriptionLabel')
-            .fontSize(14)
-            .fontColor($r('app.color.on_surface'))
-            .width('100%')
-            .padding({ left: 16, right: 16, bottom: 12 });
-
-          // Episodes preview section
-          Text($r('app.string.preview_episodes'))
-            .fontSize(14)
-            .fontWeight(FontWeight.Medium)
-            .fontColor($r('app.color.on_surface'))
-            .opacity(0.8)
-            .width('100%')
-            .padding({ left: 16, right: 16, top: 8, bottom: 4 });
-
-          // Episode list
-          List() {
-            ForEach(this.episodes, (ep: EpisodePreview, _idx: number) => {
-              ListItem() {
-                this.buildEpisodeRow(ep);
-              }
-            }, (ep: EpisodePreview) => ep.title);
-          }
-          .id('recyclerView')
-          .width('100%')
-          .divider({
-            strokeWidth: 1,
-            color: $r('app.color.outline'),
-            startMargin: 16,
-            endMargin: 16
-          })
-          .scrollBar(BarState.Off);
-        }
-        .width('100%');
+      if (this.filterOpen) {
+        Column() { this.FilterSheet(); }
+          .width('100%').height('100%').justifyContent(FlexAlign.Center).alignItems(HorizontalAlign.Center)
+          .backgroundColor('#66000000');
       }
-      .layoutWeight(1)
-      .width('100%')
-      .scrollBar(BarState.Auto);
+      if (this.deleteOpen) {
+        Column() { this.DeleteSheet(); }
+          .width('100%').height('100%').justifyContent(FlexAlign.Center).alignItems(HorizontalAlign.Center)
+          .backgroundColor('#66000000');
+      }
     }
     .width('100%')
-    .height('100%')
-    .backgroundColor($r('app.color.background'));
+    .height('100%');
   }
 }

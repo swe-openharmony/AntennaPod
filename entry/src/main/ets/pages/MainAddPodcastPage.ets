@@ -15,7 +15,7 @@ struct MainAddPodcastPage {
   }
 
   private onAddViaUrl(): void {
-    router.pushUrl({ url: 'pages/OnlineFeedViewPage' })
+    router.pushUrl({ url: 'pages/OnlineFeedViewPage', params: { feedUrl: this.searchQuery.trim() } })
       .catch((err: BusinessError) => {
         hilog.error(0x0000, TAG, 'nav OnlineFeedViewPage failed: %{public}s', err.message);
       });
