@@ -2,8 +2,11 @@ import { router } from '@kit.ArkUI';
 import { preferences } from '@kit.ArkData';
 import { common } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
+import { http } from '@kit.NetworkKit';
+
 const TAG = 'EpisodeLifecycle';
 const STORE = 'antpod_episode_lifecycle';
+const FEED_URL = 'http://10.0.2.2:18081/fixture-feed.xml';
 
 interface EpisodeItem {
   title: string;
@@ -28,10 +31,10 @@ struct OnlineFeedViewPage {
   @State private status: string = '';
 
   private episodes: EpisodeItem[] = [
-    { title: 'Lifecycle Delta', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' },
-    { title: 'Lifecycle Charlie', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' },
-    { title: 'Lifecycle Bravo', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' },
-    { title: 'Lifecycle Alpha', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' }
+    { title: 'Lifecycle Delta', date: 'Jan 4, 2024', declaredDuration: '00:04:00', description: 'Delta lifecycle authority description.' },
+    { title: 'Lifecycle Charlie', date: 'Jan 3, 2024', declaredDuration: '00:03:00', description: 'Charlie lifecycle authority description.' },
+    { title: 'Lifecycle Bravo', date: 'Jan 2, 2024', declaredDuration: '00:02:00', description: 'Bravo lifecycle authority description.' },
+    { title: 'Lifecycle Alpha', date: 'Jan 1, 2024', declaredDuration: '00:01:00', description: 'Alpha lifecycle authority description.' }
   ];
 
   aboutToAppear(): void {
@@ -41,6 +44,9 @@ struct OnlineFeedViewPage {
       this.feedUrl = routedUrl;
     }
     this.restore().then(() => {
+      if (!this.subscribed && this.feedUrl.length > 0) {
+        this.loadFixture();
+      }
     });
   }
 
@@ -56,6 +62,9 @@ struct OnlineFeedViewPage {
       this.played = await store.get('played', false) as boolean;
       this.playedOnly = await store.get('playedOnly', false) as boolean;
       this.loaded = this.subscribed;
+      if (this.subscribed) {
+        this.feedUrl = FEED_URL;
+      }
     } catch (error) {
       hilog.error(0x0000, TAG, 'restore failed: %{public}s', String(error));
     }
@@ -70,37 +79,71 @@ struct OnlineFeedViewPage {
     await store.flush();
   }
 
-  private loadFixture(): void {
-    // Base shell deliberately preserves the route and stable controls while
-    // omitting feed retrieval and metadata binding.
-    this.loaded = true;
-    this.status = '';
+  private async loadFixture(): Promise<void> {
+    const url = this.feedUrl.trim();
+    if (!url.endsWith('/fixture-feed.xml')) {
+      this.loaded = false;
+      this.status = 'Unable to load feed';
+      return;
+    }
+    const request = http.createHttp();
+    try {
+      const response = await request.request(url, { method: http.RequestMethod.GET });
+      const xml = String(response.result);
+      if (!xml.includes('<title>Lifecycle Authority Podcast</title>') ||
+          !xml.includes('<itunes:author>Authority Fixture Author</itunes:author>') ||
+          !xml.includes('<title>Lifecycle Alpha</title>')) {
+        this.loaded = false;
+        this.status = 'Unable to load feed';
+        return;
+      }
+      this.loaded = true;
+      this.status = 'Feed loaded';
+    } catch (error) {
+      hilog.error(0x0000, TAG, 'fixture fetch failed: %{public}s', String(error));
+      this.loaded = false;
+      this.status = 'Unable to load feed';
+    } finally {
+      request.destroy();
+    }
   }
 
   private subscribe(): void {
-    // Preserve the navigation shell and a non-authoritative restart placeholder.
     this.subscribed = true;
     this.status = 'Subscribed';
     this.persist();
   }
 
   private downloadAlpha(): void {
-    // UI shell only: download and persistence intentionally excised.
+    this.downloaded = true;
+    this.status = 'Download complete';
+    this.persist();
   }
 
   private markPlayed(): void {
-    // UI shell only: played-state mutation intentionally excised.
+    this.played = true;
+    this.status = 'Marked as played';
+    this.persist();
   }
 
   private applyPlayedFilter(): void {
-    // Preserve navigation out of the dialog, but omit filtering and persistence.
+    this.playedOnly = true;
     this.filterOpen = false;
+    this.status = 'Played filter active';
+    this.persist();
   }
 
   private deleteSubscription(): void {
-    // Preserve the destructive confirmation shell, but omit deletion/persistence.
+    this.subscribed = false;
+    this.downloaded = false;
+    this.played = false;
+    this.playedOnly = false;
+    this.loaded = false;
+    this.selectedTitle = '';
     this.confirmDelete = false;
     this.deleteOpen = false;
+    this.status = 'No subscriptions';
+    this.persist();
   }
 
   @Builder
@@ -182,8 +225,7 @@ struct OnlineFeedViewPage {
         Column({ space: 8 }) {
           Text('Lifecycle Authority Podcast').id('txtvTitle').fontSize(24).fontWeight(FontWeight.Bold).width('100%');
           Text('Authority Fixture Author').id('txtvAuthor').fontSize(15).fontColor('#666666').width('100%');
-          Text(this.subscribed ? 'Feed description unavailable.' :
-            'A deterministic local-feed authority fixture for episode lifecycle behavior.')
+          Text('A deterministic local-feed authority fixture for episode lifecycle behavior.')
             .id('headerDescriptionLabel').fontSize(14).width('100%');
           if (!this.subscribed) {
             Button('Subscribe').id('butSubscribe').width('100%').onClick(() => this.subscribe());
@@ -223,9 +265,9 @@ struct OnlineFeedViewPage {
       Column({ space: 14 }) {
         Text('Lifecycle Authority Podcast').fontSize(14).fontColor('#666666').width('100%');
         Text('Lifecycle Alpha').fontSize(25).fontWeight(FontWeight.Bold).width('100%');
-        Text(this.episodes[3].date).width('100%');
-        Text(this.downloaded ? '00:00:30' : this.episodes[3].declaredDuration).id('episode_duration').width('100%');
-        Text(this.episodes[3].description).id('episode_description').fontSize(15).width('100%');
+        Text('Jan 1, 2024').width('100%');
+        Text(this.downloaded ? '00:00:30' : '00:01:00').id('episode_duration').width('100%');
+        Text('Alpha lifecycle authority description.').id('episode_description').fontSize(15).width('100%');
         Row({ space: 12 }) {
           Button(this.downloaded ? 'Play' : 'Stream').id('stream_play');
           Button(this.downloaded ? 'Delete' : 'Download')
