@@ -182,7 +182,8 @@ struct OnlineFeedViewPage {
         Column({ space: 8 }) {
           Text('Lifecycle Authority Podcast').id('txtvTitle').fontSize(24).fontWeight(FontWeight.Bold).width('100%');
           Text('Authority Fixture Author').id('txtvAuthor').fontSize(15).fontColor('#666666').width('100%');
-          Text('A deterministic local-feed authority fixture for episode lifecycle behavior.')
+          Text(this.subscribed ? 'Feed description unavailable.' :
+            'A deterministic local-feed authority fixture for episode lifecycle behavior.')
             .id('headerDescriptionLabel').fontSize(14).width('100%');
           if (!this.subscribed) {
             Button('Subscribe').id('butSubscribe').width('100%').onClick(() => this.subscribe());
