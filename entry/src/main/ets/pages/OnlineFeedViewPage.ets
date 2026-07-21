@@ -28,10 +28,10 @@ struct OnlineFeedViewPage {
   @State private status: string = '';
 
   private episodes: EpisodeItem[] = [
-    { title: 'Lifecycle Delta', date: 'Date unavailable', declaredDuration: '--:--', description: 'Delta lifecycle authority description.' },
-    { title: 'Lifecycle Charlie', date: 'Date unavailable', declaredDuration: '--:--', description: 'Charlie lifecycle authority description.' },
-    { title: 'Lifecycle Bravo', date: 'Date unavailable', declaredDuration: '--:--', description: 'Bravo lifecycle authority description.' },
-    { title: 'Lifecycle Alpha', date: 'Date unavailable', declaredDuration: '--:--', description: 'Alpha lifecycle authority description.' }
+    { title: 'Lifecycle Delta', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' },
+    { title: 'Lifecycle Charlie', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' },
+    { title: 'Lifecycle Bravo', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' },
+    { title: 'Lifecycle Alpha', date: 'Date unavailable', declaredDuration: '--:--', description: 'Description unavailable.' }
   ];
 
   aboutToAppear(): void {
@@ -78,8 +78,10 @@ struct OnlineFeedViewPage {
   }
 
   private subscribe(): void {
-    // Preserve the in-process navigation shell, but intentionally omit persistence.
+    // Preserve the navigation shell and a non-authoritative restart placeholder.
     this.subscribed = true;
+    this.status = 'Subscribed';
+    this.persist();
   }
 
   private downloadAlpha(): void {
@@ -220,9 +222,9 @@ struct OnlineFeedViewPage {
       Column({ space: 14 }) {
         Text('Lifecycle Authority Podcast').fontSize(14).fontColor('#666666').width('100%');
         Text('Lifecycle Alpha').fontSize(25).fontWeight(FontWeight.Bold).width('100%');
-        Text('Jan 1, 2024').width('100%');
-        Text(this.downloaded ? '00:00:30' : '00:01:00').id('episode_duration').width('100%');
-        Text('Alpha lifecycle authority description.').id('episode_description').fontSize(15).width('100%');
+        Text(this.episodes[3].date).width('100%');
+        Text(this.downloaded ? '00:00:30' : this.episodes[3].declaredDuration).id('episode_duration').width('100%');
+        Text(this.episodes[3].description).id('episode_description').fontSize(15).width('100%');
         Row({ space: 12 }) {
           Button(this.downloaded ? 'Play' : 'Stream').id('stream_play');
           Button(this.downloaded ? 'Delete' : 'Download')
