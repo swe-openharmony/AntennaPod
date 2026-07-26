@@ -9,16 +9,37 @@ const TAG = 'MainAddPodcastPage';
 struct MainAddPodcastPage {
   @State private searchQuery: string = '';
   @State private currentTab: number = 4;
+  @State private rssEntryOpen: boolean = false;
+  @State private rssAddress: string = '';
+  @State private rssValidationMessage: string = '';
 
   private onSearchSubmit(): void {
     hilog.info(0x0000, TAG, 'search submit: %{public}s', this.searchQuery);
   }
 
   private onAddViaUrl(): void {
-    router.pushUrl({ url: 'pages/OnlineFeedViewPage', params: { feedUrl: this.searchQuery.trim() } })
+    this.rssEntryOpen = true;
+  }
+
+  private onOpenFeed(): void {
+    const feedUrl = this.rssAddress.trim();
+    if (feedUrl.length === 0) {
+      this.rssValidationMessage = 'Enter an RSS address';
+      return;
+    }
+    this.rssValidationMessage = '';
+    router.pushUrl({ url: 'pages/OnlineFeedViewPage', params: { feedUrl: feedUrl } })
       .catch((err: BusinessError) => {
         hilog.error(0x0000, TAG, 'nav OnlineFeedViewPage failed: %{public}s', err.message);
       });
+  }
+
+  private onBack(): void {
+    if (this.rssEntryOpen) {
+      this.rssEntryOpen = false;
+      return;
+    }
+    router.back();
   }
 
   private onBottomTab(index: number, label: string): void {
@@ -40,12 +61,11 @@ struct MainAddPodcastPage {
         .backgroundColor(Color.Transparent)
         .width(40)
         .height(40)
-        .id('toolbar_back')
         .accessibilityText('Back')
         .accessibilityDescription('Back')
-        .onClick(() => router.back());
+        .onClick(() => this.onBack());
 
-        Text('Add podcast')
+        Text(this.rssEntryOpen ? 'Add podcast by RSS address' : 'Add podcast')
           .fontSize(20)
           .fontWeight(FontWeight.Medium)
           .fontColor($r('app.color.on_surface'))
@@ -58,12 +78,12 @@ struct MainAddPodcastPage {
       .alignItems(VerticalAlign.Center)
       .backgroundColor($r('app.color.surface'));
 
-      Scroll() {
-        Column({ space: 16 }) {
+      if (!this.rssEntryOpen) {
+        Scroll() {
+          Column({ space: 16 }) {
           // Search row: TextInput + search icon trigger
           Row() {
             TextInput({ placeholder: $r('app.string.search_podcast_hint'), text: this.searchQuery })
-              .id('combinedFeedSearchEditText')
               .accessibilityText('Search podcast…')
               .accessibilityDescription('Search podcast…')
               .layoutWeight(1)
@@ -83,7 +103,6 @@ struct MainAddPodcastPage {
             .width(44)
             .height(44)
             .margin({ left: 8 })
-            .id('searchButton')
             .accessibilityText('Search podcast…')
             .accessibilityDescription('Search podcast…')
             .onClick(() => this.onSearchSubmit());
@@ -105,7 +124,6 @@ struct MainAddPodcastPage {
               .fontSize(14)
               .fontColor($r('app.color.on_primary'));
           }
-          .id('errorRetryButton')
           .accessibilityText('Show suggestions')
           .accessibilityDescription('Show suggestions')
           .backgroundColor($r('app.color.primary'))
@@ -121,7 +139,6 @@ struct MainAddPodcastPage {
               .fontSize(14)
               .fontColor($r('app.color.primary'));
           }
-          .id('discover_more')
           .accessibilityText('Discover more »')
           .accessibilityDescription('Discover more »')
           .backgroundColor(Color.Transparent)
@@ -150,7 +167,6 @@ struct MainAddPodcastPage {
           .width('100%')
           .height(56)
           .alignItems(VerticalAlign.Center)
-          .id('addViaUrlButton')
           .accessibilityText('Add podcast by RSS address')
           .accessibilityDescription('Add podcast by RSS address')
           .onClick(() => this.onAddViaUrl());
@@ -168,7 +184,6 @@ struct MainAddPodcastPage {
           .width('100%')
           .height(56)
           .alignItems(VerticalAlign.Center)
-          .id('addLocalFolderButton')
           .accessibilityText('Add local folder')
           .accessibilityDescription('Add local folder')
           .onClick(() => {
@@ -188,7 +203,6 @@ struct MainAddPodcastPage {
           .width('100%')
           .height(56)
           .alignItems(VerticalAlign.Center)
-          .id('searchItunesButton')
           .accessibilityText('Search Apple Podcasts')
           .accessibilityDescription('Search Apple Podcasts')
           .onClick(() => {
@@ -208,7 +222,6 @@ struct MainAddPodcastPage {
           .width('100%')
           .height(56)
           .alignItems(VerticalAlign.Center)
-          .id('searchFyydButton')
           .accessibilityText('Search fyyd')
           .accessibilityDescription('Search fyyd')
           .onClick(() => {
@@ -228,7 +241,6 @@ struct MainAddPodcastPage {
           .width('100%')
           .height(56)
           .alignItems(VerticalAlign.Center)
-          .id('searchPodcastIndexButton')
           .accessibilityText('Search Podcast Index')
           .accessibilityDescription('Search Podcast Index')
           .onClick(() => {
@@ -248,7 +260,6 @@ struct MainAddPodcastPage {
           .width('100%')
           .height(56)
           .alignItems(VerticalAlign.Center)
-          .id('opmlImportButton')
           .accessibilityText('Import podcast list (OPML)')
           .onClick(() => {
             hilog.info(0x0000, TAG, 'opml import tapped');
@@ -266,7 +277,6 @@ struct MainAddPodcastPage {
         BottomTab({
           label: 'Home',
           icon: $r('app.media.ic_feed'),
-          tabId: 'bottom_navigation_home',
           accLabel: 'Home',
           selected: this.currentTab === 0,
           onTap: () => this.onBottomTab(0, 'Home')
@@ -274,7 +284,6 @@ struct MainAddPodcastPage {
         BottomTab({
           label: 'Queue',
           icon: $r('app.media.ic_playlist_play'),
-          tabId: 'bottom_navigation_queue',
           accLabel: 'Queue',
           selected: this.currentTab === 1,
           onTap: () => this.onBottomTab(1, 'Queue')
@@ -282,7 +291,6 @@ struct MainAddPodcastPage {
         BottomTab({
           label: 'Inbox',
           icon: $r('app.media.ic_inbox'),
-          tabId: 'bottom_navigation_inbox',
           accLabel: 'Inbox',
           selected: this.currentTab === 2,
           onTap: () => this.onBottomTab(2, 'Inbox')
@@ -290,7 +298,6 @@ struct MainAddPodcastPage {
         BottomTab({
           label: 'Subscriptions',
           icon: $r('app.media.ic_subscriptions_black'),
-          tabId: 'bottom_navigation_subscriptions',
           accLabel: 'Subscriptions',
           selected: this.currentTab === 3,
           onTap: () => this.onBottomTab(3, 'Subscriptions')
@@ -302,6 +309,38 @@ struct MainAddPodcastPage {
       .border({ width: { top: 1 }, color: $r('app.color.outline') })
       .justifyContent(FlexAlign.SpaceAround)
       .alignItems(VerticalAlign.Center);
+      } else {
+        Column({ space: 16 }) {
+          Text('RSS address')
+            .fontSize(16)
+            .fontWeight(FontWeight.Medium)
+            .fontColor($r('app.color.on_surface'))
+            .width('100%');
+          TextInput({ placeholder: 'https://example.org/feed.xml', text: this.rssAddress })
+            .accessibilityText('RSS address')
+            .accessibilityDescription('RSS address')
+            .width('100%')
+            .onChange((value: string) => {
+              this.rssAddress = value;
+              if (value.trim().length > 0) {
+                this.rssValidationMessage = '';
+              }
+            });
+          if (this.rssValidationMessage.length > 0) {
+            Text(this.rssValidationMessage)
+              .fontSize(14)
+              .fontColor('#B3261E')
+              .width('100%');
+          }
+          Button('Open feed')
+            .width('100%')
+            .onClick(() => this.onOpenFeed());
+        }
+        .padding({ left: 16, right: 16, top: 20 })
+        .layoutWeight(1)
+        .width('100%')
+        .alignItems(HorizontalAlign.Start);
+      }
     }
     .width('100%')
     .height('100%')
@@ -313,7 +352,6 @@ struct MainAddPodcastPage {
 struct BottomTab {
   @Prop label: string;
   @Prop icon: Resource;
-  @Prop tabId: string;
   @Prop accLabel: string;
   @Prop selected: boolean;
   onTap: () => void = () => {};
@@ -332,7 +370,6 @@ struct BottomTab {
     .height('100%')
     .justifyContent(FlexAlign.Center)
     .alignItems(HorizontalAlign.Center)
-    .id(this.tabId)
     .accessibilityText(this.accLabel)
     .accessibilityDescription(this.accLabel)
     .onClick(() => this.onTap());

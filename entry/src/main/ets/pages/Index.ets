@@ -67,10 +67,17 @@ struct Index {
     router.pushUrl({ url: 'pages/MainQueuePage' });
   }
 
+  private openSubscriptions(): void {
+    hilog.info(0x0000, TAG, 'navigate → MainSubscriptionsPage');
+    router.pushUrl({ url: 'pages/MainSubscriptionsPage' });
+  }
+
   private onTabTap(tab: BottomTab): void {
     this.currentTab = tab.id;
     if (tab.id === 'queue') {
       this.openQueue();
+    } else if (tab.id === 'subscriptions') {
+      this.openSubscriptions();
     } else {
       console.info(`TODO: tab ${tab.id}`);
     }
